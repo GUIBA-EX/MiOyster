@@ -1,0 +1,51 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MiOyster · 广义牡蛎属 eDNA 引物</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f8f7;color:#183447;font:16px/1.73 -apple-system,BlinkMacSystemFont,"PingFang SC",Arial,sans-serif}main,header>div{max-width:1160px;margin:auto;padding:0 32px}header{background:#103448;color:#fff;border-top:7px solid #00a797}header>div{padding-top:35px;padding-bottom:32px}h1{font-size:clamp(40px,6vw,66px);line-height:1.14;margin:12px 0;font-family:Georgia,serif;font-weight:500;letter-spacing:-1.5px}header p{color:#d6e7eb;margin:8px 0 0;font-size:19px}.tag,.label{font-weight:600;letter-spacing:1.1px;font-size:13px;color:#007769}.tag{color:#8ae3d0}h2{font-size:24px;margin:36px 0 12px}h3{font-size:23px;margin:5px 0 12px}h3 span{float:right;color:#657985;font-size:15px;font-weight:500;margin-top:7px}p{margin:12px 0}small,.note{font-size:14px;color:#526b77}a{color:#006e69;text-underline-offset:4px}article,.box{padding:21px;border-radius:10px;background:white;border:1px solid #dbe5e6;min-width:0}article:first-child{border-top:4px solid #007769;padding-top:18px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.seq{display:flex;align-items:center;gap:12px;margin:8px 0}.seq b{color:#65808b;font-size:13px}code{font:600 clamp(14px,1.6vw,19px)/1.6 Menlo,monospace;color:#0b374d;overflow-wrap:anywhere}mark{color:#963a13;background:#ffe4c6}.copy{margin-left:auto;font-size:12px;padding:4px 8px;white-space:nowrap}button,select{font:inherit;font-size:14px;border-radius:6px;background:white;color:#006c64;padding:6px 13px;border:1px solid #94bdb7;cursor:pointer}button:hover,button:focus,.active{color:white;background:#006f64}nav{display:flex;gap:8px;flex-wrap:wrap;margin:15px 0}.scroll{overflow:auto}table{border-collapse:collapse;width:100%;background:white;white-space:nowrap;font-size:14px;font-variant-numeric:tabular-nums}th,td{padding:9px 13px;border-bottom:1px solid #e1eaec;text-align:right}th:first-child{text-align:left;position:sticky;left:0;background:#fff}thead th,thead th:first-child{background:#e1edea}tbody tr:hover,tbody tr:hover th{background:#edf7f5}#compare tr:nth-child(-n+4) th{color:#007769}strong{color:#00685e}.callout{margin:22px 0;border-left:4px solid #b2542e;background:#fff4e8;padding:14px 18px}svg{display:block;width:100%;height:auto}.scroll svg{min-width:820px}#binding svg{min-width:1100px}textarea{display:block;resize:vertical;width:100%;min-height:88px;border:1px solid #a7c3c3;border-radius:6px;padding:10px;font:14px/1.65 Menlo,monospace;margin:12px 0}output{display:block;overflow-wrap:anywhere;margin-top:12px}summary{cursor:pointer;color:#00685e;font-weight:600}footer{padding:32px 0 45px}.meter{width:92px;display:inline-block;background:#e8eef0;vertical-align:middle;margin-right:12px;height:7px;border-radius:3px}.meter i{display:block;background:#007769;height:100%;border-radius:3px} @media(max-width:890px){.cards{grid-template-columns:1fr}main,header>div{padding-left:15px;padding-right:15px}article,.box{padding:14px}code{font-size:clamp(12px,3.25vw,17px)}.seq{gap:6px}small{font-size:12px}}@media print{.copy,nav,button,textarea{display:none}.scroll{overflow:visible}.scroll svg,#binding svg{min-width:0}table{font-size:10px}th,td{padding:4px}.box,article,svg{break-inside:avoid}body{background:#fff}header{background:#fff;color:#143749}header p,.tag{color:#315762}}
+@media(max-width:560px){h3 span{display:block;float:none;margin-top:2px}h3{font-size:20px}}
+</style>
+<header><div><div class="tag">OSTREIDAE　 /　 mtDNA 16S　 •　 2026.12.19</div><h1>MiOyster</h1><p>广义 <i>Crassostrea</i> 海水 eDNA 宏条形码引物　·　计算候选，尚无湿实验验证</p></div></header>
+<main>
+<h2>如何选用</h2>
+<p>中国沿岸优先评估 <strong>S</strong>。目标含美洲支系时选 <strong>SD</strong>，前引物第 2 位 R 同时容纳 A 和 G。需要更短片段或担心其他牡蛎干扰时，可另设 <strong>XSD</strong>。XS 是同坐标普通版，完全匹配少于 XSD。四对均按独立反应评估。</p>
+<p class="note">引物编号由方案名加 <code>_F</code> 或 <code>_R</code> 组成。共享序列在合成清单中只列一次。 <button id="idmap">下载新旧名称对照</button></p>
+<div class="cards">@@CARDS@@</div>
+<nav><button id="csv">下载去重寡核苷酸 CSV</button><button id="fasta">下载四对引物 FASTA</button></nav>
+<p class="note">均为 5′→3′，仅含靶向部分。R = A/G，K = G/T。右上数字为 <i>M. gigas</i> NC_001276.1 上的总长 / 去引物长度。Tm 为 Primer3 计算值，按每方向总浓度 500 nM、等摩尔变体、单价盐 50 mM、Mg²⁺ 2.5 mM、总 dNTP 0.8 mM 估算，不代表退火温度。</p>
+<div class="box"><strong>印太版 S</strong>　在可评估的 212 条印太参考中，211 条双端完全匹配，覆盖全部 10 个物种标签。另有 13 条未知。<br><strong>全球版 SD</strong>　在扩展的 16 种中有 282/283 条完全匹配，另有 16 条未知。去掉窗口距片段边缘少于 5 nt 的记录后为 279/280，<i>C. mangle</i> 失去唯一的可评估记录。以上均为分层去重后的参考序列计数。</div>
+<h2>两段序列在参考基因组上的位置</h2>
+<div class="scroll">@@FIG@@</div>
+<p class="note">绿色为前引物，橙色为反向引物，灰色为保留序列。S 相对原 WP v1 的前引物 5′ 端后移 1 nt、3′ 端后移 4 nt，反向引物向 5′ 端延长 2 nt。XS 与 S 同属一个线粒体区域，不能算作独立遗传证据。</p>
+<h2>相同参考集上的比较</h2>
+<p>下表前两列为双端完全匹配。WC2 允许每端最多 2 个替换，3′ 最后 3 位须匹配。自由末端取消这一末端限制。GT2 将 G–T 配对也视作兼容，并保留末端约束。这些是灵敏度分析，数字不等同于检出率。</p>
+<div class="scroll"><table><thead><tr><th>引物</th><th>印太完全</th><th>核心完全</th><th>其他牡蛎 WC2</th><th>自由末端</th><th>科外完整 WC2</th><th>科外 GT2</th><th>广东 WC2</th></tr></thead><tbody id="compare">@@ROWS@@</tbody></table></div>
+<p class="note">印太完整参考含 9 个明确种名，加入大西洋两种为核心。DB1 和 <i>Talonostrea</i> 分列。前六列按分析标签与完整序列去重。广东列为论文的 8 个登录号，缺失窗口或非 16S 以横线标注。所有预测按 70–450 bp 双链扫描。</p>
+<div class="callout">S 和 SD 均能完全匹配 <i>Talonostrea</i> 的 1 条去重完整参考及 57 条去重片段。S 在其他牡蛎中的 WC2 命中为 1/45，自由末端后增为 13/45。SD 相应增为 45/45。不能据此宣称属特异性。科外片段 <a href="https://www.ncbi.nlm.nih.gov/nuccore/JF496758.1">JF496758.1</a> 也有 WC2 命中。</div>
+<h2>逐种覆盖与缺口</h2>
+<nav id="switch"></nav><div class="scroll"><table><thead><tr><th>分析标签</th><th>完全 / 可评估</th><th>WC2</th><th>未知</th><th>总长 bp</th><th>不同内区</th><th>代表记录</th></tr></thead><tbody id="species"></tbody></table></div>
+<p class="note">核心 12 种及扩展 4 种。完整、片段和补充组装各层内按标签与全序列去重。用同源比对确认双端是否可评估。记录数不等于独立个体数。查看其他类群、原名和采集信息请用完整包中的 manifest.tsv。</p>
+<h2>中国沿岸的关键记录</h2>
+<p><strong>广东。</strong><a href="https://doi.org/10.3389/fmars.2025.1602823">Zhou 等（2025）</a>公开的 PQ459552–PQ459559 均覆盖 S、SD 位点。S 的前引物在第 2、16、21 位有差异，SD 保留第 16、21 位差异。两者 WC2 均未命中。分别标作 sp. 2、sp. 1 的 PQ459552.1 与 PQ459553.1 全长 419 nt 完全一致，8 条记录仅代表 7 条不同序列。</p>
+<p><strong>涠洲岛。</strong>PV132361.1 与 PV132372.1 的 XS 反向位点存在缺口，S 均完全匹配。反过来，<i>M. bilineata</i> PQ999888.1 在 S 反向结合区多 1 nt，XS 和 XSD 可完全匹配。在两个窗口均可评估的 212 条印太序列中，S 和 XSD 各自完全匹配 211 和 207 条，合并两次独立筛查可覆盖 212 条。此结果来自筛选数据。</p>
+<div class="scroll" id="binding">@@BINDING@@</div>
+<h2>去引物序列的精确查询</h2>
+<p>粘贴一条去引物后的序列。查询只在本机执行，检查双链完全一致，保留同序列的全部参考标签。可先载入 <i>M. gigas</i> 示例查看冲突。</p>
+<div class="box"><select id="which" aria-label="查询引物"></select> <button id="example">载入示例</button><textarea id="seq" placeholder="仅填一条 A/C/G/T 序列" aria-label="ASV"></textarea><button id="query">查找参考标签</button><output id="result" aria-live="polite"></output></div>
+<p>在完整参考中，S 的 <i>M. gigas</i> 与 <i>M. angulata</i> 内区相差 2–3 个碱基。部分 <i>gigas</i> 内区还见于标作 <i>Alectryonella plicatula</i> 和 <i>Saccostrea palmula</i> 的记录。共享序列应保留多个标签，必要时报告种组或更高阶元。</p>
+<details><summary>名称、分母与验证边界</summary><p>NC_018763.1 的原标签为 <i>Crassostrea</i> sp. DB1。另取 EMB07 的 AB971994.1 作为 <i>M. dianbaiensis</i> 16S 示例，AB971935.1 为 COI。AJ553901.1、AJ553902.1 的定义与物种标签冲突，已隔离。筛选参考并非随机或独立的野外样本，未完成组织、模拟群落、海水或带接头序列验证。</p></details>
+<footer class="note">MiOyster　·　70 对引物 × 7,576 条扫描参考　·　基于 <a href="https://github.com/GUIBA-EX/edna_primer_designer">设计指南</a>、<a href="https://github.com/GUIBA-EX/MiCucumber">MiCucumber</a> 和 <a href="https://github.com/GUIBA-EX/MiPhyllo">MiPhyllo</a> 的工作方式。公开比较方案见完整包的来源表。</footer>
+</main>
+<script>
+const species=@@SPECIES@@,lib=@@ASV@@,by=id=>document.getElementById(id);
+const pairs=['MiOyster-16S-S','MiOyster-16S-SD','MiOyster-16S-XS','MiOyster-16S-XSD'];
+function render(t){by('species').innerHTML=species.filter(r=>r.assay===t).sort((a,b)=>['WP','Atlantic','extension'].indexOf(a.group)-['WP','Atlantic','extension'].indexOf(b.group)).map(r=>'<tr><th><i>'+r.label+'</i></th><td><span class="meter"><i style="width:'+100*r.exact/r.evaluable_or_positive+'%"></i></span>'+r.exact+' / '+r.evaluable_or_positive+'</td><td>'+r.wc2+'</td><td>'+r.unknown+'</td><td>'+(r.bp||'—')+'</td><td>'+r.unique_inserts+'</td><td><a target="_blank" href="https://www.ncbi.nlm.nih.gov/nuccore/'+r.mapped_representative+'">'+r.mapped_representative+'</a></td></tr>').join(''); for(const b of by('switch').children)b.className=b.textContent===t?'active':''}
+pairs.forEach(t=>{let b=document.createElement('button');b.textContent=t;b.onclick=()=>render(t);by('switch').append(b);by('which').add(new Option(t,t))});render(pairs[0]);
+by('idmap').onclick=()=>download('MiOyster_16S_id_map.csv',@@IDMAP@@);
+function download(n,v){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/plain;charset=utf-8'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+by('csv').onclick=()=>download('MiOyster_16S_oligos.csv',@@OLIGOS@@);by('fasta').onclick=()=>download('MiOyster_16S_primers.fasta',@@FASTA@@);
+document.querySelectorAll('.copy').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.s);b.textContent='已复制';setTimeout(()=>b.textContent='复制',1200)}catch(e){window.prompt('复制 5′→3′ 序列',b.dataset.s)}});
+function query(){const s=by('seq').value.toUpperCase().replace(/\s/g,''),out=by('result');if(!/^[ACGT]+$/.test(s)){out.textContent='请仅输入 A、C、G、T。';return}
+let rev=[...s].reverse().map(c=>({A:'T',T:'A',G:'C',C:'G'}[c])).join(''),found=lib.filter(v=>v.assay===by('which').value&&(s===v.insert||rev===v.insert));
+out.textContent=found.length?found.map(v=>(v.n_labels>1||found.length>1?'存在共享标签或方向歧义，保留全部候选。':'当前库仅一个标签，仍需核对地区与凭证。')+' '+v.labels.split('|').join(' · ')+'　'+(v.insert===s?'正向':'反向互补')+'　'+v.accessions.split('|').length+' 条来源记录。').join(' '):'未发现完全相同的内区。保留为未定 ASV。'}
+by('query').onclick=query;by('example').onclick=()=>{by('seq').value=lib.find(r=>r.assay===by('which').value&&r.labels.includes('Alectryonella plicatula')).insert;query()};by('which').onchange=()=>{by('result').textContent='';by('seq').value=''};by('seq').oninput=()=>by('result').textContent=''
+</script></html>

@@ -1,0 +1,555 @@
+{
+  "time_utc": "2026-12-19T13:14:32.018205+00:00",
+  "term": "(Aurelia[Organism] OR Acropora[Organism] OR Actinia[Organism] OR Mytilus[Organism] OR Echinometra[Organism] OR Patiria[Organism] OR Strongylocentrotus[Organism] OR Holothuria[Organism] OR Palaemon[Organism] OR Penaeus[Organism] OR Portunus[Organism] OR Capitella[Organism] OR Perinereis[Organism] OR Megabalanus[Organism] OR Haliotis[Organism] OR Octopus[Organism] OR Loligo[Organism] OR Scomber[Organism] OR Oncorhynchus[Organism] OR Acanthopagrus[Organism] OR Engraulis[Organism] OR Sardinops[Organism] OR Lateolabrax[Organism] OR Chelonia[Organism] OR Delphinus[Organism] OR Zostera[Organism] OR Ulva[Organism] OR Laminaria[Organism] OR Pyropia[Organism] OR Skeletonema[Organism] OR Symbiodinium[Organism]) AND mitochondrion[filter] AND refseq[filter] AND 12000:200000[SLEN]",
+  "count": "172",
+  "retmax": "172",
+  "retstart": "0",
+  "idlist": [
+    "NC_012061.1",
+    "NC_088488.1",
+    "NC_087982.1",
+    "NC_087622.1",
+    "NC_086800.1",
+    "NC_086649.1",
+    "NC_085286.1",
+    "NC_083272.1",
+    "NC_082428.1",
+    "NC_081969.1",
+    "NC_081968.1",
+    "NC_081188.1",
+    "NC_081455.1",
+    "NC_081454.1",
+    "NC_081453.1",
+    "NC_081452.1",
+    "NC_081341.1",
+    "NC_077596.1",
+    "NC_073543.1",
+    "NC_063944.1",
+    "NC_065094.1",
+    "NC_065202.1",
+    "NC_066908.1",
+    "NC_065095.1",
+    "NC_053255.1",
+    "NC_028615.1",
+    "NC_028538.1",
+    "NC_072240.1",
+    "NC_072225.1",
+    "NC_072224.1",
+    "NC_069192.1",
+    "NC_068868.1",
+    "NC_068255.1",
+    "NC_058886.1",
+    "NC_058793.1",
+    "NC_058792.1",
+    "NC_058791.1",
+    "NC_058790.1",
+    "NC_058789.1",
+    "NC_057954.1",
+    "NC_057230.1",
+    "NC_057117.1",
+    "NC_056957.1",
+    "NC_056780.1",
+    "NC_056350.1",
+    "NC_056162.1",
+    "NC_056140.1",
+    "NC_053633.1",
+    "NC_053632.1",
+    "NC_053631.1",
+    "NC_053630.1",
+    "NC_053629.1",
+    "NC_053628.1",
+    "NC_053254.1",
+    "NC_053253.1",
+    "NC_052881.1",
+    "NC_051994.1",
+    "NC_051928.1",
+    "NC_050266.1",
+    "NC_050168.1",
+    "NC_046849.1",
+    "NC_046792.1",
+    "NC_046691.1",
+    "NC_046508.1",
+    "NC_045853.1",
+    "NC_045090.1",
+    "NC_044902.1",
+    "NC_044093.1",
+    "NC_042742.1",
+    "NC_042728.1",
+    "NC_042503.1",
+    "NC_041097.1",
+    "NC_041082.1",
+    "NC_040163.1",
+    "NC_040140.1",
+    "NC_039929.1",
+    "NC_039847.1",
+    "NC_039373.1",
+    "NC_038213.1",
+    "NC_038117.1",
+    "NC_036928.1",
+    "NC_036415.1",
+    "NC_035809.1",
+    "NC_035722.1",
+    "NC_035345.1",
+    "NC_034767.1",
+    "NC_031366.1",
+    "NC_031362.1",
+    "NC_031361.1",
+    "NC_030633.1",
+    "NC_030375.1",
+    "NC_029747.1",
+    "NC_029723.1",
+    "NC_029701.1",
+    "NC_029318.1",
+    "NC_029240.1",
+    "NC_028547.1",
+    "NC_028225.1",
+    "NC_028081.1",
+    "NC_027616.1",
+    "NC_027601.1",
+    "NC_027086.1",
+    "NC_026885.1",
+    "NC_026884.1",
+    "NC_026724.1",
+    "NC_026209.1",
+    "NC_024733.1",
+    "NC_024636.1",
+    "NC_024562.1",
+    "NC_024289.1",
+    "NC_024288.1",
+    "NC_023943.1",
+    "NC_023772.1",
+    "NC_022833.1",
+    "NC_022832.1",
+    "NC_022831.1",
+    "NC_022830.1",
+    "NC_022829.1",
+    "NC_022828.1",
+    "NC_022827.1",
+    "NC_022826.1",
+    "NC_022825.1",
+    "NC_022824.1",
+    "NC_022823.1",
+    "NC_021639.1",
+    "NC_021475.1",
+    "NC_020609.1",
+    "NC_018553.1",
+    "NC_017837.1",
+    "NC_017838.1",
+    "NC_017751.1",
+    "NC_006886.2",
+    "NC_015993.1",
+    "NC_013884.1",
+    "NC_013725.1",
+    "NC_013724.1",
+    "NC_013723.1",
+    "NC_013708.1",
+    "NC_012738.1",
+    "NC_012566.1",
+    "NC_012060.1",
+    "NC_010959.1",
+    "NC_009940.1",
+    "NC_009941.1",
+    "NC_009679.1",
+    "NC_009626.1",
+    "NC_009581.1",
+    "NC_009262.1",
+    "NC_009263.1",
+    "NC_008745.1",
+    "NC_008747.1",
+    "NC_008746.1",
+    "NC_008615.1",
+    "NC_008446.1",
+    "NC_007687.1",
+    "NC_007010.1",
+    "NC_006897.1",
+    "NC_006398.1",
+    "NC_006353.1",
+    "NC_006293.1",
+    "NC_005940.1",
+    "NC_005037.1",
+    "NC_004024.1",
+    "NC_003522.1",
+    "NC_003097.1",
+    "NC_002980.1",
+    "NC_002616.1",
+    "NC_002184.1",
+    "NC_000886.1",
+    "NC_001717.1",
+    "NC_001627.1",
+    "NC_001453.1"
+  ],
+  "translationset": [
+    {
+      "from": "Aurelia[Organism]",
+      "to": "\"Aurelia\"[Organism]"
+    },
+    {
+      "from": "Acropora[Organism]",
+      "to": "\"Acropora\"[Organism]"
+    },
+    {
+      "from": "Actinia[Organism]",
+      "to": "\"Actinia\"[Organism]"
+    },
+    {
+      "from": "Mytilus[Organism]",
+      "to": "\"Mytilus\"[Organism]"
+    },
+    {
+      "from": "Echinometra[Organism]",
+      "to": "\"Echinometra\"[Organism]"
+    },
+    {
+      "from": "Patiria[Organism]",
+      "to": "\"Patiria\"[Organism]"
+    },
+    {
+      "from": "Strongylocentrotus[Organism]",
+      "to": "\"Strongylocentrotus\"[Organism]"
+    },
+    {
+      "from": "Holothuria[Organism]",
+      "to": "\"Holothuria\"[Organism]"
+    },
+    {
+      "from": "Palaemon[Organism]",
+      "to": "\"Palaemon\"[Organism]"
+    },
+    {
+      "from": "Penaeus[Organism]",
+      "to": "\"Penaeus\"[Organism]"
+    },
+    {
+      "from": "Portunus[Organism]",
+      "to": "\"Portunus\"[Organism]"
+    },
+    {
+      "from": "Capitella[Organism]",
+      "to": "\"Capitella\"[Organism]"
+    },
+    {
+      "from": "Perinereis[Organism]",
+      "to": "\"Perinereis\"[Organism]"
+    },
+    {
+      "from": "Megabalanus[Organism]",
+      "to": "\"Megabalanus\"[Organism]"
+    },
+    {
+      "from": "Haliotis[Organism]",
+      "to": "\"Haliotis\"[Organism]"
+    },
+    {
+      "from": "Octopus[Organism]",
+      "to": "\"Octopus\"[Organism]"
+    },
+    {
+      "from": "Loligo[Organism]",
+      "to": "\"Loligo\"[Organism]"
+    },
+    {
+      "from": "Scomber[Organism]",
+      "to": "\"Scomber\"[Organism]"
+    },
+    {
+      "from": "Oncorhynchus[Organism]",
+      "to": "\"Oncorhynchus\"[Organism]"
+    },
+    {
+      "from": "Acanthopagrus[Organism]",
+      "to": "\"Acanthopagrus\"[Organism]"
+    },
+    {
+      "from": "Engraulis[Organism]",
+      "to": "\"Engraulis\"[Organism]"
+    },
+    {
+      "from": "Sardinops[Organism]",
+      "to": "\"Sardinops\"[Organism]"
+    },
+    {
+      "from": "Lateolabrax[Organism]",
+      "to": "\"Lateolabrax\"[Organism]"
+    },
+    {
+      "from": "Chelonia[Organism]",
+      "to": "\"Chelonia\"[Organism]"
+    },
+    {
+      "from": "Delphinus[Organism]",
+      "to": "\"Delphinus\"[Organism]"
+    },
+    {
+      "from": "Zostera[Organism]",
+      "to": "\"Zostera\"[Organism]"
+    },
+    {
+      "from": "Ulva[Organism]",
+      "to": "\"Ulva\"[Organism]"
+    },
+    {
+      "from": "Laminaria[Organism]",
+      "to": "\"Laminaria\"[Organism]"
+    },
+    {
+      "from": "Pyropia[Organism]",
+      "to": "\"Pyropia\"[Organism]"
+    },
+    {
+      "from": "Skeletonema[Organism]",
+      "to": "\"Skeletonema\"[Organism]"
+    },
+    {
+      "from": "Symbiodinium[Organism]",
+      "to": "\"Symbiodinium\"[Organism]"
+    }
+  ],
+  "translationstack": [
+    {
+      "term": "\"Aurelia\"[Organism]",
+      "field": "Organism",
+      "count": "304048",
+      "explode": "Y"
+    },
+    {
+      "term": "\"Acropora\"[Organism]",
+      "field": "Organism",
+      "count": "662373",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Actinia\"[Organism]",
+      "field": "Organism",
+      "count": "39110",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Mytilus\"[Organism]",
+      "field": "Organism",
+      "count": "530513",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Echinometra\"[Organism]",
+      "field": "Organism",
+      "count": "2361",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Patiria\"[Organism]",
+      "field": "Organism",
+      "count": "375105",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Strongylocentrotus\"[Organism]",
+      "field": "Organism",
+      "count": "305375",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Holothuria\"[Organism]",
+      "field": "Organism",
+      "count": "10826",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Palaemon\"[Organism]",
+      "field": "Organism",
+      "count": "70594",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Penaeus\"[Organism]",
+      "field": "Organism",
+      "count": "750003",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Portunus\"[Organism]",
+      "field": "Organism",
+      "count": "64761",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Capitella\"[Organism]",
+      "field": "Organism",
+      "count": "160588",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Perinereis\"[Organism]",
+      "field": "Organism",
+      "count": "4093",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Megabalanus\"[Organism]",
+      "field": "Organism",
+      "count": "604",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Haliotis\"[Organism]",
+      "field": "Organism",
+      "count": "272390",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Octopus\"[Organism]",
+      "field": "Organism",
+      "count": "152432",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Loligo\"[Organism]",
+      "field": "Organism",
+      "count": "903",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Scomber\"[Organism]",
+      "field": "Organism",
+      "count": "76220",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Oncorhynchus\"[Organism]",
+      "field": "Organism",
+      "count": "2275372",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Acanthopagrus\"[Organism]",
+      "field": "Organism",
+      "count": "69101",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Engraulis\"[Organism]",
+      "field": "Organism",
+      "count": "54838",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Sardinops\"[Organism]",
+      "field": "Organism",
+      "count": "1336",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Lateolabrax\"[Organism]",
+      "field": "Organism",
+      "count": "2156",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Chelonia\"[Organism]",
+      "field": "Organism",
+      "count": "226789",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Delphinus\"[Organism]",
+      "field": "Organism",
+      "count": "49893",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Zostera\"[Organism]",
+      "field": "Organism",
+      "count": "249482",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Ulva\"[Organism]",
+      "field": "Organism",
+      "count": "21288",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Laminaria\"[Organism]",
+      "field": "Organism",
+      "count": "37882",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Pyropia\"[Organism]",
+      "field": "Organism",
+      "count": "61167",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Skeletonema\"[Organism]",
+      "field": "Organism",
+      "count": "274559",
+      "explode": "Y"
+    },
+    "OR",
+    {
+      "term": "\"Symbiodinium\"[Organism]",
+      "field": "Organism",
+      "count": "1260528",
+      "explode": "Y"
+    },
+    "OR",
+    "GROUP",
+    {
+      "term": "mitochondrion[filter]",
+      "field": "filter",
+      "count": "8517165",
+      "explode": "N"
+    },
+    "AND",
+    {
+      "term": "refseq[filter]",
+      "field": "filter",
+      "count": "156422778",
+      "explode": "N"
+    },
+    "AND",
+    {
+      "term": "00000012000[SLEN]",
+      "field": "SLEN",
+      "count": "0",
+      "explode": "N"
+    },
+    {
+      "term": "00000200000[SLEN]",
+      "field": "SLEN",
+      "count": "0",
+      "explode": "N"
+    },
+    "RANGE",
+    "AND"
+  ],
+  "querytranslation": "(\"Aurelia\"[Organism] OR \"Acropora\"[Organism] OR \"Actinia\"[Organism] OR \"Mytilus\"[Organism] OR \"Echinometra\"[Organism] OR \"Patiria\"[Organism] OR \"Strongylocentrotus\"[Organism] OR \"Holothuria\"[Organism] OR \"Palaemon\"[Organism] OR \"Penaeus\"[Organism] OR \"Portunus\"[Organism] OR \"Capitella\"[Organism] OR \"Perinereis\"[Organism] OR \"Megabalanus\"[Organism] OR \"Haliotis\"[Organism] OR \"Octopus\"[Organism] OR \"Loligo\"[Organism] OR \"Scomber\"[Organism] OR \"Oncorhynchus\"[Organism] OR \"Acanthopagrus\"[Organism] OR \"Engraulis\"[Organism] OR \"Sardinops\"[Organism] OR \"Lateolabrax\"[Organism] OR \"Chelonia\"[Organism] OR \"Delphinus\"[Organism] OR \"Zostera\"[Organism] OR \"Ulva\"[Organism] OR \"Laminaria\"[Organism] OR \"Pyropia\"[Organism] OR \"Skeletonema\"[Organism] OR \"Symbiodinium\"[Organism]) AND mitochondrion[filter] AND refseq[filter] AND 00000012000[SLEN] : 00000200000[SLEN]"
+}

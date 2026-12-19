@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+results/scan
+fresh_raw/
+example.tsv
+.env
+*.log
+*.zip
+.venv/

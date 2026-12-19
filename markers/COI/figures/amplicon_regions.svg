@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1330" height="334" viewBox="0 0 1330 334" role="img">
+<title>MiOyster  ·  COI 扩增区间</title><rect width="100%" height="100%" fill="#f7fbff" rx="14"/>
+<g font-family="Arial, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="24" y="38" font-size="25" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">MiOyster  ·  COI 扩增区间</text>
+<text x="24" y="67" font-size="16" fill="#466378" text-anchor="start" font-weight="normal" font-style="normal">参考序列  Magallana gigas  KJ855241.1     ·     COI 编码区坐标从 1 开始，含两端。箭头表示引物延伸方向。</text>
+<text x="24" y="113" font-size="16" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">引物方案</text>
+<text x="1080" y="113" font-size="16" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">总长 / 去引物长度（bp）</text>
+<text x="270.0" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">150</text>
+<rect x="270.0" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="376.8571428571429" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">200</text>
+<rect x="376.8571428571429" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="483.7142857142857" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">250</text>
+<rect x="483.7142857142857" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="590.5714285714286" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">300</text>
+<rect x="590.5714285714286" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="697.4285714285714" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">350</text>
+<rect x="697.4285714285714" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="804.2857142857143" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">400</text>
+<rect x="804.2857142857143" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="911.1428571428571" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">450</text>
+<rect x="911.1428571428571" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="1018.0" y="111" font-size="14" fill="#466378" text-anchor="middle" font-weight="normal" font-style="normal">500</text>
+<rect x="1018.0" y="119" width="1" height="174" fill="#dae6ed" stroke="none" stroke-width="1.6"/>
+<text x="24" y="171" font-size="17" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">MiOyster-COI-SD</text>
+<rect x="708.1142857142856" y="161" width="254.32000000000005" height="10" fill="#b4d9dd" stroke="none" stroke-width="1.6"/>
+<path fill="#086b69" d="M 661.0971428571429 157 H 698.1142857142856 V 152 L 708.1142857142856 166 L 698.1142857142856 180 V 175 H 661.0971428571429 Z"/>
+<text x="684.6057142857143" y="147" font-size="14" fill="#086b69" text-anchor="middle" font-weight="bold" font-style="normal">F   334–355</text>
+<path fill="#225985" d="M 1009.4514285714286 157 H 972.4342857142857 V 152 L 962.4342857142857 166 L 972.4342857142857 180 V 175 H 1009.4514285714286 Z"/>
+<text x="985.9428571428571" y="147" font-size="14" fill="#225985" text-anchor="middle" font-weight="bold" font-style="normal">R   496–475</text>
+<text x="1080" y="172" font-size="18" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">163   /   119</text>
+<text x="24" y="255" font-size="17" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">MiOyster-COI-LD</text>
+<rect x="370.4457142857143" y="245" width="540.6971428571428" height="10" fill="#b4d9dd" stroke="none" stroke-width="1.6"/>
+<path fill="#086b69" d="M 323.42857142857144 241 H 360.4457142857143 V 236 L 370.4457142857143 250 L 360.4457142857143 264 V 259 H 323.42857142857144 Z"/>
+<text x="346.9371428571429" y="231" font-size="14" fill="#086b69" text-anchor="middle" font-weight="bold" font-style="normal">F   176–197</text>
+<path fill="#225985" d="M 953.8857142857142 241 H 921.1428571428571 V 236 L 911.1428571428571 250 L 921.1428571428571 264 V 259 H 953.8857142857142 Z"/>
+<text x="932.5142857142857" y="231" font-size="14" fill="#225985" text-anchor="middle" font-weight="bold" font-style="normal">R   470–451</text>
+<text x="1080" y="256" font-size="18" fill="#18394f" text-anchor="start" font-weight="bold" font-style="normal">295   /   253</text>
+<text x="24" y="312" font-size="15" fill="#466378" text-anchor="start" font-weight="normal" font-style="normal">浅色区为去除两端引物后的参考片段。长度不含接头与标签。</text>
+</g></svg>

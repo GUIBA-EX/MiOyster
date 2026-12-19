@@ -1,0 +1,166 @@
+assay	label1	label2	paired	COI_same_length	COI_Hamming	COI_zero	SD16S_same_length	SD16S_Hamming	SD16S_zero
+MiOyster-COI-SD	Crassostrea tulipa	Crassostrea virginica	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana angulata	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana ariakensis	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana belcheri	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana bilineata	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana gigas	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana hongkongensis	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana nippona	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana saidii	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea tulipa	Magallana sikamea	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana angulata	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana ariakensis	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana belcheri	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana bilineata	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana gigas	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana hongkongensis	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana nippona	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana saidii	0	0		0	0		0
+MiOyster-COI-SD	Crassostrea virginica	Magallana sikamea	0	0		0	0		0
+MiOyster-COI-SD	Magallana angulata	Magallana ariakensis	42	42	14–16	0	42	9–11	0
+MiOyster-COI-SD	Magallana angulata	Magallana belcheri	6	6	20–21	0	6	9–10	0
+MiOyster-COI-SD	Magallana angulata	Magallana bilineata	12	12	17–18	0	12	11–13	0
+MiOyster-COI-SD	Magallana angulata	Magallana gigas	48	48	1–2	0	48	2–3	0
+MiOyster-COI-SD	Magallana angulata	Magallana hongkongensis	42	42	17–18	0	42	6–7	0
+MiOyster-COI-SD	Magallana angulata	Magallana nippona	6	6	15–16	0	6	7–8	0
+MiOyster-COI-SD	Magallana angulata	Magallana saidii	18	18	14–15	0	18	13–14	0
+MiOyster-COI-SD	Magallana angulata	Magallana sikamea	36	36	13–15	0	36	4–5	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana belcheri	7	7	17–18	0	7	11–12	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana bilineata	14	14	11–12	0	14	14	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana gigas	56	56	13–14	0	56	9–10	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana hongkongensis	49	49	14–15	0	49	6–7	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana nippona	7	7	15–16	0	7	9–10	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana saidii	21	21	12–13	0	21	14–15	0
+MiOyster-COI-SD	Magallana ariakensis	Magallana sikamea	42	42	15–17	0	42	11–12	0
+MiOyster-COI-SD	Magallana belcheri	Magallana bilineata	2	2	17	0	2	13–14	0
+MiOyster-COI-SD	Magallana belcheri	Magallana gigas	8	8	19	0	8	11	0
+MiOyster-COI-SD	Magallana belcheri	Magallana hongkongensis	7	7	21	0	7	9	0
+MiOyster-COI-SD	Magallana belcheri	Magallana nippona	1	1	20	0	1	10	0
+MiOyster-COI-SD	Magallana belcheri	Magallana saidii	3	3	22	0	3	14	0
+MiOyster-COI-SD	Magallana belcheri	Magallana sikamea	6	6	22–23	0	6	11	0
+MiOyster-COI-SD	Magallana bilineata	Magallana gigas	16	16	16	0	16	11–12	0
+MiOyster-COI-SD	Magallana bilineata	Magallana hongkongensis	14	14	15	0	14	11–12	0
+MiOyster-COI-SD	Magallana bilineata	Magallana nippona	2	2	17	0	2	12–13	0
+MiOyster-COI-SD	Magallana bilineata	Magallana saidii	6	6	18	0	6	14–15	0
+MiOyster-COI-SD	Magallana bilineata	Magallana sikamea	12	12	22	0	12	9–10	0
+MiOyster-COI-SD	Magallana gigas	Magallana hongkongensis	56	56	17	0	56	6	0
+MiOyster-COI-SD	Magallana gigas	Magallana nippona	8	8	15	0	8	9	0
+MiOyster-COI-SD	Magallana gigas	Magallana saidii	24	24	13	0	24	13	0
+MiOyster-COI-SD	Magallana gigas	Magallana sikamea	48	48	12–13	0	48	4	0
+MiOyster-COI-SD	Magallana hongkongensis	Magallana nippona	7	7	14	0	7	5	0
+MiOyster-COI-SD	Magallana hongkongensis	Magallana saidii	21	21	19	0	21	11	0
+MiOyster-COI-SD	Magallana hongkongensis	Magallana sikamea	42	42	20	0	42	8	0
+MiOyster-COI-SD	Magallana nippona	Magallana saidii	3	3	13	0	3	12	0
+MiOyster-COI-SD	Magallana nippona	Magallana sikamea	6	6	17–18	0	6	9	0
+MiOyster-COI-SD	Magallana saidii	Magallana sikamea	18	18	17–18	0	18	13	0
+MiOyster-COI-LD	Crassostrea tulipa	Crassostrea virginica	1	1	59	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana angulata	6	6	58	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana ariakensis	7	7	63–64	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana belcheri	1	1	59	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana bilineata	2	2	59	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana gigas	8	8	59–60	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana hongkongensis	7	7	60	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana nippona	1	1	64	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana saidii	3	3	55	0	0		0
+MiOyster-COI-LD	Crassostrea tulipa	Magallana sikamea	6	6	55–58	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana angulata	6	6	58–59	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana ariakensis	7	7	60–61	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana belcheri	1	1	61	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana bilineata	2	2	58	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana gigas	8	8	57–58	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana hongkongensis	7	7	58	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana nippona	1	1	59	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana saidii	3	3	65	0	0		0
+MiOyster-COI-LD	Crassostrea virginica	Magallana sikamea	6	6	59–62	0	0		0
+MiOyster-COI-LD	Magallana angulata	Magallana ariakensis	42	42	37–40	0	42	9–11	0
+MiOyster-COI-LD	Magallana angulata	Magallana belcheri	6	6	38–40	0	6	9–10	0
+MiOyster-COI-LD	Magallana angulata	Magallana bilineata	12	12	39–40	0	12	11–13	0
+MiOyster-COI-LD	Magallana angulata	Magallana gigas	48	48	6–9	0	48	2–3	0
+MiOyster-COI-LD	Magallana angulata	Magallana hongkongensis	42	42	32–33	0	42	6–7	0
+MiOyster-COI-LD	Magallana angulata	Magallana nippona	6	6	40–41	0	6	7–8	0
+MiOyster-COI-LD	Magallana angulata	Magallana saidii	18	18	34–35	0	18	13–14	0
+MiOyster-COI-LD	Magallana angulata	Magallana sikamea	36	36	24–28	0	36	4–5	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana belcheri	7	7	39–40	0	7	11–12	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana bilineata	14	14	34–37	0	14	14	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana gigas	56	56	37–39	0	56	9–10	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana hongkongensis	49	49	30–31	0	49	6–7	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana nippona	7	7	36–37	0	7	9–10	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana saidii	21	21	26–27	0	21	14–15	0
+MiOyster-COI-LD	Magallana ariakensis	Magallana sikamea	42	42	39–42	0	42	11–12	0
+MiOyster-COI-LD	Magallana belcheri	Magallana bilineata	2	2	34–35	0	2	13–14	0
+MiOyster-COI-LD	Magallana belcheri	Magallana gigas	8	8	40–41	0	8	11	0
+MiOyster-COI-LD	Magallana belcheri	Magallana hongkongensis	7	7	40	0	7	9	0
+MiOyster-COI-LD	Magallana belcheri	Magallana nippona	1	1	36	0	1	10	0
+MiOyster-COI-LD	Magallana belcheri	Magallana saidii	3	3	40	0	3	14	0
+MiOyster-COI-LD	Magallana belcheri	Magallana sikamea	6	6	36–40	0	6	11	0
+MiOyster-COI-LD	Magallana bilineata	Magallana gigas	16	16	40–41	0	16	11–12	0
+MiOyster-COI-LD	Magallana bilineata	Magallana hongkongensis	14	14	35–37	0	14	11–12	0
+MiOyster-COI-LD	Magallana bilineata	Magallana nippona	2	2	36	0	2	12–13	0
+MiOyster-COI-LD	Magallana bilineata	Magallana saidii	6	6	36–38	0	6	14–15	0
+MiOyster-COI-LD	Magallana bilineata	Magallana sikamea	12	12	40–43	0	12	9–10	0
+MiOyster-COI-LD	Magallana gigas	Magallana hongkongensis	56	56	30–31	0	56	6	0
+MiOyster-COI-LD	Magallana gigas	Magallana nippona	8	8	38–39	0	8	9	0
+MiOyster-COI-LD	Magallana gigas	Magallana saidii	24	24	36–37	0	24	13	0
+MiOyster-COI-LD	Magallana gigas	Magallana sikamea	48	48	27–30	0	48	4	0
+MiOyster-COI-LD	Magallana hongkongensis	Magallana nippona	7	7	27	0	7	5	0
+MiOyster-COI-LD	Magallana hongkongensis	Magallana saidii	21	21	30	0	21	11	0
+MiOyster-COI-LD	Magallana hongkongensis	Magallana sikamea	42	42	31–34	0	42	8	0
+MiOyster-COI-LD	Magallana nippona	Magallana saidii	3	3	32	0	3	12	0
+MiOyster-COI-LD	Magallana nippona	Magallana sikamea	6	6	37–41	0	6	9	0
+MiOyster-COI-LD	Magallana saidii	Magallana sikamea	18	18	39–42	0	18	13	0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Crassostrea virginica	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana angulata	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana ariakensis	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana belcheri	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana bilineata	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana gigas	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana hongkongensis	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana nippona	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana saidii	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Magallana sikamea	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana angulata	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana ariakensis	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana belcheri	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana bilineata	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana gigas	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana hongkongensis	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana nippona	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana saidii	0	0		0	0		0
+MiOyster-COI-SD-Mix	Crassostrea virginica	Magallana sikamea	0	0		0	0		0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana ariakensis	42	42	14–16	0	42	9–11	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana belcheri	6	6	20–21	0	6	9–10	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana bilineata	12	12	17–18	0	12	11–13	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana gigas	48	48	1–2	0	48	2–3	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana hongkongensis	42	42	17–18	0	42	6–7	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana nippona	6	6	15–16	0	6	7–8	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana saidii	18	18	14–15	0	18	13–14	0
+MiOyster-COI-SD-Mix	Magallana angulata	Magallana sikamea	36	36	13–15	0	36	4–5	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana belcheri	7	7	17–18	0	7	11–12	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana bilineata	14	14	11–12	0	14	14	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana gigas	56	56	13–14	0	56	9–10	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana hongkongensis	49	49	14–15	0	49	6–7	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana nippona	7	7	15–16	0	7	9–10	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana saidii	21	21	12–13	0	21	14–15	0
+MiOyster-COI-SD-Mix	Magallana ariakensis	Magallana sikamea	42	42	15–17	0	42	11–12	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana bilineata	2	2	17	0	2	13–14	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana gigas	8	8	19	0	8	11	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana hongkongensis	7	7	21	0	7	9	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana nippona	1	1	20	0	1	10	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana saidii	3	3	22	0	3	14	0
+MiOyster-COI-SD-Mix	Magallana belcheri	Magallana sikamea	6	6	22–23	0	6	11	0
+MiOyster-COI-SD-Mix	Magallana bilineata	Magallana gigas	16	16	16	0	16	11–12	0
+MiOyster-COI-SD-Mix	Magallana bilineata	Magallana hongkongensis	14	14	15	0	14	11–12	0
+MiOyster-COI-SD-Mix	Magallana bilineata	Magallana nippona	2	2	17	0	2	12–13	0
+MiOyster-COI-SD-Mix	Magallana bilineata	Magallana saidii	6	6	18	0	6	14–15	0
+MiOyster-COI-SD-Mix	Magallana bilineata	Magallana sikamea	12	12	22	0	12	9–10	0
+MiOyster-COI-SD-Mix	Magallana gigas	Magallana hongkongensis	56	56	17	0	56	6	0
+MiOyster-COI-SD-Mix	Magallana gigas	Magallana nippona	8	8	15	0	8	9	0
+MiOyster-COI-SD-Mix	Magallana gigas	Magallana saidii	24	24	13	0	24	13	0
+MiOyster-COI-SD-Mix	Magallana gigas	Magallana sikamea	48	48	12–13	0	48	4	0
+MiOyster-COI-SD-Mix	Magallana hongkongensis	Magallana nippona	7	7	14	0	7	5	0
+MiOyster-COI-SD-Mix	Magallana hongkongensis	Magallana saidii	21	21	19	0	21	11	0
+MiOyster-COI-SD-Mix	Magallana hongkongensis	Magallana sikamea	42	42	20	0	42	8	0
+MiOyster-COI-SD-Mix	Magallana nippona	Magallana saidii	3	3	13	0	3	12	0
+MiOyster-COI-SD-Mix	Magallana nippona	Magallana sikamea	6	6	17–18	0	6	9	0
+MiOyster-COI-SD-Mix	Magallana saidii	Magallana sikamea	18	18	17–18	0	18	13	0

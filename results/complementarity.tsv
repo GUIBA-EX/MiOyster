@@ -1,0 +1,51 @@
+first	second	accession	label	first_result	second_result	first_edge	second_edge
+MiOyster-16S-S	Gense2021	AY007426.1	Magallana nippona	unknown	exact		0
+MiOyster-16S-S	Gense2021	AY007427.1	Magallana ariakensis	unknown	exact		0
+MiOyster-16S-S	Gense2021	EF122383.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-S	Gense2021	EF122384.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	Gense2021	MT350569.1	Magallana gigas	exact	unknown	0	
+MiOyster-16S-S	Gense2021	MT579756.1	Magallana bilineata	exact	unknown	0	
+MiOyster-16S-S	Gense2021	OR750429.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	Gense2021	OR750431.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	Gense2021	OR750432.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	Gense2021	OR750444.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-S	Gense2021	OR750446.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-S	Gense2021	OR750451.1	Magallana gigas	exact	mapped_no_model_product	0	0
+MiOyster-16S-S	Gense2021	PQ999888.1	Magallana bilineata	mapped_no_model_product	exact	0	0
+MiOyster-16S-SD	Gense2021	AY007426.1	Magallana nippona	unknown	exact		0
+MiOyster-16S-SD	Gense2021	AY007427.1	Magallana ariakensis	unknown	exact		0
+MiOyster-16S-SD	Gense2021	EF122383.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-SD	Gense2021	EF122384.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-SD	Gense2021	MT350569.1	Magallana gigas	exact	unknown	0	
+MiOyster-16S-SD	Gense2021	MT579756.1	Magallana bilineata	exact	unknown	0	
+MiOyster-16S-SD	Gense2021	OR750429.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-SD	Gense2021	OR750431.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-SD	Gense2021	OR750432.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-SD	Gense2021	OR750444.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-SD	Gense2021	OR750446.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-SD	Gense2021	OR750451.1	Magallana gigas	exact	mapped_no_model_product	0	0
+MiOyster-16S-SD	Gense2021	PQ999888.1	Magallana bilineata	mapped_no_model_product	exact	0	0
+MiOyster-16S-S	MiOyster-16S-XS	AY007426.1	Magallana nippona	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XS	AY007427.1	Magallana ariakensis	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XS	EF122383.1	Magallana belcheri	unknown	wc2_only		0
+MiOyster-16S-S	MiOyster-16S-XS	EF122384.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	MiOyster-16S-XS	OR750429.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XS	OR750431.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XS	OR750432.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XS	OR750444.1	Magallana belcheri	unknown	wc2_only		1
+MiOyster-16S-S	MiOyster-16S-XS	OR750446.1	Magallana belcheri	unknown	wc2_only		1
+MiOyster-16S-S	MiOyster-16S-XS	PQ999888.1	Magallana bilineata	mapped_no_model_product	exact	0	0
+MiOyster-16S-S	MiOyster-16S-XS	PV132361.1	Magallana angulata	exact	mapped_no_model_product	0	0
+MiOyster-16S-S	MiOyster-16S-XS	PV132372.1	Magallana sikamea	exact	mapped_no_model_product	0	0
+MiOyster-16S-S	MiOyster-16S-XSD	AY007426.1	Magallana nippona	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	AY007427.1	Magallana ariakensis	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	EF122383.1	Magallana belcheri	unknown	exact		0
+MiOyster-16S-S	MiOyster-16S-XSD	EF122384.1	Magallana bilineata	unknown	exact		0
+MiOyster-16S-S	MiOyster-16S-XSD	OR750429.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	OR750431.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	OR750432.1	Magallana bilineata	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	OR750444.1	Magallana belcheri	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	OR750446.1	Magallana belcheri	unknown	exact		1
+MiOyster-16S-S	MiOyster-16S-XSD	PQ999888.1	Magallana bilineata	mapped_no_model_product	exact	0	0
+MiOyster-16S-S	MiOyster-16S-XSD	PV132361.1	Magallana angulata	exact	mapped_no_model_product	0	0
+MiOyster-16S-S	MiOyster-16S-XSD	PV132372.1	Magallana sikamea	exact	mapped_no_model_product	0	0

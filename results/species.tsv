@@ -1,0 +1,463 @@
+assay	label	group	layer	raw_accessions	mapped	evaluable_or_positive	unknown	mapped_representative	representative_exact	n	exact	wc1	wc2	gt2	wc2_free	wc3_free	gt2_free	multiple	bp	insert_bp	unique_inserts
+MiOyster-16S-S	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	0	9	0	9	9	9	9	9	9	0	165	125	1
+MiOyster-16S-S	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	0	9	0	9	9	9	9	9	9	0	165	125	1
+MiOyster-16S-S	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	0	1	0	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-S	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	0	1	0	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-S	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	0	1	0	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-S	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	0	1	0	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-S	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	1	23	1	23	23	23	23	23	23	0	161-168	121-128	9
+MiOyster-16S-S	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	0	1	0	1	1	1	1	1	1	0	167	127	1
+MiOyster-16S-S	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	1	24	1	24	24	24	24	24	24	0	161-168	121-128	10
+MiOyster-16S-S	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	162	122	1
+MiOyster-16S-S	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-S	Crassostrea tulipa	Atlantic	fragment	42	30	30	1	MF663012.1	1	31	30	30	30	30	30	30	30	0	166-167	126-127	3
+MiOyster-16S-S	Crassostrea tulipa	Atlantic	combined	44	31	31	1	NC_027653.1	1	32	31	31	31	31	31	31	31	0	166-167	126-127	3
+MiOyster-16S-S	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	0	1	0	1	1	1	1	1	1	0	168	128	1
+MiOyster-16S-S	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	0	3	0	2	2	2	2	2	2	0	168	128	2
+MiOyster-16S-S	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	0	4	0	3	3	3	3	3	3	0	168	128	2
+MiOyster-16S-S	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	162	122	2
+MiOyster-16S-S	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	10	10	10	10	10	10	10	0	153-162	113-122	3
+MiOyster-16S-S	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	17	17	17	17	17	17	17	0	153-162	113-122	4
+MiOyster-16S-S	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	162	122	2
+MiOyster-16S-S	Magallana ariakensis	WP	fragment	59	35	35	2	MZ230631.1	1	37	35	35	35	35	35	35	35	0	162-163	122-123	12
+MiOyster-16S-S	Magallana ariakensis	WP	combined	67	42	42	2	NC_012650.1	1	44	42	42	42	42	42	42	42	0	162-163	122-123	12
+MiOyster-16S-S	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana belcheri	WP	fragment	23	8	8	3	KX961674.1	1	11	8	8	8	8	8	8	8	0	162	122	2
+MiOyster-16S-S	Magallana belcheri	WP	combined	24	9	9	3	MH051332.1	1	12	9	9	9	9	9	9	9	0	162	122	2
+MiOyster-16S-S	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	162	122	2
+MiOyster-16S-S	Magallana bilineata	WP	fragment	81	31	31	4	MN508435.1	1	35	30	30	30	30	30	30	30	0	162	122	2
+MiOyster-16S-S	Magallana bilineata	WP	combined	84	33	33	4	NC_013997.1	1	37	32	32	32	32	32	32	32	0	162	122	2
+MiOyster-16S-S	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	162	122	2
+MiOyster-16S-S	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	162	122	2
+MiOyster-16S-S	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	162	122	1
+MiOyster-16S-S	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	37	37	37	37	37	37	37	0	162	122	9
+MiOyster-16S-S	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	162	122	1
+MiOyster-16S-S	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	48	48	48	48	48	48	48	0	162	122	9
+MiOyster-16S-S	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	163	123	1
+MiOyster-16S-S	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-S	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	163	123	1
+MiOyster-16S-S	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	162	122	1
+MiOyster-16S-S	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	162	122	7
+MiOyster-16S-S	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	162	122	7
+MiOyster-16S-S	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana nippona	WP	fragment	3	2	2	1	FJ743508.1	1	3	2	2	2	2	2	2	2	0	162	122	2
+MiOyster-16S-S	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana nippona	WP	combined	6	4	4	1	NC_015248.1	1	5	4	4	4	4	4	4	4	0	162	122	2
+MiOyster-16S-S	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	162	122	1
+MiOyster-16S-S	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-S	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	162	122	1
+MiOyster-16S-S	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	162	122	1
+MiOyster-16S-S	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	13	13	13	13	13	13	13	0	153-162	113-122	3
+MiOyster-16S-S	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	19	19	19	19	19	19	19	0	153-162	113-122	3
+MiOyster-16S-S	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	163	123	5
+MiOyster-16S-S	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	163	123	5
+MiOyster-16S-S	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	162-167	122-127	5
+MiOyster-16S-S	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	162-167	122-127	5
+MiOyster-16S-S	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	167	127	1
+MiOyster-16S-S	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	167	127	1
+MiOyster-16S-S	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	1	1	1	1	1	1	1	1	1	0	167	127	1
+MiOyster-16S-S	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	1	26	26	26	26	26	26	26	26	0	167	127	4
+MiOyster-16S-S	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	1	27	27	27	27	27	27	27	27	0	167	127	5
+MiOyster-16S-S	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	167	127	2
+MiOyster-16S-S	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	167	127	2
+MiOyster-16S-SD	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	165	125	1
+MiOyster-16S-SD	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	165	125	1
+MiOyster-16S-SD	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-SD	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-SD	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-SD	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-SD	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	1	23	23	23	23	23	23	23	23	0	161-168	121-128	9
+MiOyster-16S-SD	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	1	1	1	1	1	1	1	1	1	0	167	127	1
+MiOyster-16S-SD	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	1	24	24	24	24	24	24	24	24	0	161-168	121-128	10
+MiOyster-16S-SD	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	162	122	1
+MiOyster-16S-SD	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	1	1	1	1	1	1	1	1	1	0	166	126	1
+MiOyster-16S-SD	Crassostrea tulipa	Atlantic	fragment	42	30	30	1	MF663012.1	1	31	30	30	30	30	30	30	30	0	166-167	126-127	3
+MiOyster-16S-SD	Crassostrea tulipa	Atlantic	combined	44	31	31	1	NC_027653.1	1	32	31	31	31	31	31	31	31	0	166-167	126-127	3
+MiOyster-16S-SD	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	1	1	1	1	1	1	1	1	1	0	168	128	1
+MiOyster-16S-SD	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	1	3	2	2	2	2	2	2	2	0	168	128	2
+MiOyster-16S-SD	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	1	4	3	3	3	3	3	3	3	0	168	128	2
+MiOyster-16S-SD	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	162	122	2
+MiOyster-16S-SD	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	10	10	10	10	10	10	10	0	153-162	113-122	3
+MiOyster-16S-SD	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	17	17	17	17	17	17	17	0	153-162	113-122	4
+MiOyster-16S-SD	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	162	122	2
+MiOyster-16S-SD	Magallana ariakensis	WP	fragment	59	35	35	2	MZ230631.1	1	37	35	35	35	35	35	35	35	0	162-163	122-123	12
+MiOyster-16S-SD	Magallana ariakensis	WP	combined	67	42	42	2	NC_012650.1	1	44	42	42	42	42	42	42	42	0	162-163	122-123	12
+MiOyster-16S-SD	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana belcheri	WP	fragment	23	8	8	3	KX961674.1	1	11	8	8	8	8	8	8	8	0	162	122	2
+MiOyster-16S-SD	Magallana belcheri	WP	combined	24	9	9	3	MH051332.1	1	12	9	9	9	9	9	9	9	0	162	122	2
+MiOyster-16S-SD	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	162	122	2
+MiOyster-16S-SD	Magallana bilineata	WP	fragment	81	31	31	4	MN508435.1	1	35	30	30	30	30	30	30	30	0	162	122	2
+MiOyster-16S-SD	Magallana bilineata	WP	combined	84	33	33	4	NC_013997.1	1	37	32	32	32	32	32	32	32	0	162	122	2
+MiOyster-16S-SD	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	162	122	2
+MiOyster-16S-SD	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	162	122	2
+MiOyster-16S-SD	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	162	122	1
+MiOyster-16S-SD	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	37	37	37	37	37	37	37	0	162	122	9
+MiOyster-16S-SD	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	162	122	1
+MiOyster-16S-SD	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	48	48	48	48	48	48	48	0	162	122	9
+MiOyster-16S-SD	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	163	123	1
+MiOyster-16S-SD	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-SD	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	163	123	1
+MiOyster-16S-SD	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	162	122	1
+MiOyster-16S-SD	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	162	122	7
+MiOyster-16S-SD	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	162	122	7
+MiOyster-16S-SD	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana nippona	WP	fragment	3	2	2	1	FJ743508.1	1	3	2	2	2	2	2	2	2	0	162	122	2
+MiOyster-16S-SD	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana nippona	WP	combined	6	4	4	1	NC_015248.1	1	5	4	4	4	4	4	4	4	0	162	122	2
+MiOyster-16S-SD	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	162	122	1
+MiOyster-16S-SD	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	162	122	1
+MiOyster-16S-SD	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	162	122	1
+MiOyster-16S-SD	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	162	122	1
+MiOyster-16S-SD	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	13	13	13	13	13	13	13	0	153-162	113-122	3
+MiOyster-16S-SD	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	19	19	19	19	19	19	19	0	153-162	113-122	3
+MiOyster-16S-SD	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	163	123	5
+MiOyster-16S-SD	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	163	123	5
+MiOyster-16S-SD	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	162-167	122-127	5
+MiOyster-16S-SD	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	162-167	122-127	5
+MiOyster-16S-SD	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	167	127	1
+MiOyster-16S-SD	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	167	127	1
+MiOyster-16S-SD	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	1	1	1	1	1	1	1	1	1	0	167	127	1
+MiOyster-16S-SD	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	1	26	26	26	26	26	26	26	26	0	167	127	4
+MiOyster-16S-SD	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	1	27	27	27	27	27	27	27	27	0	167	127	5
+MiOyster-16S-SD	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	167	127	2
+MiOyster-16S-SD	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	167	127	2
+MiOyster-16S-XS	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	0	9	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	0	9	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	0	23	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	0	24	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	139	95	1
+MiOyster-16S-XS	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea tulipa	Atlantic	fragment	42	31	31	0	MF663012.1	0	31	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea tulipa	Atlantic	combined	44	32	32	0	NC_027653.1	0	32	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	0	3	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	0	4	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	139	95	2
+MiOyster-16S-XS	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	9	9	9	9	9	10	10	0	139	95	2
+MiOyster-16S-XS	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	16	16	16	16	16	17	17	0	139	95	3
+MiOyster-16S-XS	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	139	95	2
+MiOyster-16S-XS	Magallana ariakensis	WP	fragment	59	36	36	1	MZ230631.1	1	37	36	36	36	36	36	36	36	0	139-140	95-96	12
+MiOyster-16S-XS	Magallana ariakensis	WP	combined	67	43	43	1	NC_012650.1	1	44	43	43	43	43	43	43	43	0	139-140	95-96	12
+MiOyster-16S-XS	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	0	1	0	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana belcheri	WP	fragment	23	11	11	0	KX961674.1	0	11	0	11	11	11	11	11	11	0	139	95	3
+MiOyster-16S-XS	Magallana belcheri	WP	combined	24	12	12	0	MH051332.1	0	12	0	12	12	12	12	12	12	0	139	95	3
+MiOyster-16S-XS	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	139	95	2
+MiOyster-16S-XS	Magallana bilineata	WP	fragment	81	35	35	0	MN508435.1	1	35	35	35	35	35	35	35	35	0	139	95	2
+MiOyster-16S-XS	Magallana bilineata	WP	combined	84	37	37	0	NC_013997.1	1	37	37	37	37	37	37	37	37	0	139	95	2
+MiOyster-16S-XS	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	4	5	5	5	5	5	5	0	139	95	1
+MiOyster-16S-XS	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	4	5	5	5	5	5	5	0	139	95	1
+MiOyster-16S-XS	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	139	95	1
+MiOyster-16S-XS	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	35	37	37	37	37	37	37	0	139	95	7
+MiOyster-16S-XS	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	139	95	1
+MiOyster-16S-XS	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	46	48	48	48	48	48	48	0	139	95	7
+MiOyster-16S-XS	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	140	96	1
+MiOyster-16S-XS	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XS	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	140	96	1
+MiOyster-16S-XS	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	139	95	1
+MiOyster-16S-XS	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	139	95	7
+MiOyster-16S-XS	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	139	95	7
+MiOyster-16S-XS	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana nippona	WP	fragment	3	3	3	0	FJ743508.1	1	3	3	3	3	3	3	3	3	0	139	95	2
+MiOyster-16S-XS	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana nippona	WP	combined	6	5	5	0	NC_015248.1	1	5	5	5	5	5	5	5	5	0	139	95	2
+MiOyster-16S-XS	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	0	3	0	0	3	3	3	3	3	0	139	95	1
+MiOyster-16S-XS	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	0	1	0	0	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XS	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	0	4	0	0	4	4	4	4	4	0	139	95	1
+MiOyster-16S-XS	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	139	95	1
+MiOyster-16S-XS	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	12	12	12	12	12	13	13	0	139	95	2
+MiOyster-16S-XS	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	18	18	18	18	18	19	19	0	139	95	2
+MiOyster-16S-XS	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	0	8	0	0	0	7	0	7	7	0			0
+MiOyster-16S-XS	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	0	8	0	0	0	7	0	7	7	0			0
+MiOyster-16S-XS	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	0	17	0	0	0	17	0	17	17	0			0
+MiOyster-16S-XS	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	0	17	0	0	0	17	0	17	17	0			0
+MiOyster-16S-XS	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XS	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XS	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	0	1	0	0	0	1	0	1	1	0			0
+MiOyster-16S-XS	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	0	26	0	0	0	17	0	16	17	0			0
+MiOyster-16S-XS	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	0	27	0	0	0	18	0	17	18	0			0
+MiOyster-16S-XS	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XS	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XSD	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	0	9	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	0	9	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	0	23	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	0	24	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	139	95	1
+MiOyster-16S-XSD	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea tulipa	Atlantic	fragment	42	31	31	0	MF663012.1	0	31	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea tulipa	Atlantic	combined	44	32	32	0	NC_027653.1	0	32	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	0	1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	0	3	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	0	4	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	139	95	2
+MiOyster-16S-XSD	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	9	9	9	9	9	10	10	0	139	95	2
+MiOyster-16S-XSD	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	16	16	16	16	16	17	17	0	139	95	3
+MiOyster-16S-XSD	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	139	95	2
+MiOyster-16S-XSD	Magallana ariakensis	WP	fragment	59	36	36	1	MZ230631.1	1	37	36	36	36	36	36	36	36	0	139-140	95-96	12
+MiOyster-16S-XSD	Magallana ariakensis	WP	combined	67	43	43	1	NC_012650.1	1	44	43	43	43	43	43	43	43	0	139-140	95-96	12
+MiOyster-16S-XSD	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana belcheri	WP	fragment	23	11	11	0	KX961674.1	1	11	11	11	11	11	11	11	11	0	139	95	3
+MiOyster-16S-XSD	Magallana belcheri	WP	combined	24	12	12	0	MH051332.1	1	12	12	12	12	12	12	12	12	0	139	95	3
+MiOyster-16S-XSD	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	139	95	2
+MiOyster-16S-XSD	Magallana bilineata	WP	fragment	81	35	35	0	MN508435.1	1	35	35	35	35	35	35	35	35	0	139	95	2
+MiOyster-16S-XSD	Magallana bilineata	WP	combined	84	37	37	0	NC_013997.1	1	37	37	37	37	37	37	37	37	0	139	95	2
+MiOyster-16S-XSD	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	4	5	5	5	5	5	5	0	139	95	1
+MiOyster-16S-XSD	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	4	5	5	5	5	5	5	0	139	95	1
+MiOyster-16S-XSD	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	139	95	1
+MiOyster-16S-XSD	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	35	37	37	37	37	37	37	0	139	95	7
+MiOyster-16S-XSD	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	139	95	1
+MiOyster-16S-XSD	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	46	48	48	48	48	48	48	0	139	95	7
+MiOyster-16S-XSD	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	140	96	1
+MiOyster-16S-XSD	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+MiOyster-16S-XSD	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	140	96	1
+MiOyster-16S-XSD	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	139	95	1
+MiOyster-16S-XSD	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	139	95	7
+MiOyster-16S-XSD	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	139	95	7
+MiOyster-16S-XSD	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana nippona	WP	fragment	3	3	3	0	FJ743508.1	1	3	3	3	3	3	3	3	3	0	139	95	2
+MiOyster-16S-XSD	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana nippona	WP	combined	6	5	5	0	NC_015248.1	1	5	5	5	5	5	5	5	5	0	139	95	2
+MiOyster-16S-XSD	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	139	95	1
+MiOyster-16S-XSD	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	139	95	1
+MiOyster-16S-XSD	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	139	95	1
+MiOyster-16S-XSD	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	139	95	1
+MiOyster-16S-XSD	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	12	12	12	12	12	13	13	0	139	95	2
+MiOyster-16S-XSD	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	18	18	18	18	18	19	19	0	139	95	2
+MiOyster-16S-XSD	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	0	8	0	0	0	7	0	7	7	0			0
+MiOyster-16S-XSD	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	0	8	0	0	0	7	0	7	7	0			0
+MiOyster-16S-XSD	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	0	17	0	0	0	17	0	17	17	0			0
+MiOyster-16S-XSD	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	0	17	0	0	0	17	0	17	17	0			0
+MiOyster-16S-XSD	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XSD	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XSD	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	0	1	0	0	0	1	0	1	1	0			0
+MiOyster-16S-XSD	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	0	26	0	0	0	26	0	25	26	0			0
+MiOyster-16S-XSD	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	0	27	0	0	0	27	0	26	27	0			0
+MiOyster-16S-XSD	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	0	3	0	0	0	3	0	3	3	0			0
+MiOyster-16S-XSD	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	0	3	0	0	0	3	0	3	3	0			0
+WP16S_v1	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	0	9	0	9	9	9	9	9	9	0	164	129	1
+WP16S_v1	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	0	9	0	9	9	9	9	9	9	0	164	129	1
+WP16S_v1	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	0	1	0	1	1	1	1	1	1	0	165	130	1
+WP16S_v1	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	0	1	0	1	1	1	1	1	1	0	165	130	1
+WP16S_v1	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	0	1	0	1	1	1	1	1	1	0	165	130	1
+WP16S_v1	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	0	1	0	1	1	1	1	1	1	0	165	130	1
+WP16S_v1	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	1	23	1	23	23	23	23	23	23	0	160-167	125-132	9
+WP16S_v1	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	0	1	0	1	1	1	1	1	1	0	166	131	1
+WP16S_v1	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	1	24	1	24	24	24	24	24	24	0	160-167	125-132	10
+WP16S_v1	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	161	126	1
+WP16S_v1	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+WP16S_v1	Crassostrea tulipa	Atlantic	fragment	42	30	30	1	MF663012.1	1	31	30	30	30	30	30	30	30	0	165-166	130-131	3
+WP16S_v1	Crassostrea tulipa	Atlantic	combined	44	31	31	1	NC_027653.1	1	32	31	31	31	31	31	31	31	0	165-166	130-131	3
+WP16S_v1	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	0	1	0	1	1	1	1	1	1	0	167	132	1
+WP16S_v1	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	0	3	0	2	2	2	2	2	2	0	167	132	2
+WP16S_v1	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	0	4	0	3	3	3	3	3	3	0	167	132	2
+WP16S_v1	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	161	126	2
+WP16S_v1	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	10	10	10	10	10	10	10	0	152-161	117-126	3
+WP16S_v1	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	17	17	17	17	17	17	17	0	152-161	117-126	4
+WP16S_v1	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	161	126	2
+WP16S_v1	Magallana ariakensis	WP	fragment	59	35	35	2	MZ230631.1	1	37	35	35	35	35	35	35	35	0	161-162	126-127	12
+WP16S_v1	Magallana ariakensis	WP	combined	67	42	42	2	NC_012650.1	1	44	42	42	42	42	42	42	42	0	161-162	126-127	12
+WP16S_v1	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana belcheri	WP	fragment	23	8	8	3	KX961674.1	1	11	8	8	8	8	8	8	8	0	161	126	2
+WP16S_v1	Magallana belcheri	WP	combined	24	9	9	3	MH051332.1	1	12	9	9	9	9	9	9	9	0	161	126	2
+WP16S_v1	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	161	126	2
+WP16S_v1	Magallana bilineata	WP	fragment	81	31	31	4	MN508435.1	1	35	30	30	30	30	30	31	30	0	161	126	2
+WP16S_v1	Magallana bilineata	WP	combined	84	33	33	4	NC_013997.1	1	37	32	32	32	32	32	33	32	0	161	126	2
+WP16S_v1	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	161	126	2
+WP16S_v1	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	161	126	2
+WP16S_v1	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	161	126	1
+WP16S_v1	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	37	37	37	37	37	37	37	0	161	126	9
+WP16S_v1	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	161	126	1
+WP16S_v1	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	48	48	48	48	48	48	48	0	161	126	9
+WP16S_v1	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	162	127	1
+WP16S_v1	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+WP16S_v1	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	162	127	1
+WP16S_v1	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	161	126	1
+WP16S_v1	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	161	126	7
+WP16S_v1	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	161	126	7
+WP16S_v1	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana nippona	WP	fragment	3	2	2	1	FJ743508.1	1	3	2	2	2	2	2	2	2	0	161	126	2
+WP16S_v1	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana nippona	WP	combined	6	4	4	1	NC_015248.1	1	5	4	4	4	4	4	4	4	0	161	126	2
+WP16S_v1	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	161	126	1
+WP16S_v1	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+WP16S_v1	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	161	126	1
+WP16S_v1	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	161	126	1
+WP16S_v1	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	13	13	13	13	13	13	13	0	152-161	117-126	3
+WP16S_v1	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	19	19	19	19	19	19	19	0	152-161	117-126	3
+WP16S_v1	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	162	127	5
+WP16S_v1	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	162	127	5
+WP16S_v1	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	161-166	126-131	5
+WP16S_v1	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	161-166	126-131	5
+WP16S_v1	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	166	131	1
+WP16S_v1	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	166	131	1
+WP16S_v1	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	1	1	1	1	1	1	1	1	1	0	166	131	1
+WP16S_v1	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	1	26	26	26	26	26	26	26	26	0	166	131	4
+WP16S_v1	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	1	27	27	27	27	27	27	27	27	0	166	131	5
+WP16S_v1	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	166	131	2
+WP16S_v1	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	166	131	2
+Global16S_v1	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	164	129	1
+Global16S_v1	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	164	129	1
+Global16S_v1	Crassostrea mangle	extension	fragment	1	1	1	0	PQ667772.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+Global16S_v1	Crassostrea mangle	extension	combined	1	1	1	0	PQ667772.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+Global16S_v1	Crassostrea praia	other_named	fragment	2	1	1	0	PQ667770.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+Global16S_v1	Crassostrea praia	other_named	combined	2	1	1	0	PQ667770.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+Global16S_v1	Crassostrea rhizophorae	extension	fragment	30	23	23	0	GU574706.1	1	23	23	23	23	23	23	23	23	0	160-167	125-132	9
+Global16S_v1	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	1	1	1	1	1	1	1	1	1	0	166	131	1
+Global16S_v1	Crassostrea rhizophorae	extension	combined	31	24	24	0	GU574706.1	1	24	24	24	24	24	24	24	24	0	160-167	125-132	10
+Global16S_v1	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	161	126	1
+Global16S_v1	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	1	1	1	1	1	1	1	1	1	0	165	130	1
+Global16S_v1	Crassostrea tulipa	Atlantic	fragment	42	30	30	1	MF663012.1	1	31	30	30	30	30	30	30	30	0	165-166	130-131	3
+Global16S_v1	Crassostrea tulipa	Atlantic	combined	44	31	31	1	NC_027653.1	1	32	31	31	31	31	31	31	31	0	165-166	130-131	3
+Global16S_v1	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	1	1	1	1	1	1	1	1	1	0	167	132	1
+Global16S_v1	Crassostrea virginica	Atlantic	fragment	3	2	2	1	KC429253.1	1	3	2	2	2	2	2	2	2	0	167	132	2
+Global16S_v1	Crassostrea virginica	Atlantic	combined	5	3	3	1	NC_007175.2	1	4	3	3	3	3	3	3	3	0	167	132	2
+Global16S_v1	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	161	126	2
+Global16S_v1	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	10	10	10	10	10	10	10	0	152-161	117-126	3
+Global16S_v1	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	17	17	17	17	17	17	17	0	152-161	117-126	4
+Global16S_v1	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	161	126	2
+Global16S_v1	Magallana ariakensis	WP	fragment	59	35	35	2	MZ230631.1	1	37	35	35	35	35	35	35	35	0	161-162	126-127	12
+Global16S_v1	Magallana ariakensis	WP	combined	67	42	42	2	NC_012650.1	1	44	42	42	42	42	42	42	42	0	161-162	126-127	12
+Global16S_v1	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana belcheri	WP	fragment	23	8	8	3	KX961674.1	1	11	8	8	8	8	8	8	8	0	161	126	2
+Global16S_v1	Magallana belcheri	WP	combined	24	9	9	3	MH051332.1	1	12	9	9	9	9	9	9	9	0	161	126	2
+Global16S_v1	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	161	126	2
+Global16S_v1	Magallana bilineata	WP	fragment	81	31	31	4	MN508435.1	1	35	30	30	30	30	30	31	30	0	161	126	2
+Global16S_v1	Magallana bilineata	WP	combined	84	33	33	4	NC_013997.1	1	37	32	32	32	32	32	33	32	0	161	126	2
+Global16S_v1	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	161	126	2
+Global16S_v1	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	161	126	2
+Global16S_v1	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	161	126	1
+Global16S_v1	Magallana gigas	WP	fragment	162	37	37	2	MF663018.1	1	39	37	37	37	37	37	37	37	0	161	126	9
+Global16S_v1	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	161	126	1
+Global16S_v1	Magallana gigas	WP	combined	174	48	48	2	NC_001276.1	1	50	48	48	48	48	48	48	48	0	161	126	9
+Global16S_v1	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	162	127	1
+Global16S_v1	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+Global16S_v1	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	162	127	1
+Global16S_v1	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	161	126	1
+Global16S_v1	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	161	126	7
+Global16S_v1	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	161	126	7
+Global16S_v1	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana nippona	WP	fragment	3	2	2	1	FJ743508.1	1	3	2	2	2	2	2	2	2	0	161	126	2
+Global16S_v1	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana nippona	WP	combined	6	4	4	1	NC_015248.1	1	5	4	4	4	4	4	4	4	0	161	126	2
+Global16S_v1	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	161	126	1
+Global16S_v1	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	161	126	1
+Global16S_v1	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	161	126	1
+Global16S_v1	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	161	126	1
+Global16S_v1	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	13	13	13	13	13	13	13	0	152-161	117-126	3
+Global16S_v1	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	19	19	19	19	19	19	19	0	152-161	117-126	3
+Global16S_v1	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	162	127	5
+Global16S_v1	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	162	127	5
+Global16S_v1	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	161-166	126-131	5
+Global16S_v1	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	161-166	126-131	5
+Global16S_v1	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	166	131	1
+Global16S_v1	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	166	131	1
+Global16S_v1	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	1	1	1	1	1	1	1	1	1	0	166	131	1
+Global16S_v1	Talonostrea talonata	Talonostrea	fragment	53	26	26	0	KC847133.1	1	26	26	26	26	26	26	26	26	0	166	131	4
+Global16S_v1	Talonostrea talonata	Talonostrea	combined	55	27	27	0	NC_077458.1	1	27	27	27	27	27	27	27	27	0	166	131	5
+Global16S_v1	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	166	131	2
+Global16S_v1	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	166	131	2
+Gense2021	Crassostrea corteziensis	extension	fragment	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	146	107	1
+Gense2021	Crassostrea corteziensis	extension	combined	19	9	9	0	OQ551175.1	1	9	9	9	9	9	9	9	9	0	146	107	1
+Gense2021	Crassostrea mangle	extension	fragment	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+Gense2021	Crassostrea mangle	extension	combined	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+Gense2021	Crassostrea praia	other_named	fragment	2	0	0	1			1	0	0	0	0	0	0	0	0			0
+Gense2021	Crassostrea praia	other_named	combined	2	0	0	1			1	0	0	0	0	0	0	0	0			0
+Gense2021	Crassostrea rhizophorae	extension	fragment	30	22	22	1	GU574706.1	1	23	22	22	22	22	22	22	22	0	146	107	2
+Gense2021	Crassostrea rhizophorae	extension	assembly	1	1	1	0	OZ350612.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Crassostrea rhizophorae	extension	combined	31	23	23	1	GU574706.1	1	24	23	23	23	23	23	23	23	0	146	107	2
+Gense2021	Crassostrea sp. DB1	DB1	complete	2	1	1	0	NC_018763.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Crassostrea sp. DB1	DB1	fragment	1	1	1	0	EU815955.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Crassostrea sp. DB1	DB1	combined	3	2	2	0	NC_018763.1	1	2	2	2	2	2	2	2	2	0	146	107	1
+Gense2021	Crassostrea tulipa	Atlantic	complete	2	1	1	0	NC_027653.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Crassostrea tulipa	Atlantic	fragment	42	30	30	1	MF663012.1	1	31	30	30	30	30	30	30	30	0	146	107	2
+Gense2021	Crassostrea tulipa	Atlantic	combined	44	31	31	1	NC_027653.1	1	32	31	31	31	31	31	31	31	0	146	107	2
+Gense2021	Crassostrea virginica	Atlantic	complete	2	1	1	0	NC_007175.2	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Crassostrea virginica	Atlantic	fragment	3	3	3	0	KC429253.1	1	3	3	3	3	3	3	3	3	0	146	107	2
+Gense2021	Crassostrea virginica	Atlantic	combined	5	4	4	0	NC_007175.2	1	4	4	4	4	4	4	4	4	0	146	107	2
+Gense2021	Magallana angulata	WP	complete	7	6	6	0	NC_012648.1	1	6	6	6	6	6	6	6	6	0	146	107	1
+Gense2021	Magallana angulata	WP	fragment	24	10	10	0	KC170322.1	1	10	10	10	10	10	10	10	10	0	145-146	106-107	2
+Gense2021	Magallana angulata	WP	assembly	1	1	1	0	CM046786.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana angulata	WP	combined	32	17	17	0	NC_012648.1	1	17	17	17	17	17	17	17	17	0	145-146	106-107	2
+Gense2021	Magallana ariakensis	WP	complete	8	7	7	0	NC_012650.1	1	7	7	7	7	7	7	7	7	0	146	107	1
+Gense2021	Magallana ariakensis	WP	fragment	59	36	36	1	MZ230631.1	1	37	36	36	36	36	36	36	36	0	146	107	5
+Gense2021	Magallana ariakensis	WP	combined	67	43	43	1	NC_012650.1	1	44	43	43	43	43	43	43	43	0	146	107	5
+Gense2021	Magallana belcheri	WP	complete	1	1	1	0	MH051332.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana belcheri	WP	fragment	23	11	11	0	KX961674.1	1	11	10	11	11	11	11	11	11	0	146	107	2
+Gense2021	Magallana belcheri	WP	combined	24	12	12	0	MH051332.1	1	12	11	12	12	12	12	12	12	0	146	107	2
+Gense2021	Magallana bilineata	WP	complete	3	2	2	0	NC_013997.1	1	2	2	2	2	2	2	2	2	0	146	107	1
+Gense2021	Magallana bilineata	WP	fragment	81	34	34	1	MN508435.1	1	35	34	34	34	34	34	34	34	0	146	107	1
+Gense2021	Magallana bilineata	WP	combined	84	36	36	1	NC_013997.1	1	37	36	36	36	36	36	36	36	0	146	107	1
+Gense2021	Magallana dianbaiensis	WP	fragment	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	146-147	107-108	2
+Gense2021	Magallana dianbaiensis	WP	combined	23	5	5	0	LC120774.1	1	5	5	5	5	5	5	5	5	0	146-147	107-108	2
+Gense2021	Magallana gigas	WP	complete	9	8	8	0	NC_001276.1	1	8	8	8	8	8	8	8	8	0	146	107	1
+Gense2021	Magallana gigas	WP	fragment	162	36	36	3	MF663018.1	1	39	34	35	35	36	36	36	36	0	145-146	106-107	4
+Gense2021	Magallana gigas	WP	assembly	3	3	3	0	OY970755.1	1	3	3	3	3	3	3	3	3	0	146	107	2
+Gense2021	Magallana gigas	WP	combined	174	47	47	3	NC_001276.1	1	50	45	46	46	47	47	47	47	0	145-146	106-107	4
+Gense2021	Magallana gryphoides	extension	fragment	3	3	3	0	ON711245.1	1	3	3	3	3	3	3	3	3	0	146	107	1
+Gense2021	Magallana gryphoides	extension	assembly	1	0	0	1			1	0	0	0	0	0	0	0	0			0
+Gense2021	Magallana gryphoides	extension	combined	4	3	3	1	ON711245.1	1	4	3	3	3	3	3	3	3	0	146	107	1
+Gense2021	Magallana hongkongensis	WP	complete	8	7	7	0	NC_011518.2	1	7	7	7	7	7	7	7	7	0	146	107	1
+Gense2021	Magallana hongkongensis	WP	fragment	166	24	24	1	AY632549.1	1	25	24	24	24	24	24	24	24	0	146	107	2
+Gense2021	Magallana hongkongensis	WP	combined	174	31	31	1	NC_011518.2	1	32	31	31	31	31	31	31	31	0	146	107	2
+Gense2021	Magallana nippona	WP	complete	2	1	1	0	NC_015248.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana nippona	WP	fragment	3	3	3	0	FJ743508.1	1	3	3	3	3	3	3	3	3	0	146	107	1
+Gense2021	Magallana nippona	WP	assembly	1	1	1	0	CM173136.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana nippona	WP	combined	6	5	5	0	NC_015248.1	1	5	5	5	5	5	5	5	5	0	146	107	1
+Gense2021	Magallana rivularis	other_named	fragment	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana rivularis	other_named	combined	1	1	1	0	AY510450.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana saidii	WP	complete	3	3	3	0	PV711312.1	1	3	3	3	3	3	3	3	3	0	146	107	1
+Gense2021	Magallana saidii	WP	fragment	10	1	1	0	MW354028.1	1	1	1	1	1	1	1	1	1	0	146	107	1
+Gense2021	Magallana saidii	WP	combined	13	4	4	0	PV711312.1	1	4	4	4	4	4	4	4	4	0	146	107	1
+Gense2021	Magallana sikamea	WP	complete	7	6	6	0	NC_012649.1	1	6	6	6	6	6	6	6	6	0	146	107	1
+Gense2021	Magallana sikamea	WP	fragment	31	13	13	0	MZ230630.1	1	13	13	13	13	13	13	13	13	0	145-146	106-107	4
+Gense2021	Magallana sikamea	WP	combined	38	19	19	0	NC_012649.1	1	19	19	19	19	19	19	19	19	0	145-146	106-107	4
+Gense2021	Talonostrea salpinx	Talonostrea	fragment	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	147	108	2
+Gense2021	Talonostrea salpinx	Talonostrea	combined	24	8	8	0	MZ099713.1	1	8	8	8	8	8	8	8	8	0	147	108	2
+Gense2021	Talonostrea sp.	Talonostrea	fragment	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	147	108	4
+Gense2021	Talonostrea sp.	Talonostrea	combined	25	17	17	0	OR466941.1	1	17	17	17	17	17	17	17	17	0	147	108	4
+Gense2021	Talonostrea sp. QLD	Talonostrea	fragment	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	147	108	3
+Gense2021	Talonostrea sp. QLD	Talonostrea	combined	3	3	3	0	OR339988.1	1	3	3	3	3	3	3	3	3	0	147	108	3
+Gense2021	Talonostrea talonata	Talonostrea	complete	2	1	1	0	NC_077458.1	1	1	1	1	1	1	1	1	1	0	147	108	1
+Gense2021	Talonostrea talonata	Talonostrea	fragment	53	25	25	1	KC847133.1	1	26	25	25	25	25	25	25	25	0	147	108	2
+Gense2021	Talonostrea talonata	Talonostrea	combined	55	26	26	1	NC_077458.1	1	27	26	26	26	26	26	26	26	0	147	108	2
+Gense2021	Talonostrea zhanjiangensis	Talonostrea	fragment	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	147	108	2
+Gense2021	Talonostrea zhanjiangensis	Talonostrea	combined	3	3	3	0	JX899653.1	1	3	3	3	3	3	3	3	3	0	147	108	2

@@ -1,0 +1,13 @@
+marker,kind,old_id,new_id,sequence_5to3
+16S,assay,MiOyster-XS,MiOyster-16S-XS,
+16S,assay,MiOyster-XSD,MiOyster-16S-XSD,
+16S,assay,MiOyster-S,MiOyster-16S-S,
+16S,assay,MiOyster-SD,MiOyster-16S-SD,
+16S,primer,MiOyster-S-F,MiOyster-16S-S_F,AAAAGACCCCGTGCAACTTTG
+16S,primer,MiOyster-S-R,MiOyster-16S-S_R,GCCTGTTATCCCCGGCGTA
+16S,primer,MiOyster-SD-F,MiOyster-16S-SD_F,ARAAGACCCCGTGCAACTTTG
+16S,primer,MiOyster-SD-R,MiOyster-16S-SD_R,GCCTGTTATCCCCGGCGTA
+16S,primer,MiOyster-XS-F,MiOyster-16S-XS_F,AGACCCCGTGCAACTTTG
+16S,primer,MiOyster-XS-R,MiOyster-16S-XS_R,CTTCTCCTATGATCGAATATAATCGG
+16S,primer,MiOyster-XSD-F,MiOyster-16S-XSD_F,AGACCCCGTGCAACTTTG
+16S,primer,MiOyster-XSD-R,MiOyster-16S-XSD_R,CTTCTCCTAKGATCGAATRTRATCGG

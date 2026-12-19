@@ -1,0 +1,178 @@
+{
+  "time_utc": "2026-12-19T13:15:35.183652+00:00",
+  "term": "NC_007175[Accession] OR CM173136[Accession] OR CM046786[Accession] OR CM063324[Accession] OR AB971994[Accession] OR LM993886[Accession] OR JF496758[Accession] OR AY247381[Accession] OR AY247336[Accession] OR AY247363[Accession] OR AY247339[Accession] OR KX713252[Accession] OR AY247343[Accession] OR FJ768516[Accession] OR AB748915[Accession] OR AY247380[Accession] OR AY247387[Accession] OR AY247297[Accession] OR AY247386[Accession] OR LC111218[Accession] OR LC111260[Accession]",
+  "count": "20",
+  "retmax": "20",
+  "retstart": "0",
+  "idlist": [
+    "CM173136.1",
+    "AB971994.1",
+    "CM063324.1",
+    "CM046786.1",
+    "KX713252.1",
+    "LC111218.1",
+    "LC111260.1",
+    "FJ768516.1",
+    "LM993886.1",
+    "AB748915.1",
+    "JF496758.1",
+    "AY247387.1",
+    "AY247386.1",
+    "AY247381.1",
+    "AY247380.1",
+    "AY247363.1",
+    "AY247343.1",
+    "AY247339.1",
+    "AY247336.1",
+    "AY247297.1"
+  ],
+  "translationset": [],
+  "translationstack": [
+    {
+      "term": "CM173136[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    {
+      "term": "CM046786[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "CM063324[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AB971994[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "LM993886[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "JF496758[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247381[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247336[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247363[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247339[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "KX713252[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247343[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "FJ768516[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AB748915[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247380[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247387[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247297[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247386[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "LC111218[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "LC111260[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR"
+  ],
+  "querytranslation": "CM173136[Accession] OR CM046786[Accession] OR CM063324[Accession] OR AB971994[Accession] OR LM993886[Accession] OR JF496758[Accession] OR AY247381[Accession] OR AY247336[Accession] OR AY247363[Accession] OR AY247339[Accession] OR KX713252[Accession] OR AY247343[Accession] OR FJ768516[Accession] OR AB748915[Accession] OR AY247380[Accession] OR AY247387[Accession] OR AY247297[Accession] OR AY247386[Accession] OR LC111218[Accession] OR LC111260[Accession]",
+  "errorlist": {
+    "phrasesnotfound": [
+      "NC_007175[Accession]"
+    ],
+    "fieldsnotfound": []
+  }
+}

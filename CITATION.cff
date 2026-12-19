@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the MiOyster repository and identify the commit used in your analysis."
+title: "MiOyster: 16S and COI primers for cupped oyster eDNA"
+authors:
+  - family-names: Xia
+    given-names: Fei
+repository-code: "https://github.com/GUIBA-EX/MiOyster"
+type: software
+keywords:
+  - eDNA
+  - metabarcoding
+  - Ostreidae
+  - 16S
+  - COI

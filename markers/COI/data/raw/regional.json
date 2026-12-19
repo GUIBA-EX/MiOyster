@@ -1,0 +1,76 @@
+{
+  "time_utc": "2026-12-19T13:35:18.177956+00:00",
+  "term": "PQ452111[Accession] OR PQ455391[Accession] OR PQ455392[Accession] OR AB971935[Accession] OR AY632556[Accession] OR JX899647[Accession] OR KC683511[Accession] OR AY247336[Accession]",
+  "count": "8",
+  "retmax": "8",
+  "retstart": "0",
+  "idlist": [
+    "AB971935.1",
+    "PQ455392.1",
+    "PQ455391.1",
+    "PQ452111.1",
+    "KC683511.1",
+    "AY632556.1",
+    "JX899647.1",
+    "AY247336.1"
+  ],
+  "translationset": [],
+  "translationstack": [
+    {
+      "term": "PQ452111[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    {
+      "term": "PQ455391[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ455392[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AB971935[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY632556[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "JX899647[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "KC683511[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247336[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR"
+  ],
+  "querytranslation": "PQ452111[Accession] OR PQ455391[Accession] OR PQ455392[Accession] OR AB971935[Accession] OR AY632556[Accession] OR JX899647[Accession] OR KC683511[Accession] OR AY247336[Accession]"
+}

@@ -1,0 +1,49 @@
+assay	label	group	n	evaluable	unknown	exact	wc1	wc2	wc2_with_5nt_flanks	bp	unique_inserts	representative
+MiOyster-COI-SD	Magallana angulata	WP	309	303	6	268	301	303	303	163	28	NC_012648.1
+MiOyster-COI-SD	Magallana ariakensis	WP	199	197	2	191	197	197	195	163	13	NC_012650.1
+MiOyster-COI-SD	Magallana belcheri	WP	54	54	0	2	48	53	53	163	13	JF915478.1
+MiOyster-COI-SD	Magallana bilineata	WP	195	195	0	0	67	194	194	163	15	NC_013997.1
+MiOyster-COI-SD	Magallana dianbaiensis	WP	13	13	0	0	0	13	13	163	2	AB971929.1
+MiOyster-COI-SD	Magallana gigas	WP	411	256	155	236	253	253	253	163	26	NC_001276.1
+MiOyster-COI-SD	Magallana hongkongensis	WP	121	121	0	117	120	120	120	163	14	NC_011518.2
+MiOyster-COI-SD	Magallana nippona	WP	7	7	0	0	1	7	7	163	2	NC_015248.1
+MiOyster-COI-SD	Magallana saidii	WP	19	19	0	19	19	19	19	163	3	PV564049.1
+MiOyster-COI-SD	Magallana sikamea	WP	716	716	0	666	715	715	715	163	70	NC_012649.1
+MiOyster-COI-SD	Crassostrea tulipa	Atlantic	44	43	1	0	0	0	0		0	NC_027653.1
+MiOyster-COI-SD	Crassostrea virginica	Atlantic	194	192	2	0	0	0	0		0	NC_007175.2
+MiOyster-COI-SD	Crassostrea corteziensis	extension	6	6	0	1	1	1	1	163	1	OQ709471.1
+MiOyster-COI-SD	Crassostrea rhizophorae	extension	66	66	0	0	0	2	2	163	2	FJ717621.1
+MiOyster-COI-SD	Magallana gryphoides	extension	37	37	0	0	0	0	0		0	ON920920.1
+MiOyster-COI-SD	Crassostrea mangle	extension	0	0	0	0	0	0	0		0	
+MiOyster-COI-LD	Magallana angulata	WP	309	195	114	184	195	195	189	295	39	NC_012648.1
+MiOyster-COI-LD	Magallana ariakensis	WP	199	189	10	5	185	189	187	295	30	AY160753.1
+MiOyster-COI-LD	Magallana belcheri	WP	54	23	31	0	22	22	22	295	10	MH051332.1
+MiOyster-COI-LD	Magallana bilineata	WP	195	134	61	0	0	131	126	295	17	NC_013997.1
+MiOyster-COI-LD	Magallana dianbaiensis	WP	13	13	0	0	0	13	12	295	7	AB971929.1
+MiOyster-COI-LD	Magallana gigas	WP	411	213	198	208	212	212	210	295	46	NC_001276.1
+MiOyster-COI-LD	Magallana hongkongensis	WP	121	121	0	0	2	121	91	295	28	NC_011518.2
+MiOyster-COI-LD	Magallana nippona	WP	7	7	0	0	7	7	7	295	2	NC_015248.1
+MiOyster-COI-LD	Magallana saidii	WP	19	19	0	18	19	19	19	295	4	PV564049.1
+MiOyster-COI-LD	Magallana sikamea	WP	716	326	390	166	316	326	279	295	90	FJ841966.1
+MiOyster-COI-LD	Crassostrea tulipa	Atlantic	44	14	30	0	0	14	14	295	8	NC_027653.1
+MiOyster-COI-LD	Crassostrea virginica	Atlantic	194	74	120	0	74	74	71	295	18	NC_007175.2
+MiOyster-COI-LD	Crassostrea corteziensis	extension	6	5	1	1	3	5	5	295	3	OQ709471.1
+MiOyster-COI-LD	Crassostrea rhizophorae	extension	66	41	25	0	41	41	41	295	19	FJ717612.1
+MiOyster-COI-LD	Magallana gryphoides	extension	37	37	0	0	0	36	36	295	10	ON920920.1
+MiOyster-COI-LD	Crassostrea mangle	extension	0	0	0	0	0	0	0		0	
+MiOyster-COI-SD-Mix	Magallana angulata	WP	309	303	6	297	302	303	303	160–168	28	NC_012648.1
+MiOyster-COI-SD-Mix	Magallana ariakensis	WP	199	198	1	190	198	198	195	160–169	14	NC_012650.1
+MiOyster-COI-SD-Mix	Magallana belcheri	WP	54	54	0	46	51	53	53	160–169	13	MH051332.1
+MiOyster-COI-SD-Mix	Magallana bilineata	WP	195	195	0	177	195	195	195	160–169	15	NC_013997.1
+MiOyster-COI-SD-Mix	Magallana dianbaiensis	WP	13	13	0	12	13	13	13	162–169	2	AB971929.1
+MiOyster-COI-SD-Mix	Magallana gigas	WP	411	256	155	235	250	253	253	160–168	26	NC_001276.1
+MiOyster-COI-SD-Mix	Magallana hongkongensis	WP	121	121	0	114	120	120	120	160–169	14	NC_011518.2
+MiOyster-COI-SD-Mix	Magallana nippona	WP	7	7	0	7	7	7	7	160–167	2	NC_015248.1
+MiOyster-COI-SD-Mix	Magallana saidii	WP	19	19	0	19	19	19	19	161–169	3	PV564049.1
+MiOyster-COI-SD-Mix	Magallana sikamea	WP	716	716	0	679	714	715	715	160–169	70	NC_012649.1
+MiOyster-COI-SD-Mix	Crassostrea tulipa	Atlantic	44	42	2	0	0	0	0		0	NC_027653.1
+MiOyster-COI-SD-Mix	Crassostrea virginica	Atlantic	194	189	5	0	0	0	0		0	NC_007175.2
+MiOyster-COI-SD-Mix	Crassostrea corteziensis	extension	6	6	0	1	1	1	1	161–164	1	OQ709471.1
+MiOyster-COI-SD-Mix	Crassostrea rhizophorae	extension	66	66	0	0	0	2	2	162	2	FJ717621.1
+MiOyster-COI-SD-Mix	Magallana gryphoides	extension	37	37	0	0	35	36	36	162–169	7	ON920920.1
+MiOyster-COI-SD-Mix	Crassostrea mangle	extension	0	0	0	0	0	0	0		0	

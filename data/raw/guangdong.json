@@ -1,0 +1,180 @@
+{
+  "time_utc": "2026-12-19T13:12:56.876168+00:00",
+  "term": "PQ459552[Accession] OR PQ459553[Accession] OR PQ459554[Accession] OR PQ459555[Accession] OR PQ459556[Accession] OR PQ459557[Accession] OR PQ459558[Accession] OR PQ459559[Accession] OR NC_027724[Accession] OR NC_030533[Accession] OR ON649706[Accession] OR NC_036478[Accession] OR LM993883[Accession] OR MT298863[Accession] OR AY247391[Accession] OR LC155015[Accession] OR KC847121[Accession] OR JX899654[Accession] OR KC847133[Accession] OR AB971935[Accession] OR AJ553901[Accession]",
+  "count": "21",
+  "retmax": "21",
+  "retstart": "0",
+  "idlist": [
+    "AB971935.1",
+    "PQ459559.1",
+    "PQ459558.1",
+    "PQ459557.1",
+    "PQ459556.1",
+    "PQ459555.1",
+    "PQ459554.1",
+    "PQ459553.1",
+    "PQ459552.1",
+    "NC_036478.1",
+    "NC_030533.1",
+    "NC_027724.1",
+    "ON649706.1",
+    "MT298863.1",
+    "KC847133.1",
+    "KC847121.1",
+    "LC155015.1",
+    "LM993883.1",
+    "JX899654.1",
+    "AY247391.1",
+    "AJ553901.1"
+  ],
+  "translationset": [],
+  "translationstack": [
+    {
+      "term": "PQ459552[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    {
+      "term": "PQ459553[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459554[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459555[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459556[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459557[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459558[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "PQ459559[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "NC_027724[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "NC_030533[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "ON649706[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "NC_036478[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "LM993883[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "MT298863[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AY247391[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "LC155015[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "KC847121[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "JX899654[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "KC847133[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AB971935[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR",
+    {
+      "term": "AJ553901[Accession]",
+      "field": "Accession",
+      "count": "1",
+      "explode": "N"
+    },
+    "OR"
+  ],
+  "querytranslation": "PQ459552[Accession] OR PQ459553[Accession] OR PQ459554[Accession] OR PQ459555[Accession] OR PQ459556[Accession] OR PQ459557[Accession] OR PQ459558[Accession] OR PQ459559[Accession] OR NC_027724[Accession] OR NC_030533[Accession] OR ON649706[Accession] OR NC_036478[Accession] OR LM993883[Accession] OR MT298863[Accession] OR AY247391[Accession] OR LC155015[Accession] OR KC847121[Accession] OR JX899654[Accession] OR KC847133[Accession] OR AB971935[Accession] OR AJ553901[Accession]"
+}

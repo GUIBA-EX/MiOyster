@@ -1,0 +1,8 @@
+assay,product_bp,insert_bp,F_ids,R_ids
+MiOyster-16S-S,162,122,MiOyster-16S-S_F,MiOyster-16S-S_R
+MiOyster-16S-SD,162,122,MiOyster-16S-SD_F,MiOyster-16S-SD_R
+MiOyster-16S-XS,139,95,MiOyster-16S-XS_F,MiOyster-16S-XS_R
+MiOyster-16S-XSD,139,95,MiOyster-16S-XSD_F,MiOyster-16S-XSD_R
+MiOyster-COI-SD,163,119,MiOyster-COI-SD_F,MiOyster-COI-SD_R
+MiOyster-COI-LD,295,253,MiOyster-COI-LD_F,MiOyster-COI-LD_R
+MiOyster-COI-SD-Mix,160-169,119,MiOyster-COI-SD-Mix_F1|MiOyster-COI-SD-Mix_F2|MiOyster-COI-SD-Mix_F3|MiOyster-COI-SD-Mix_F4|MiOyster-COI-SD-Mix_F5,MiOyster-COI-SD-Mix_R1|MiOyster-COI-SD-Mix_R2|MiOyster-COI-SD-Mix_R3|MiOyster-COI-SD-Mix_R4|MiOyster-COI-SD-Mix_R5

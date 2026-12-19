@@ -1,0 +1,11 @@
+assay	publication	source_location	url	application_and_scope
+Gense2021	Gense et al. 2021	Foods Table 2 oyster	https://doi.org/10.3390/foods10112618	Food DNA, primer cores without overhangs
+Dugal2023	Dugal 2023	Chapter 5 section 5.3.4 p.148	https://api.research-repository.uwa.edu.au/ws/portalfiles/portal/270069934/THESIS_DOCTOR_OF_PHILOSOPHY_DUGAL_Laurence_2023.pdf#page=169	Thesis sequence used, Pinctada maxima context
+Dugal_followup	Dugal et al. 2024	Estuarine Coastal and Shelf Science 301 108722	https://doi.org/10.1016/j.ecss.2024.108722	Related article, not used as sequence authority for Dugal2023
+Noosa2021	McDougall et al. 2021	Noosa report Table 5	https://noosabiosphere.org.au/wp-content/uploads/2021/12/FINAL-REPORT-Griffith-Oyster-NBRF-Project-Final-Report.pdf#page=20	Technical report
+OS16S	Andronache et al. 2026	Table 2 OS	https://doi.org/10.1016/j.fochms.2026.100384	Processed bivalves
+MollCOI253	Shi et al. 2024	Table 1	https://doi.org/10.1186/s12862-024-02265-8	COI comparison restricted to whole molecules
+Moll12S150	Shi et al. 2024	Table 1	https://doi.org/10.1186/s12862-024-02265-8	12S comparison restricted to whole molecules
+Guangdong	Zhou et al. 2025	Table 1 and data availability	https://doi.org/10.3389/fmars.2025.1602823	Tissue reference and Saccostrea accessions, not a field eDNA validation
+Weizhou	Chen and Wang	NCBI nuccore PV132361.1 and PV132372.1	https://www.ncbi.nlm.nih.gov/nuccore/PV132361.1	Study locality from GenBank reference title, record geo_loc_name is China
+EMB07	Sekino et al. 2015	GenBank AB971994.1 and AB971935.1	https://doi.org/10.1007/s12562-014-0838-3	Mitochondrial 16S and COI records respectively

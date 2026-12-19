@@ -1,0 +1,5 @@
+oligo,sequence_5to3,length,variants,used_in,tail
+MiOyster-COI-SD_F,ATGCTTCWAGTWGCAGAYATRC,22,16,MiOyster-COI-SD,none
+MiOyster-COI-SD_R,CYCCATGATARGAGTAAGTBGA,22,12,MiOyster-COI-SD,none
+MiOyster-COI-LD_F,TYAGGTCTCTTATTCGYTGRAG,22,8,MiOyster-COI-LD,none
+MiOyster-COI-LD_R,GGAGGGTARATTGTYCAYCC,20,8,MiOyster-COI-LD,none

@@ -1,0 +1,19 @@
+assay	accession	label	layer	group	representative	reference_span	wc_evaluable	status	exact	wc1	wc2	gt2	wc2_free	wc3_free	gt2_free	bp
+MiOyster-COI-SD	AB971935.1	Magallana dianbaiensis	fragment	WP	AB971929.1	1	1	WC2	0	0	1	1	1	1	1	163
+MiOyster-COI-SD	NC_018763.1	Crassostrea sp. DB1	complete	DB1	NC_018763.1	1	1	WC2	0	0	1	1	1	1	1	163
+MiOyster-COI-SD	NC_056354.1	Alectryonella plicatula	complete	other_oysters	NC_056354.1	1	1	exact	1	1	1	1	1	1	1	163
+MiOyster-COI-SD	PQ452111.1	Saccostrea sp.	fragment	other_oysters	PQ452111.1	1	1	no_WC2	0	0	0	0	0	0	0	
+MiOyster-COI-SD	PQ455391.1	Saccostrea sp.	fragment	other_oysters	PQ455391.1	1	1	no_WC2	0	0	0	0	0	0	0	
+MiOyster-COI-SD	PQ455392.1	Saccostrea sp.	fragment	other_oysters	PQ455392.1	1	1	no_WC2	0	0	0	0	0	0	0	
+MiOyster-COI-LD	AB971935.1	Magallana dianbaiensis	fragment	WP	AB971929.1	1	1	WC2	0	0	1	1	1	1	1	295
+MiOyster-COI-LD	NC_018763.1	Crassostrea sp. DB1	complete	DB1	NC_018763.1	1	1	WC2	0	0	1	1	1	1	1	295
+MiOyster-COI-LD	NC_056354.1	Alectryonella plicatula	complete	other_oysters	NC_056354.1	1	1	exact	1	1	1	1	1	1	1	295
+MiOyster-COI-LD	PQ452111.1	Saccostrea sp.	fragment	other_oysters	PQ452111.1	0	0	unknown	0	0	0	0	0	0	0	
+MiOyster-COI-LD	PQ455391.1	Saccostrea sp.	fragment	other_oysters	PQ455391.1	0	0	unknown	0	0	0	0	0	0	0	
+MiOyster-COI-LD	PQ455392.1	Saccostrea sp.	fragment	other_oysters	PQ455392.1	0	0	unknown	0	0	0	0	0	0	0	
+MiOyster-COI-SD-Mix	AB971935.1	Magallana dianbaiensis	fragment	WP	AB971929.1	1	1	exact	1	1	1	1	1	1	1	162–169
+MiOyster-COI-SD-Mix	NC_018763.1	Crassostrea sp. DB1	complete	DB1	NC_018763.1	1	1	exact	1	1	1	1	1	1	1	162–169
+MiOyster-COI-SD-Mix	NC_056354.1	Alectryonella plicatula	complete	other_oysters	NC_056354.1	1	1	exact	1	1	1	1	1	1	1	161–164
+MiOyster-COI-SD-Mix	PQ452111.1	Saccostrea sp.	fragment	other_oysters	PQ452111.1	1	1	no_WC2	0	0	0	0	0	0	0	
+MiOyster-COI-SD-Mix	PQ455391.1	Saccostrea sp.	fragment	other_oysters	PQ455391.1	1	1	no_WC2	0	0	0	0	0	0	0	
+MiOyster-COI-SD-Mix	PQ455392.1	Saccostrea sp.	fragment	other_oysters	PQ455392.1	1	1	no_WC2	0	0	0	0	0	0	0	

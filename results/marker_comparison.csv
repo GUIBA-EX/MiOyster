@@ -1,0 +1,8 @@
+assay,marker,product_bp,insert_bp,WP_complete_exact,WP_complete_WC2,WP_complete_n,core_complete_exact,core_complete_WC2,core_complete_n,other_oysters_complete_WC2,other_oysters_complete_n,WP_combined_exact,WP_combined_WC2,WP_combined_evaluable,WP_combined_unknown
+MiOyster-16S-S,16S,162,122,41,41,41,42,43,43,1,45,211,211,212,13
+MiOyster-16S-SD,16S,162,122,41,41,41,43,43,43,1,45,211,211,212,13
+MiOyster-16S-XS,16S,139,95,37,41,41,37,41,43,1,45,200,219,221,4
+MiOyster-16S-XSD,16S,139,95,41,41,41,41,41,43,1,45,216,219,221,4
+MiOyster-COI-SD,COI,163,119,35,41,41,35,41,43,1,45,1499,1874,1881,163
+MiOyster-COI-LD,COI,295,253,20,41,41,20,43,43,2,45,581,1235,1240,804
+MiOyster-COI-SD-Mix,COI,160-169,119,41,41,41,41,41,43,1,45,1776,1876,1882,162
