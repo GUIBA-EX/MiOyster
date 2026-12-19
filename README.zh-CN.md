@@ -1,82 +1,120 @@
-# MiOyster · 广义牡蛎属海水 eDNA 的 16S 和 COI 引物
+# MiOyster · 牡蛎 eDNA 宏条形码的 16S 和 COI 引物
 
-**Fei Xia** · [English](README.md) · [离线报告](report.html) · [全部引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [文件与复算](PROJECT_FILES.md)
+**Fei Xia** · [English](README.md) · [引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [英文预印本](publications/MiOyster_preprint.pdf) · [引物匹配图](#引物匹配图) · [离线工具](#离线查询与复算)
 
-[英文预印本](publications/README.md) · [正文 PDF](publications/MiOyster_preprint.pdf) · [可编辑 Word](publications/MiOyster_preprint.docx) · [补充材料](publications/Supplementary.pdf) · [32 张匹配图合集](publications/Matching_atlas.pdf) · [逐对查看](publications/matching/README.md)
-
-**[引物匹配图](#引物匹配图)** · [16S-S](#mioyster-16s-s) · [16S-SD](#mioyster-16s-sd) · [16S-XS](#mioyster-16s-xs) · [16S-XSD](#mioyster-16s-xsd) · [COI-SD](#mioyster-coi-sd) · [COI-LD](#mioyster-coi-ld) · [COI-SD-Mix](#mioyster-coi-sd-mix)
-
-MiOyster 面向广义 *Crassostrea*（含 *Magallana*）的海水环境 DNA 宏条形码调查，收录 6 对单独引物和 1 套混合方案。两个线粒体标记共用一组完整线粒体参考，另有各自的片段库。**全部方案均为计算候选，尚未进行湿实验及野外样品验证。**
-
-![引物产物长度和完整参考匹配](figures/MiOyster_overview.svg)
+MiOyster 面向广义牡蛎属 *Crassostrea*（含 *Magallana*）的海水环境 DNA 宏条形码调查，提供 6 对单独引物和 1 套混合方案。**所有方案均为计算筛选的候选，尚未经过实验室或野外样品验证。**
 
 ## 如何选择
 
-- **印太调查。** 16S-S 和 COI-SD-Mix 均完全匹配 41 条印太完整参考。加入片段和补充组装后，分别为 211/212 和 1,776/1,882 条可评价序列。只需一对 COI 引物时，SD 与 SD-Mix 保留同一段 119 bp 内区。
-- **跨洋调查。** 16S-SD 完全匹配全部 43 条核心完整参考。COI-LD 完全匹配 20/43，允许每端最多 2 个替换并要求 3′ 末三位兼容时为 43/43。大西洋核心两种均缺少 COI-LD 的完全匹配记录。
-- **近缘种判读。** 在同批完整线粒体上，*M. gigas* 与 *M. angulata* 的 COI-LD 内区相差 6–9 个碱基。加入片段后，仍有 2 种内区同时带这两个标签。共享条码请保留多个候选。16S 与 COI 均位于线粒体，不能视为两份独立的核遗传证据。
+点击方案名查看匹配图。内区长度不含两端引物。核心组包括 41 条印太和 2 条大西洋完整线粒体基因组。表中 **WC2** 包含完全匹配，允许每条引物最多有 2 处错配，并要求每条引物的 3′ 末三位均匹配。
 
-[16S 详细结果](16S.zh-CN.md) · [COI 详细结果](markers/COI/README.zh-CN.md) · [跨标记汇总](results/marker_comparison.csv) · [同一登录号的配对距离](markers/COI/results/distances.tsv)
+| 方案与匹配图 | 产物 / 内区 (bp) | 印太完全匹配 | 核心完全匹配 | 核心 WC2 |
+|:---|---:|---:|---:|---:|
+| [16S-S](#mioyster-16s-s) | 162 / 122 | 41/41 | 42/43 | 43/43 |
+| [16S-SD](#mioyster-16s-sd) | 162 / 122 | 41/41 | 43/43 | 43/43 |
+| [16S-XS](#mioyster-16s-xs) | 139 / 95 | 37/41 | 37/43 | 41/43 |
+| [16S-XSD](#mioyster-16s-xsd) | 139 / 95 | 41/41 | 41/43 | 41/43 |
+| [COI-SD](#mioyster-coi-sd) | 163 / 119 | 35/41 | 35/43 | 41/43 |
+| [COI-LD](#mioyster-coi-ld) | 295 / 253 | 20/41 | 20/43 | 43/43 |
+| [COI-SD-Mix](#mioyster-coi-sd-mix) | 160–169 / 119 | 41/41 | 41/43 | 41/43 |
+
+- **印太地区调查**　加入片段和补充组装后，16S-S 完全匹配 211/212 条可评价记录，COI-SD-Mix 完全匹配 1,776/1,882 条。若只使用一对 COI 引物，COI-SD 与混合方案保留相同的 119 bp 内区。
+- **兼顾大西洋物种**　只有 16S-SD 完全匹配全部 43 条核心参考。COI-LD 在 WC2 条件下匹配两条大西洋参考，但均未完全匹配。
+- **区分近缘种**　在完整线粒体基因组中，*M. gigas* 与 *M. angulata* 的 COI-LD 内区相差 [6–9 个碱基](markers/COI/results/distances.tsv)。纳入片段后，有两种内区序列同时对应这两个物种。遇到这些序列时，应保留两个候选物种。
+
+<details>
+<summary>查看覆盖概览图、非目标匹配及判读说明</summary>
+
+![各方案的产物长度及完整线粒体基因组匹配数](figures/MiOyster_overview.svg)
+
+图中末列为其他 45 条牡蛎科完整线粒体参考的 WC2 匹配数。另有 *Talonostrea* 和 DB1 各 1 条，在分标记报告中单列。两个标记均位于线粒体，各自的片段库和可评价记录数不同。片段未覆盖足够的结合位点且未检出匹配时记为未知。仅凭参考序列匹配结果无法确定野外检出率或物种特异性。
+
+[16S 详细结果](16S.zh-CN.md) · [COI 详细结果](markers/COI/README.zh-CN.md) · [跨标记比较数据](results/marker_comparison.csv)
+
+</details>
 
 ## 引物清单
 
-[7 套方案](sequences/primer_sets.csv) 共 22 个引物编号，按碱基序列[去重后为 20 条](sequences/unique_oligos.csv)。XS、S、L 分别指超短、短和长片段，D 表示简并方案，方向以 `_F`、`_R` 区分。所有序列均按 5′→3′ 给出，不含接头。[新旧编号对照](sequences/id_map.csv)
+[7 套方案](sequences/primer_sets.csv)共使用 22 个引物编号，按序列[去重后为 20 条](sequences/unique_oligos.csv)。序列均按 5′ 到 3′ 方向书写，不含接头。XS、S 和 L 分别表示超短、短和长片段，D 表示简并设计，`_F` 和 `_R` 分别表示正向和反向。
 
-|标记|方案|总长 / 内区 bp|清单|
-|---|---|---:|---|
-|16S|XS、XSD|139 / 95|[配对表](sequences/primer_pairs.csv)|
-|16S|S、SD|162 / 122|[引物 FASTA](sequences/primers.fasta)|
-|COI|SD|163 / 119|[配对表](markers/COI/sequences/primer_pairs.csv)|
-|COI|SD-Mix|160–169 / 119|[5 条前向与 5 条反向组分](markers/COI/sequences/pool.tsv)|
-|COI|LD|295 / 253|[引物 FASTA](markers/COI/sequences/primers.fasta)|
+| 标记 | 配对与组分 | 序列 |
+|---|---|---|
+| 16S | [4 对引物](sequences/primer_pairs.csv) | [FASTA](sequences/primers.fasta) |
+| COI | [2 对引物](markers/COI/sequences/primer_pairs.csv) | [FASTA](markers/COI/sequences/primers.fasta) |
+| COI SD-Mix | [5 条正向和 5 条反向组分](markers/COI/sequences/pool.tsv) | [27 条不同的变体](sequences/COI_SD-Mix_variants.csv) |
 
-[SD-Mix 的 27 条独立变体](sequences/COI_SD-Mix_variants.csv)由总表的 10 个组分展开得到，R1 和 R2 共用一个变体。两份清单不重复计入。命中取 25 种配对的并集，未模拟扩增竞争或丰度。
+混合组的 10 条组分展开后得到 27 条不同的序列，其中 R1 和 R2 共用 1 条变体。25 种配对中只要有一种匹配，该记录就计入一次。计算未模拟扩增竞争或丰度。[新旧编号对照](sequences/id_map.csv)
 
-## 如何读图
+## 预印本与补充材料
 
-上图前两列依次为印太 41 条和跨洋核心 43 条完整参考的完全匹配数。末列是其他牡蛎科 45 条完整参考的 WC2 命中数。另有 *Talonostrea* 和 DB1 各 1 条，单列在标记报告中。片段缺失窗口且无匹配时记为未知。两个标记的片段分母不同，参考匹配率不能解释为海水实测检出率。
+*MiOyster: in silico evaluation of 16S and COI primers for cupped oyster eDNA metabarcoding* · Fei Xia · 英文预印本，未经同行评审
+
+- **正文** · [PDF](publications/MiOyster_preprint.pdf) · [Word](publications/MiOyster_preprint.docx)
+- **补充材料** · [PDF](publications/Supplementary.pdf) · [Word](publications/Supplementary.docx) · [图表与源文件](publications/README.md)
 
 ## 离线查询与复算
 
-下载并在本地打开 [report.html](report.html)，可切换两个标记、导出表格并查询去引物的 ASV。安装 Biopython 后可从仓库根目录运行以下示例，最后一个参数可换成自己的去引物 FASTA。
+下载 [report.html](report.html) 并在本地浏览器打开，可切换标记、导出序列和查询已去除引物的 ASV。数据目录和复算流程见[项目文件说明](PROJECT_FILES.md)。
+
+<details>
+<summary>批量查询、文件校验与重新计算</summary>
+
+安装 Biopython 后，从仓库根目录运行以下示例。将最后一个参数替换为自己的去引物 FASTA 文件即可批量查询。
 
 ```sh
 python3 scripts/lookup.py MiOyster-16S-S sequences/MiOyster-16S-S_inserts.fasta
 python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI-SD-Mix_inserts.fasta
 ```
 
-运行 `python3 scripts/verify.py` 做离线一致性检查。准备 Python 3.10–3.12、C++17 编译器、gzip 和 [Python 依赖](requirements.txt) 后，运行 `sh scripts/rebuild.sh` 可从冻结输入重新生成两个标记和总表，覆盖衍生文件。详见[复算说明](PROJECT_FILES.md)、[16S 方法](docs/METHODS.md)与 [COI 方法](markers/COI/docs/METHODS.md)。
+运行 `python3 scripts/verify.py` 校验本地文件。复算需准备 Python 3.10–3.12、C++17 编译器、gzip 和 [Python 依赖](requirements.txt)。运行 `sh scripts/rebuild.sh` 可从冻结输入重新生成两套标记结果及合并清单。**该命令会覆盖衍生文件。**
 
+[16S 方法](docs/METHODS.md) · [COI 方法](markers/COI/docs/METHODS.md)
+
+</details>
 
 ## 引物匹配图
 
-每行尽量选取一条代表性参考序列。正反向结合位点均按引物的 5′ 到 3′ 方向展示。橙色标出错配，红色标出方框内 3′ 末三位的错配。NA 表示无法完整展示该位点的比对。点击图片可查看原尺寸 PNG。
+[32 张匹配图合集 PDF](publications/Matching_atlas.pdf) · [单图 PDF 和 PNG](publications/matching/README.md) · [返回方案对照表](#如何选择)
 
-[16S-S](#mioyster-16s-s) · [16S-SD](#mioyster-16s-sd) · [16S-XS](#mioyster-16s-xs) · [16S-XSD](#mioyster-16s-xsd) · [COI-SD](#mioyster-coi-sd) · [COI-LD](#mioyster-coi-ld) · [COI-SD-Mix](#mioyster-coi-sd-mix)
+逐碱基比对图每行对应一条代表性参考序列。正反向结合位点均按引物的 5′ 到 3′ 方向展示。橙色标记错配，红色标记方框内 3′ 末三位的错配。**NA** 表示无法完整展示该位点的比对。图中完全匹配单独标为 **Exact**，**WC2** 仅标记符合规则但有错配的记录。点击图片可查看原尺寸 PNG。
+
+[16S](#mioyster-16s-s) · [COI](#mioyster-coi-sd) · [COI SD-Mix](#mioyster-coi-sd-mix)
 
 ### MiOyster-16S-S
 
 [![MiOyster-16S-S](publications/matching/01_MiOyster-16S-S.png)](publications/matching/01_MiOyster-16S-S.png)
 
+[PDF](publications/matching/01_MiOyster-16S-S.pdf) · [返回方案对照表](#如何选择)
+
 ### MiOyster-16S-SD
 
 [![MiOyster-16S-SD](publications/matching/02_MiOyster-16S-SD.png)](publications/matching/02_MiOyster-16S-SD.png)
+
+[PDF](publications/matching/02_MiOyster-16S-SD.pdf) · [返回方案对照表](#如何选择)
 
 ### MiOyster-16S-XS
 
 [![MiOyster-16S-XS](publications/matching/03_MiOyster-16S-XS.png)](publications/matching/03_MiOyster-16S-XS.png)
 
+[PDF](publications/matching/03_MiOyster-16S-XS.pdf) · [返回方案对照表](#如何选择)
+
 ### MiOyster-16S-XSD
 
 [![MiOyster-16S-XSD](publications/matching/04_MiOyster-16S-XSD.png)](publications/matching/04_MiOyster-16S-XSD.png)
+
+[PDF](publications/matching/04_MiOyster-16S-XSD.pdf) · [返回方案对照表](#如何选择)
 
 ### MiOyster-COI-SD
 
 [![MiOyster-COI-SD](publications/matching/05_MiOyster-COI-SD.png)](publications/matching/05_MiOyster-COI-SD.png)
 
+[PDF](publications/matching/05_MiOyster-COI-SD.pdf) · [返回方案对照表](#如何选择)
+
 ### MiOyster-COI-LD
 
 [![MiOyster-COI-LD](publications/matching/06_MiOyster-COI-LD.png)](publications/matching/06_MiOyster-COI-LD.png)
+
+[PDF](publications/matching/06_MiOyster-COI-LD.pdf) · [返回方案对照表](#如何选择)
 
 ### MiOyster-COI-SD-Mix
 
@@ -84,26 +122,28 @@ python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI
 
 [![MiOyster-COI-SD-Mix](publications/matching/07_MiOyster-COI-SD-Mix.png)](publications/matching/07_MiOyster-COI-SD-Mix.png)
 
+[PDF](publications/matching/07_MiOyster-COI-SD-Mix.pdf) · [返回方案对照表](#如何选择)
+
 <details>
 <summary><strong>F1 × R1–R5</strong> · 5 张匹配图</summary>
 
-**F1 × R1**
+**F1 × R1** · [PDF](publications/matching/08_mix11.pdf)
 
 [![MiOyster-COI-SD-Mix F1 × R1](publications/matching/08_mix11.png)](publications/matching/08_mix11.png)
 
-**F1 × R2**
+**F1 × R2** · [PDF](publications/matching/09_mix12.pdf)
 
 [![MiOyster-COI-SD-Mix F1 × R2](publications/matching/09_mix12.png)](publications/matching/09_mix12.png)
 
-**F1 × R3**
+**F1 × R3** · [PDF](publications/matching/10_mix13.pdf)
 
 [![MiOyster-COI-SD-Mix F1 × R3](publications/matching/10_mix13.png)](publications/matching/10_mix13.png)
 
-**F1 × R4**
+**F1 × R4** · [PDF](publications/matching/11_mix14.pdf)
 
 [![MiOyster-COI-SD-Mix F1 × R4](publications/matching/11_mix14.png)](publications/matching/11_mix14.png)
 
-**F1 × R5**
+**F1 × R5** · [PDF](publications/matching/12_mix15.pdf)
 
 [![MiOyster-COI-SD-Mix F1 × R5](publications/matching/12_mix15.png)](publications/matching/12_mix15.png)
 
@@ -112,23 +152,23 @@ python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI
 <details>
 <summary><strong>F2 × R1–R5</strong> · 5 张匹配图</summary>
 
-**F2 × R1**
+**F2 × R1** · [PDF](publications/matching/13_mix21.pdf)
 
 [![MiOyster-COI-SD-Mix F2 × R1](publications/matching/13_mix21.png)](publications/matching/13_mix21.png)
 
-**F2 × R2**
+**F2 × R2** · [PDF](publications/matching/14_mix22.pdf)
 
 [![MiOyster-COI-SD-Mix F2 × R2](publications/matching/14_mix22.png)](publications/matching/14_mix22.png)
 
-**F2 × R3**
+**F2 × R3** · [PDF](publications/matching/15_mix23.pdf)
 
 [![MiOyster-COI-SD-Mix F2 × R3](publications/matching/15_mix23.png)](publications/matching/15_mix23.png)
 
-**F2 × R4**
+**F2 × R4** · [PDF](publications/matching/16_mix24.pdf)
 
 [![MiOyster-COI-SD-Mix F2 × R4](publications/matching/16_mix24.png)](publications/matching/16_mix24.png)
 
-**F2 × R5**
+**F2 × R5** · [PDF](publications/matching/17_mix25.pdf)
 
 [![MiOyster-COI-SD-Mix F2 × R5](publications/matching/17_mix25.png)](publications/matching/17_mix25.png)
 
@@ -137,23 +177,23 @@ python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI
 <details>
 <summary><strong>F3 × R1–R5</strong> · 5 张匹配图</summary>
 
-**F3 × R1**
+**F3 × R1** · [PDF](publications/matching/18_mix31.pdf)
 
 [![MiOyster-COI-SD-Mix F3 × R1](publications/matching/18_mix31.png)](publications/matching/18_mix31.png)
 
-**F3 × R2**
+**F3 × R2** · [PDF](publications/matching/19_mix32.pdf)
 
 [![MiOyster-COI-SD-Mix F3 × R2](publications/matching/19_mix32.png)](publications/matching/19_mix32.png)
 
-**F3 × R3**
+**F3 × R3** · [PDF](publications/matching/20_mix33.pdf)
 
 [![MiOyster-COI-SD-Mix F3 × R3](publications/matching/20_mix33.png)](publications/matching/20_mix33.png)
 
-**F3 × R4**
+**F3 × R4** · [PDF](publications/matching/21_mix34.pdf)
 
 [![MiOyster-COI-SD-Mix F3 × R4](publications/matching/21_mix34.png)](publications/matching/21_mix34.png)
 
-**F3 × R5**
+**F3 × R5** · [PDF](publications/matching/22_mix35.pdf)
 
 [![MiOyster-COI-SD-Mix F3 × R5](publications/matching/22_mix35.png)](publications/matching/22_mix35.png)
 
@@ -162,23 +202,23 @@ python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI
 <details>
 <summary><strong>F4 × R1–R5</strong> · 5 张匹配图</summary>
 
-**F4 × R1**
+**F4 × R1** · [PDF](publications/matching/23_mix41.pdf)
 
 [![MiOyster-COI-SD-Mix F4 × R1](publications/matching/23_mix41.png)](publications/matching/23_mix41.png)
 
-**F4 × R2**
+**F4 × R2** · [PDF](publications/matching/24_mix42.pdf)
 
 [![MiOyster-COI-SD-Mix F4 × R2](publications/matching/24_mix42.png)](publications/matching/24_mix42.png)
 
-**F4 × R3**
+**F4 × R3** · [PDF](publications/matching/25_mix43.pdf)
 
 [![MiOyster-COI-SD-Mix F4 × R3](publications/matching/25_mix43.png)](publications/matching/25_mix43.png)
 
-**F4 × R4**
+**F4 × R4** · [PDF](publications/matching/26_mix44.pdf)
 
 [![MiOyster-COI-SD-Mix F4 × R4](publications/matching/26_mix44.png)](publications/matching/26_mix44.png)
 
-**F4 × R5**
+**F4 × R5** · [PDF](publications/matching/27_mix45.pdf)
 
 [![MiOyster-COI-SD-Mix F4 × R5](publications/matching/27_mix45.png)](publications/matching/27_mix45.png)
 
@@ -187,24 +227,26 @@ python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI
 <details>
 <summary><strong>F5 × R1–R5</strong> · 5 张匹配图</summary>
 
-**F5 × R1**
+**F5 × R1** · [PDF](publications/matching/28_mix51.pdf)
 
 [![MiOyster-COI-SD-Mix F5 × R1](publications/matching/28_mix51.png)](publications/matching/28_mix51.png)
 
-**F5 × R2**
+**F5 × R2** · [PDF](publications/matching/29_mix52.pdf)
 
 [![MiOyster-COI-SD-Mix F5 × R2](publications/matching/29_mix52.png)](publications/matching/29_mix52.png)
 
-**F5 × R3**
+**F5 × R3** · [PDF](publications/matching/30_mix53.pdf)
 
 [![MiOyster-COI-SD-Mix F5 × R3](publications/matching/30_mix53.png)](publications/matching/30_mix53.png)
 
-**F5 × R4**
+**F5 × R4** · [PDF](publications/matching/31_mix54.pdf)
 
 [![MiOyster-COI-SD-Mix F5 × R4](publications/matching/31_mix54.png)](publications/matching/31_mix54.png)
 
-**F5 × R5**
+**F5 × R5** · [PDF](publications/matching/32_mix55.pdf)
 
 [![MiOyster-COI-SD-Mix F5 × R5](publications/matching/32_mix55.png)](publications/matching/32_mix55.png)
 
 </details>
+
+[返回方案对照表](#如何选择)
