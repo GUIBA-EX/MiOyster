@@ -2,6 +2,8 @@
 
 **Fei Xia** · [简体中文](README.zh-CN.md) · [Offline report](report.html) · [All primers (FASTA)](sequences/all_testing_primers.fasta) · [Primer table (CSV)](sequences/all_testing_primers.csv) · [Project files](PROJECT_FILES.md)
 
+[English preprint](publications/README.md) · [Article PDF](publications/MiOyster_preprint.pdf) · [Editable Word](publications/MiOyster_preprint.docx) · [Supplement](publications/Supplementary.pdf) · [Matching atlas](publications/Matching_atlas.pdf) · [Browse individual pairs](publications/matching/README.md)
+
 MiOyster contains six primer pairs and one primer mix for environmental DNA metabarcoding of *Crassostrea* sensu lato, including *Magallana*. The project evaluates mitochondrial 16S and COI on a common panel of complete mitogenomes and separate collections of partial sequences. **All seven designs are computational candidates. Laboratory and field performance remain untested.**
 
 ![Product sizes and paired matches on complete mitochondrial references](figures/MiOyster_overview.svg)

@@ -2,6 +2,8 @@
 
 **Fei Xia** · [English](README.md) · [离线报告](report.html) · [全部引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [文件与复算](PROJECT_FILES.md)
 
+[英文预印本](publications/README.md) · [正文 PDF](publications/MiOyster_preprint.pdf) · [可编辑 Word](publications/MiOyster_preprint.docx) · [补充材料](publications/Supplementary.pdf) · [32 张匹配图合集](publications/Matching_atlas.pdf) · [逐对查看](publications/matching/README.md)
+
 MiOyster 面向广义 *Crassostrea*（含 *Magallana*）的海水环境 DNA 宏条形码调查，收录 6 对单独引物和 1 套混合方案。两个线粒体标记共用一组完整线粒体参考，另有各自的片段库。**全部方案均为计算候选，尚未进行湿实验及野外样品验证。**
 
 ![引物产物长度和完整参考匹配](figures/MiOyster_overview.svg)

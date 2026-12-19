@@ -2,6 +2,8 @@
 
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
+The [English preprint and supporting files](publications/README.md) include the [article](publications/MiOyster_preprint.pdf), [supplement](publications/Supplementary.pdf), [individual matching plates](publications/matching/README.md), [downloadable tables](publications/tables/) and [reproducible figure scripts](publications/source/).
+
 The repository follows the primary-marker layout of [MiCucumber](https://github.com/GUIBA-EX/MiCucumber). The root holds the 16S analysis and shared exports. [markers/COI](markers/COI) contains the COI analysis. Each marker retains its own coordinates, primer design files, background reference sets and raw scan results.
 
 | Resource | 16S | COI |
