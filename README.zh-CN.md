@@ -1,6 +1,6 @@
 # MiOyster · 牡蛎 eDNA 宏条形码的 16S 和 COI 引物
 
-**Fei Xia** · [English](README.md) · [引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [英文预印本](publications/MiOyster_preprint.pdf) · [引物匹配图](#引物匹配图) · [离线工具](#离线查询与复算)
+**Fei Xia** · [English](README.md) · [引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [英文预印本](publications/MiOyster_preprint.pdf) · [非目标扩增](#非目标扩增) · [引物匹配图](#引物匹配图) · [离线工具](#离线查询与复算)
 
 MiOyster 面向广义牡蛎属 *Crassostrea*（含 *Magallana*）的海水环境 DNA 宏条形码调查，提供 6 对单独引物和 1 套混合方案。**所有方案均为计算筛选的候选，尚未经过实验室或野外样品验证。**
 
@@ -32,6 +32,78 @@ MiOyster 面向广义牡蛎属 *Crassostrea*（含 *Magallana*）的海水环境
 [16S 详细结果](16S.zh-CN.md) · [COI 详细结果](markers/COI/README.zh-CN.md) · [跨标记比较数据](results/marker_comparison.csv)
 
 </details>
+
+## 非目标扩增
+
+**16S-S 和 16S-SD 均完全匹配全部 57 条 *Talonostrea* 片段。** 如果调查范围不包括该属，这两对引物存在明显的非目标扩增风险。这 7 套方案的属特异性均未得到实验验证。
+
+主表各单元格显示 **WC2 成对匹配记录数 / 去重后筛查的记录数**。WC2 允许每条引物最多 2 处错配，且 3′ 末三位必须匹配。完整基因组均指线粒体基因组。“其他牡蛎科”不含目标类群、DB1 和单列的 *Talonostrea*。部分片段缺少结合位点，表中比例不能作为实验扩增率。
+
+| 方案 | 其他牡蛎科完整基因组 | 其他牡蛎科片段 | *Talonostrea* 完整基因组 | *Talonostrea* 片段 | 牡蛎科外完整基因组 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [16S-S](#mioyster-16s-s) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
+| [16S-SD](#mioyster-16s-sd) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
+| [16S-XS](#mioyster-16s-xs) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
+| [16S-XSD](#mioyster-16s-xsd) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
+| [COI-SD](#mioyster-coi-sd) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [COI-LD](#mioyster-coi-ld) | 2/45 | 3/1766 | 1/1 | 44/100 | 0/436 |
+| [COI-SD-Mix](#mioyster-coi-sd-mix) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+
+在 436 条牡蛎科外完整参考中，7 套方案均无 WC2 命中。但在另一组科外片段中，16S-S 和 16S-SD 均命中了 *Neopycnodonte cochlear*（JF496758.1）。7 套方案还都命中了标注为 *Alectryonella plicatula* 的 NC_056354.1。该记录的 COI 与 *M. gigas* KJ855241.1 完全一致，物种标注需复核。
+
+<details>
+<summary>放宽错配规则后，各方案的命中数如何变化</summary>
+
+GT2 允许 G–T 配对，包括 3′ 末端。WC2 Free 取消末三位匹配要求，仍限制每条引物最多 2 处错配。去掉末端限制后，16S-SD 对其他牡蛎科完整线粒体基因组的命中数从 1/45 增至 45/45。
+
+| 方案 | 其他牡蛎科片段（GT2） | *Talonostrea* 片段（GT2） | 其他牡蛎科完整基因组（WC2 Free） |
+| :--- | ---: | ---: | ---: |
+| 16S-S | 106/1041 | 57/57 | 13/45 |
+| 16S-SD | 106/1041 | 57/57 | 45/45 |
+| 16S-XS | 1/1041 | 47/57 | 1/45 |
+| 16S-XSD | 1/1041 | 56/57 | 1/45 |
+| COI-SD | 5/1766 | 2/100 | 1/45 |
+| COI-LD | 3/1766 | 45/100 | 2/45 |
+| COI-SD-Mix | 44/1766 | 9/100 | 1/45 |
+
+</details>
+
+<details>
+<summary>COI SD-Mix 全部 25 种配对的 WC2 结果</summary>
+
+点击配对名称查看逐碱基匹配图。同一参考可能被多种配对命中，混合组汇总时只计一次，因此不能将各行命中数相加。
+
+| 配对 | 其他牡蛎科完整基因组 | 其他牡蛎科片段 | *Talonostrea* 完整基因组 | *Talonostrea* 片段 | 牡蛎科外完整基因组 |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [F1 × R1](publications/matching/08_mix11.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R2](publications/matching/09_mix12.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R3](publications/matching/10_mix13.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R4](publications/matching/11_mix14.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R5](publications/matching/12_mix15.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F2 × R1](publications/matching/13_mix21.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R2](publications/matching/14_mix22.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R3](publications/matching/15_mix23.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R4](publications/matching/16_mix24.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R5](publications/matching/17_mix25.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F3 × R1](publications/matching/18_mix31.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R2](publications/matching/19_mix32.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R3](publications/matching/20_mix33.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R4](publications/matching/21_mix34.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R5](publications/matching/22_mix35.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R1](publications/matching/23_mix41.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R2](publications/matching/24_mix42.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R3](publications/matching/25_mix43.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R4](publications/matching/26_mix44.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R5](publications/matching/27_mix45.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R1](publications/matching/28_mix51.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R2](publications/matching/29_mix52.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R3](publications/matching/30_mix53.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R4](publications/matching/31_mix54.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R5](publications/matching/32_mix55.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+
+</details>
+
+[16S 统计](results/comparison.tsv) · [COI 统计](markers/COI/results/comparison.tsv) · [各组分配对结果](markers/COI/results/assay_comparison.tsv) · [补充表 S5](publications/tables/TableS5.tsv)
 
 ## 引物清单
 

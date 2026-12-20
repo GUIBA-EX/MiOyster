@@ -1,6 +1,6 @@
 # MiOyster · 16S and COI primers for cupped oyster eDNA
 
-**Fei Xia** · [简体中文](README.zh-CN.md) · [Primer FASTA](sequences/all_testing_primers.fasta) · [Primer CSV](sequences/all_testing_primers.csv) · [Preprint](publications/MiOyster_preprint.pdf) · [Matching plates](#primer-matching-plates) · [Offline tools](#offline-use-and-reproduction)
+**Fei Xia** · [简体中文](README.zh-CN.md) · [Primer FASTA](sequences/all_testing_primers.fasta) · [Primer CSV](sequences/all_testing_primers.csv) · [Preprint](publications/MiOyster_preprint.pdf) · [Non-target amplification](#non-target-amplification) · [Matching plates](#primer-matching-plates) · [Offline tools](#offline-use-and-reproduction)
 
 MiOyster compares six primer pairs and one mixture for environmental DNA metabarcoding of *Crassostrea* sensu lato, including *Magallana*. **All seven designs are computational candidates. Laboratory and field performance remain untested.**
 
@@ -32,6 +32,78 @@ The final column of the plot counts WC2 matches among 45 other oyster mitogenome
 [16S evidence](16S.md) · [COI evidence](markers/COI/README.md) · [Comparison data](results/marker_comparison.csv)
 
 </details>
+
+## Non-target amplification
+
+**16S-S and 16S-SD matched all 57 *Talonostrea* fragments exactly.** If the survey excludes this genus, both pairs could amplify non-target DNA. None of the seven designs has demonstrated genus specificity.
+
+Values are **WC2 paired matches / deduplicated records screened**. WC2 allows up to two mismatches per primer and requires compatible terminal three bases. Complete records are mitogenomes. Other oysters exclude target groups, DB1 and *Talonostrea*. Some fragments lack a binding site, so these counts cannot estimate experimental amplification rates.
+
+| Design | Other oysters, complete | Other oysters, fragments | *Talonostrea*, complete | *Talonostrea*, fragments | Outside Ostreidae, complete |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [16S-S](#mioyster-16s-s) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
+| [16S-SD](#mioyster-16s-sd) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
+| [16S-XS](#mioyster-16s-xs) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
+| [16S-XSD](#mioyster-16s-xsd) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
+| [COI-SD](#mioyster-coi-sd) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [COI-LD](#mioyster-coi-ld) | 2/45 | 3/1766 | 1/1 | 44/100 | 0/436 |
+| [COI-SD-Mix](#mioyster-coi-sd-mix) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+
+No design matched any of the 436 complete references outside Ostreidae under WC2. However, 16S-S and 16S-SD both matched a *Neopycnodonte cochlear* fragment (JF496758.1) in a separate panel. All seven designs matched NC_056354.1, labelled *Alectryonella plicatula*. Its COI sequence is identical to that of *M. gigas* KJ855241.1, so the species label warrants review.
+
+<details>
+<summary>How alternative mismatch rules change the counts</summary>
+
+GT2 allows G–T pairing, including at the 3′ end. WC2 Free removes the terminal restriction but retains the limit of two mismatches per primer. For 16S-SD, this increases matches among other oyster mitogenomes from 1/45 to 45/45.
+
+| Design | Other oyster fragments (GT2) | *Talonostrea* fragments (GT2) | Other oyster mitogenomes (WC2 Free) |
+| :--- | ---: | ---: | ---: |
+| 16S-S | 106/1041 | 57/57 | 13/45 |
+| 16S-SD | 106/1041 | 57/57 | 45/45 |
+| 16S-XS | 1/1041 | 47/57 | 1/45 |
+| 16S-XSD | 1/1041 | 56/57 | 1/45 |
+| COI-SD | 5/1766 | 2/100 | 1/45 |
+| COI-LD | 3/1766 | 45/100 | 2/45 |
+| COI-SD-Mix | 44/1766 | 9/100 | 1/45 |
+
+</details>
+
+<details>
+<summary>All 25 COI SD-Mix component pairs under WC2</summary>
+
+Select a pair to view its alignment. The mixture counts each matching reference once, even when several pairs match. Do not sum the rows.
+
+| Pair | Other oysters, complete | Other oysters, fragments | *Talonostrea*, complete | *Talonostrea*, fragments | Outside Ostreidae, complete |
+| :--- | ---: | ---: | ---: | ---: | ---: |
+| [F1 × R1](publications/matching/08_mix11.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R2](publications/matching/09_mix12.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R3](publications/matching/10_mix13.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R4](publications/matching/11_mix14.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F1 × R5](publications/matching/12_mix15.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F2 × R1](publications/matching/13_mix21.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R2](publications/matching/14_mix22.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R3](publications/matching/15_mix23.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R4](publications/matching/16_mix24.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F2 × R5](publications/matching/17_mix25.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F3 × R1](publications/matching/18_mix31.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R2](publications/matching/19_mix32.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R3](publications/matching/20_mix33.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R4](publications/matching/21_mix34.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+| [F3 × R5](publications/matching/22_mix35.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R1](publications/matching/23_mix41.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R2](publications/matching/24_mix42.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R3](publications/matching/25_mix43.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R4](publications/matching/26_mix44.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F4 × R5](publications/matching/27_mix45.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R1](publications/matching/28_mix51.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R2](publications/matching/29_mix52.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R3](publications/matching/30_mix53.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R4](publications/matching/31_mix54.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| [F5 × R5](publications/matching/32_mix55.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+
+</details>
+
+[16S counts](results/comparison.tsv) · [COI counts](markers/COI/results/comparison.tsv) · [Component scans](markers/COI/results/assay_comparison.tsv) · [Table S5](publications/tables/TableS5.tsv)
 
 ## Primer catalogue
 
