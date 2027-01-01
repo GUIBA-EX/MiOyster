@@ -1,0 +1,24 @@
+design	baseline	midori_id	label	old	new	other_pair	other_state	covered_by_other
+COI-SD	COI-SD-screen	AB736703.1.<1.>561	Magallana sikamea	exact	miss	COI-LD	WC1	1
+COI-SD	COI-SD-screen	OR389165.1.<1.>656	Magallana gryphoides	WC2	miss	COI-LD	WC2	1
+COI-SD	COI-SD-screen	PV794382.1.<1.>635	Magallana bilineata	WC1	unknown	COI-LD	WC2	1
+COI-LD	COI-LD-screen	HM003477.1.<1.>538	Crassostrea rhizophorae	WC1	miss	COI-SD	WC2	1
+COI-LD	COI-LD-screen	OR394119.1.<1.>653	Magallana bilineata	WC2	miss	COI-SD	WC1	1
+COI-LD	COI-LD-screen	PV342535.1.<1.>629	Magallana bilineata	WC2	miss	COI-SD	WC1	1
+COI-SD-alt	COI-SD-screen	AB736703.1.<1.>561	Magallana sikamea	exact	miss	COI-LD-alt	exact	1
+COI-SD-alt	COI-SD-screen	OR389165.1.<1.>656	Magallana gryphoides	WC2	miss	COI-LD-alt	WC1	1
+COI-SD-alt	COI-SD-screen	PV794382.1.<1.>635	Magallana bilineata	WC1	unknown	COI-LD-alt	unknown	0
+COI-SD-alt	COI-SD-screen	PX650298.1.<1.>598	Magallana sikamea	exact	miss	COI-LD-alt	exact	1
+COI-LD-alt	COI-LD-screen	AY038077.1.<1.>680	Magallana belcheri	WC1	miss	COI-SD-alt	WC1	1
+COI-LD-alt	COI-LD-screen	DQ659373.1.<1.>609	Magallana angulata	exact	unknown	COI-SD-alt	unknown	0
+COI-LD-alt	COI-LD-screen	DQ659374.1.<1.>593	Magallana angulata	exact	unknown	COI-SD-alt	unknown	0
+COI-LD-alt	COI-LD-screen	GU806119.1.<1.>657	Magallana gigas	exact	miss	COI-SD-alt	miss	0
+COI-LD-alt	COI-LD-screen	GU806120.1.<1.>657	Magallana gigas	exact	miss	COI-SD-alt	miss	0
+COI-LD-alt	COI-LD-screen	JX468899.1.<1.>615	Crassostrea virginica	WC1	unknown	COI-SD-alt	WC2	1
+COI-LD-alt	COI-LD-screen	KT970491.1.<1.>483	Magallana gigas	exact	unknown	COI-SD-alt	exact	1
+COI-LD-alt	COI-LD-screen	KX345498.1.<1.>561	Magallana sikamea	exact	miss	COI-SD-alt	exact	1
+COI-LD-alt	COI-LD-screen	KY639431.1.<479.>1	Magallana gigas	exact	unknown	COI-SD-alt	exact	1
+COI-LD-alt	COI-LD-screen	ON921290.1.<1.>452	Magallana bilineata	WC2	unknown	COI-SD-alt	WC1	1
+COI-LD-alt	COI-LD-screen	PP575730.1.<1.>561	Magallana ariakensis	exact	miss	COI-SD-alt	exact	1
+COI-LD-alt	COI-LD-screen	PV794382.1.<1.>635	Magallana bilineata	WC2	unknown	COI-SD-alt	unknown	0
+COI-LD-alt	COI-LD-screen	PX651100.1.<1.>608	Magallana ariakensis	exact	miss	COI-SD-alt	exact	1

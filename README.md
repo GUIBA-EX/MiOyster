@@ -1,324 +1,261 @@
-# MiOyster · 16S and COI primers for cupped oyster eDNA
-
-**Fei Xia** · [简体中文](README.zh-CN.md) · [Primer FASTA](sequences/all_testing_primers.fasta) · [Primer CSV](sequences/all_testing_primers.csv) · [Preprint](publications/MiOyster_preprint.pdf) · [Non-target amplification](#non-target-amplification) · [Matching plates](#primer-matching-plates) · [Offline tools](#offline-use-and-reproduction)
-
-MiOyster compares six primer pairs and one mixture for environmental DNA metabarcoding of *Crassostrea* sensu lato, including *Magallana*. **All seven designs are computational candidates. Laboratory and field performance remain untested.**
-
-## Selecting a design for evaluation
-
-Select a design to see its matching plate. Insert lengths exclude both primers. The core panel contains the 41 Indo-Pacific mitogenomes plus two Atlantic mitogenomes. **WC2** includes exact matches and allows up to two substitutions per primer, with all three bases at each 3′ end compatible.
-
-| Design & plate | Product / insert (bp) | Indo-Pacific exact | Core exact | Core WC2 |
-|:---|---:|---:|---:|---:|
-| [16S-S](#mioyster-16s-s) | 162 / 122 | 41/41 | 42/43 | 43/43 |
-| [16S-SD](#mioyster-16s-sd) | 162 / 122 | 41/41 | 43/43 | 43/43 |
-| [16S-XS](#mioyster-16s-xs) | 139 / 95 | 37/41 | 37/43 | 41/43 |
-| [16S-XSD](#mioyster-16s-xsd) | 139 / 95 | 41/41 | 41/43 | 41/43 |
-| [COI-SD](#mioyster-coi-sd) | 163 / 119 | 35/41 | 35/43 | 41/43 |
-| [COI-LD](#mioyster-coi-ld) | 295 / 253 | 20/41 | 20/43 | 43/43 |
-| [COI-SD-Mix](#mioyster-coi-sd-mix) | 160–169 / 119 | 41/41 | 41/43 | 41/43 |
+**English** · [简体中文](README.zh-CN.md)
 
-- **Indo-Pacific coverage.** With fragments and additional assemblies included, 16S-S matched 211/212 evaluable records exactly. COI-SD-Mix matched 1,776/1,882. The single COI-SD pair targets the same 119 bp insert as the mixture.
-- **Atlantic coverage.** Only 16S-SD matched all 43 core references exactly. COI-LD matched both Atlantic references under WC2, but neither exactly.
-- **Closely related species.** The COI-LD inserts of *M. gigas* and *M. angulata* differed by [6–9 bases](markers/COI/results/distances.tsv) on complete genomes. Adding fragments revealed two insert sequences carrying both labels. Retain both candidates for ambiguous sequences.
+# MiOyster, a set of mitochondrial PCR primers for metabarcoding environmental DNA from cupped oysters
 
-<details>
-<summary>Coverage plot, non-target matches and interpretation</summary>
+**Fei Xia**
 
-![Product lengths and matches on complete mitogenomes](figures/MiOyster_overview.svg)
+Department of Integrated Bioscience, Graduate School of Frontier Sciences, The University of Tokyo, Kashiwa 277-8561, Chiba, Japan
 
-The final column of the plot counts WC2 matches among 45 other oyster mitogenomes. One *Talonostrea* and one DB1 record are reported separately. Both markers are mitochondrial. Each has a different fragment collection. Fragments with insufficient site coverage and no match remain unresolved. Reference matches alone cannot establish field detection rates or specificity.
+*Correspondence* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[16S evidence](16S.md) · [COI evidence](markers/COI/README.md) · [Comparison data](results/marker_comparison.csv)
+[PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [Source](publications/submission/MiOyster_v2.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite](publications/submission/MiOyster_v2.bib)
 
-</details>
+**Primers** · [Pairs and lengths](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-## Non-target amplification
+> **Version 2** · This preprint reports computational predictions. Use the files above for the revised pairs. The [v1 archive](https://github.com/GUIBA-EX/MiOyster/tree/v1) contains different sequences under some of the same names.
 
-**16S-S and 16S-SD matched all 57 *Talonostrea* fragments exactly.** If the survey excludes this genus, both pairs could amplify non-target DNA. None of the seven designs has demonstrated genus specificity.
+**Contents** · [Abstract](#abstract) · [Introduction](#1-introduction) · [Methods](#2-materials-and-methods) · [Results](#3-results) · [Non-target matches](#32-predicted-non-target-amplification-and-sensitivity-to-scoring) · [Discussion](#4-discussion) · [Conclusions](#5-conclusions) · [References](#references) · [Binding sites](#primer-binding-sites) · [Project resources](#project-resources)
 
-Values are **WC2 paired matches / deduplicated records screened**. WC2 allows up to two mismatches per primer and requires compatible terminal three bases. Complete records are mitogenomes. Other oysters exclude target groups, DB1 and *Talonostrea*. Some fragments lack a binding site, so these counts cannot estimate experimental amplification rates.
+## Abstract
 
-| Design | Other oysters, complete | Other oysters, fragments | *Talonostrea*, complete | *Talonostrea*, fragments | Outside Ostreidae, complete |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| [16S-S](#mioyster-16s-s) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
-| [16S-SD](#mioyster-16s-sd) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
-| [16S-XS](#mioyster-16s-xs) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
-| [16S-XSD](#mioyster-16s-xsd) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
-| [COI-SD](#mioyster-coi-sd) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [COI-LD](#mioyster-coi-ld) | 2/45 | 3/1766 | 1/1 | 44/100 | 0/436 |
-| [COI-SD-Mix](#mioyster-coi-sd-mix) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+Cupped oysters can be difficult to distinguish in environmental DNA (eDNA) surveys because variation at primer sites affects which taxa are detected, while identical barcodes can occur under different species names. We evaluated MiOyster, a set of three mitochondrial primer pairs targeting short regions of 16S and cytochrome c oxidase subunit I (COI) and a longer region of COI. The 16S pair matched all 43 complete target mitogenomes exactly, compared with 21 for short COI and 14 for long COI. All three matched all 43 when we allowed two mismatches per primer and required exact matches at the three terminal bases. Under this rule, 16S matched 273 of 274 evaluable target records in MIDORI2 and three non-target records. The two COI pairs together matched 2,224 of 2,229 target records and five non-target records. Allowing G–T pairing increased the non-target counts to 49 and 378, respectively. Across 1,538 records matched by both COI pairs, the long insert yielded 358 distinct sequences and the short insert 171. Both regions contained sequences shared by *Magallana gigas* and *M. angulata*. These comparisons identify candidates for field evaluation and show why primer coverage alone cannot establish the reliability of species assignments.
 
-No design matched any of the 436 complete references outside Ostreidae under WC2. However, 16S-S and 16S-SD both matched a *Neopycnodonte cochlear* fragment (JF496758.1) in a separate panel. All seven designs matched NC_056354.1, labelled *Alectryonella plicatula*. Its COI sequence is identical to that of *M. gigas* KJ855241.1, so the species label warrants review.
+**Keywords** Environmental DNA · Ostreidae · *Crassostrea* · *Magallana* · primer specificity · barcode sharing
 
-<details>
-<summary>How alternative mismatch rules change the counts</summary>
+## 1 Introduction
 
-GT2 allows G–T pairing, including at the 3′ end. WC2 Free removes the terminal restriction but retains the limit of two mismatches per primer. For 16S-SD, this increases matches among other oyster mitogenomes from 1/45 to 45/45.
+Oyster reefs can harbour several species that are difficult to distinguish by shell form. In Taiwan, DNA barcoding changed the identification of the common cupped oyster from *Crassostrea gigas* to *C. angulata* (Hsiao et al. 2016). Surveys in Guangdong have used both 16S and COI to examine species distributions on oyster reefs (Zhou et al. 2025). The same two regions offer a starting point for surveys that recover DNA directly from the environment.
 
-| Design | Other oyster fragments (GT2) | *Talonostrea* fragments (GT2) | Other oyster mitogenomes (WC2 Free) |
-| :--- | ---: | ---: | ---: |
-| 16S-S | 106/1041 | 57/57 | 13/45 |
-| 16S-SD | 106/1041 | 57/57 | 45/45 |
-| 16S-XS | 1/1041 | 47/57 | 1/45 |
-| 16S-XSD | 1/1041 | 56/57 | 1/45 |
-| COI-SD | 5/1766 | 2/100 | 1/45 |
-| COI-LD | 3/1766 | 45/100 | 2/45 |
-| COI-SD-Mix | 44/1766 | 9/100 | 1/45 |
+Broad molluscan primers allow many taxa to be surveyed together (Shi et al. 2024). A survey focused on cupped oysters has a different priority. The primers must accommodate variation among the focal species while limiting matches to other oysters that occur on the same reefs. A narrow range of reference sequences can make a primer pair appear more selective than it is.
 
-</details>
+The location of sequence variation matters. Differences near a primer’s 3′ end may affect which templates are recovered. Differences between the two binding sites can help distinguish species. Short mitochondrial barcodes are attractive for fragmented DNA (Meusnier et al. 2008), but shortening the region may remove informative sites. Comparing regions on the same reference sequences helps separate the effect of barcode choice from that of sampling.
 
-<details>
-<summary>All 25 COI SD-Mix component pairs under WC2</summary>
+We developed MiOyster for *Crassostrea* sensu lato (Tables 1 and 2). We first compared three primer pairs on the same complete mitogenomes. We then used larger public reference libraries to ask how matching rules affected target coverage and non-target matches. Finally, we examined how much additional sequence variation the longer COI region captured and whether it resolved cases of barcode sharing.
 
-Select a pair to view its alignment. The mixture counts each matching reference once, even when several pairs match. Do not sum the rows.
+**Table 1.** MiOyster primer pairs and reference product lengths. The first three rows give the selected pairs. The remaining rows document the screening pairs, alternatives and original v1 designs used for comparison. The reference sequences are NC_001276.1 for 16S and the COI coding sequence of KJ855241.1.
 
-| Pair | Other oysters, complete | Other oysters, fragments | *Talonostrea*, complete | *Talonostrea*, fragments | Outside Ostreidae, complete |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| [F1 × R1](publications/matching/08_mix11.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R2](publications/matching/09_mix12.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R3](publications/matching/10_mix13.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R4](publications/matching/11_mix14.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R5](publications/matching/12_mix15.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F2 × R1](publications/matching/13_mix21.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R2](publications/matching/14_mix22.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R3](publications/matching/15_mix23.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R4](publications/matching/16_mix24.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R5](publications/matching/17_mix25.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F3 × R1](publications/matching/18_mix31.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R2](publications/matching/19_mix32.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R3](publications/matching/20_mix33.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R4](publications/matching/21_mix34.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R5](publications/matching/22_mix35.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R1](publications/matching/23_mix41.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R2](publications/matching/24_mix42.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R3](publications/matching/25_mix43.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R4](publications/matching/26_mix44.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R5](publications/matching/27_mix45.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R1](publications/matching/28_mix51.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R2](publications/matching/29_mix52.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R3](publications/matching/30_mix53.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R4](publications/matching/31_mix54.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R5](publications/matching/32_mix55.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| Gene | Set | Pair | Forward (5′–3′) | Reverse (5′–3′) | bp |
+| --- | --- | --- | --- | --- | --- |
+| 16S | Main | SD | GACCCCGTGCAACTTTG | CGTARCTTCTCCTWKGATCGA | 143 |
+| COI | Main | SD | AAYGCATTTAGATTTTGRRT | GCAAGGTCYATRCARAC | 143 |
+| COI | Main | LD | AGRTCTCTTATTCGYTGRAG | ATTGTYCATCCTGCBCC | 284 |
+| COI | Screen | SD | TGCTTCWAGTWGCAGAYAT | CCATGATARGAGTAAGTBGA | 160 |
+| COI | Screen | LD | AGRTCTCTTATTCGYTGRAG | GAGGGTARATTGTYCAYCC | 292 |
+| COI | Alt | SD | AYGCATTTAGATTYTGRGT | GCAAGGTCYATRCARAC | 142 |
+| COI | Alt | LD | ATGCTTSAAGTRGCRGA | CCYCCAACWGATCGYAT | 269 |
+| 16S | v1 | SD | ARAAGACCCCGTGCAACTTTG | GCCTGTTATCCCCGGCGTA | 162 |
+| COI | v1 | SD | ATGCTTCWAGTWGCAGAYATRC | CYCCATGATARGAGTAAGTBGA | 163 |
+| COI | v1 | LD | TYAGGTCTCTTATTCGYTGRAG | GGAGGGTARATTGTYCAYCC | 295 |
 
-</details>
+S and L indicate short and long products. D indicates degeneracy in at least one primer. The inserts of the three selected pairs span 105, 106 and 247 bp, respectively. Screen denotes the intermediate COI pairs. Alt indicates the alternative COI pairs. The v1 short COI pair, included as a historical comparator, exceeds the current limit of eight variants per primer.
 
-[16S counts](results/comparison.tsv) · [COI counts](markers/COI/results/comparison.tsv) · [Component scans](markers/COI/results/assay_comparison.tsv) · [Table S5](publications/tables/TableS5.tsv)
+**Table 2.** Oligonucleotides in the three MiOyster pairs. The final column gives the reference coordinates in primer orientation and the number of sequence variants represented by the IUPAC codes.
 
-## Primer catalogue
+| Pair | Primer | Sequence (5′–3′) | Position and degeneracy |
+| --- | --- | --- | --- |
+| 16S-SD | 16S-SD_F | GACCCCGTGCAACTTTG | 17,550–17,566 (1) |
+| 16S-SD | 16S-SD_R | CGTARCTTCTCCTWKGATCGA | 17,692–17,672 (8) |
+| COI-SD | COI-SD_F | AAYGCATTTAGATTTTGRRT | 370–389 (8) |
+| COI-SD | COI-SD_R | GCAAGGTCYATRCARAC | 512–496 (8) |
+| COI-LD | COI-LD_F | AGRTCTCTTATTCGYTGRAG | 178–197 (8) |
+| COI-LD | COI-LD_R | ATTGTYCATCCTGCBCC | 461–445 (6) |
 
-The [seven designs](sequences/primer_sets.csv) use 22 primer IDs and [20 distinct sequences](sequences/unique_oligos.csv). Sequences run 5′ to 3′ without adapters. XS, S and L indicate relative product length, D indicates degeneracy, and `_F` and `_R` indicate direction.
+The suffixes `_F` and `_R` indicate forward and reverse primers. The project prefix is optional (`COI-SD_F` or `MiOyster-COI-SD_F`). The catalogue in Data S1 links the three selected pairs to their original search codes 16S-A6, S303 and L207, respectively. The suffixes SD and LD also occur in the archived v1 catalogue, where they refer to different sequences.
 
-| Marker | Pairs and components | Sequences |
-|---|---|---|
-| 16S | [Four pairs](sequences/primer_pairs.csv) | [FASTA](sequences/primers.fasta) |
-| COI | [Two pairs](markers/COI/sequences/primer_pairs.csv) | [FASTA](markers/COI/sequences/primers.fasta) |
-| COI SD-Mix | [Five forward and five reverse components](markers/COI/sequences/pool.tsv) | [27 distinct variants](sequences/COI_SD-Mix_variants.csv) |
+[Project FASTA](Data_S1/sequences/MiOyster_S-L.fasta) · [Project CSV](Data_S1/sequences/MiOyster_S-L.csv) · [Identifier history](Data_S1/sequences/identifier_history.tsv)
 
-The 27 variants expand the ten mixture components. R1 and R2 share one variant. A record counts once if any of the 25 pairings matches. This calculation does not predict competition or abundance. [Previous and current names](sequences/id_map.csv)
+## 2 Materials and methods
 
-## Preprint and supporting files
+### 2.1 Primer sets and reference sequences
 
-*MiOyster: in silico evaluation of 16S and COI primers for cupped oyster eDNA metabarcoding* · Fei Xia · Preprint, not peer reviewed
+MiOyster comprises one 16S pair and two COI pairs. The selected pairs are 16S-SD, COI-SD and COI-LD. The catalogue marks earlier designs with a v1 prefix. We limited each oligonucleotide to eight sequence variants, calculated as the product of the numbers of allowed bases across its positions.
 
-- **Article** · [PDF](publications/MiOyster_preprint.pdf) · [Word](publications/MiOyster_preprint.docx)
-- **Supplementary information** · [PDF](publications/Supplementary.pdf) · [Word](publications/Supplementary.docx) · [Figures, tables and source files](publications/README.md)
+We compared all three pairs on the same 43 complete target mitogenomes representing 11 labels in the original MiOyster panel. We then screened the species-labelled UNIQ release of MIDORI2 GB275 (Leray et al. 2022). The 16S and COI libraries contained 475,603 and 3,240,715 records, respectively. The two sources share accessions.
 
-## Offline use and reproduction
+We retained the names supplied with each panel and included *Magallana* within *Crassostrea* sensu lato. The target list yielded 309 MIDORI2 records with 18 labels for 16S and 2,388 with 17 labels for COI. We counted *Talonostrea*, other oysters outside the focal genera and records from other named families as non-targets. We reported other or unresolved labels in the focal genera and unresolved families separately.
 
-Download [report.html](report.html) and open it locally to switch markers, export sequences and look up primer-trimmed ASVs. See [Project files](PROJECT_FILES.md) for the data layout and reproduction guide.
+### 2.2 Selection of primer regions
 
-<details>
-<summary>Batch lookup, verification and rebuilding</summary>
+We varied primer positions, lengths and IUPAC codes at polymorphic sites. The revised 16S pair lies within the original 162-bp product and spans 143 bp (Fig. 1). The two COI products span 143 and 284 bp (Fig. 2). They overlap by 92 bp on KJ855241.1. The short product extends 51 bp beyond the end of the long product.
 
-With Biopython installed, run these examples from the repository root. Replace the last argument with your own primer-trimmed FASTA.
+We compared 19 candidate 16S pairs. The final COI screen included 49 short and 65 long pairs. Two intermediate pairs, SD-screen and LD-screen, provided a baseline that met the eight-variant limit. The original short COI pair exceeded that limit. We estimated melting temperatures with Primer3 (Untergasser et al. 2012). Supporting Information S1 gives the selection criteria and reference coordinates.
 
-```sh
-python3 scripts/lookup.py MiOyster-16S-S sequences/MiOyster-16S-S_inserts.fasta
-python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI-SD-Mix_inserts.fasta
-```
+We evaluated each pair separately. We counted each record once in the union of the short and long COI matches. Among the 3,185 combinations, we first sought to retain all target records matched by the screening pairs and minimise non-target matches. We then compared individual coverage, exact matches and sensitivity to scoring. We retained SD-alt and LD-alt for comparison.
 
-Run `python3 scripts/verify.py` to check local files. Rebuilding requires Python 3.10–3.12, a C++17 compiler, gzip and the [Python dependencies](requirements.txt). The command `sh scripts/rebuild.sh` regenerates both marker analyses and the shared catalogue from frozen inputs. **It overwrites derived files.**
+### 2.3 Target and non-target matches
 
-[16S methods](docs/METHODS.md) · [COI methods](markers/COI/docs/METHODS.md)
+We searched both strands for unambiguous products of 70–450 bp. The primary rule allowed up to two mismatches per primer and required the last three bases at each 3′ end to match. We also scored exact matches and matches with at most one mismatch per primer. Two separate sensitivity analyses allowed G–T pairing or removed the terminal constraint. Each record counted once per rule, regardless of product count.
 
-</details>
+We projected reference coordinates by local alignment in Biopython (Cock et al. 2009). A record was evaluable if it spanned the required window or yielded a product under the primary rule. For the COI union, at least one window had to be evaluable. We used record identifiers including sequence coordinates to track gains and losses when binding sites changed.
 
-## Primer matching plates
+For the nucleotide frequency plots, we used all evaluable 16S records and COI records spanning both windows. We displayed up to two records per label, prioritising those with the fewest missing positions.
 
-[All 32 plates in one PDF](publications/Matching_atlas.pdf) · [Individual PDFs and PNGs](publications/matching/README.md) · [Compare designs](#selecting-a-design-for-evaluation)
+![MiOyster 16S windows](publications/submission/figures/Fig1.png)
 
-Each alignment shows representative references. Both primer sites read 5′ to 3′. Orange marks mismatches, and red marks mismatches within the boxed terminal three bases. **NA** means a complete alignment is unavailable. On these plates, **WC2** marks only non-exact matches that pass the rule. Exact matches have their own label. Select an image for the full-size PNG.
+**Fig. 1.** Positions of the original and revised 16S-SD pairs on NC_001276.1. Arrows mark forward (F) and reverse (R) sites. The 35 records shown represent 18 target labels. Colours give the frequency of each displayed nucleotide among 274 evaluable 16S records. White cells indicate a gap or an unresolved base.
 
-[16S](#mioyster-16s-s) · [COI](#mioyster-coi-sd) · [COI SD-Mix](#mioyster-coi-sd-mix)
+![MiOyster COI windows](publications/submission/figures/Fig2.png)
 
-### MiOyster-16S-S
+**Fig. 2.** Positions of COI-SD and COI-LD on the coding sequence of KJ855241.1. Arrows mark forward (F) and reverse (R) sites. The 34 records shown represent 17 target labels. Colours give the frequency of each displayed nucleotide among 1,558 records spanning both COI windows. White cells indicate a gap or an unresolved base.
 
-[![MiOyster-16S-S](publications/matching/01_MiOyster-16S-S.png)](publications/matching/01_MiOyster-16S-S.png)
+### 2.4 Barcode sharing and sequence identity
 
-[PDF](publications/matching/01_MiOyster-16S-S.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+We removed primer sequences and grouped identical inserts by their original labels (Ficetola et al. 2010). We compared all three regions on the 43 mitogenomes and the two COI regions on MIDORI2 records matched by both pairs. For each label and region, we selected the most frequent insert for the identity matrices. We aligned 16S inserts with MAFFT v7.526 (Katoh and Standley 2013) and compared COI inserts directly. Pairwise identity excluded positions with gaps in either sequence.
 
-### MiOyster-16S-SD
+## 3 Results
 
-[![MiOyster-16S-SD](publications/matching/02_MiOyster-16S-SD.png)](publications/matching/02_MiOyster-16S-SD.png)
+### 3.1 Matching on complete genomes and public reference records
 
-[PDF](publications/matching/02_MiOyster-16S-SD.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+The 16S pair matched all 43 complete mitogenomes exactly. COI-SD matched 21 exactly and COI-LD matched 14. Allowing up to one mismatch per primer increased these counts to 40 and 36. All three pairs matched all 43 under the primary rule (Data S1, file S21).
 
-### MiOyster-16S-XS
+In MIDORI2, exact matching covered 270 of 274 evaluable records for 16S-SD, 1,281 of 2,226 for COI-SD and 323 of 1,561 for COI-LD. Coverage exceeded 99% for each pair under the primary rule (Fig. 3, Table 3). The one evaluable 16S record that remained unmatched was labelled *M. gigas* (Fig. S1).
 
-[![MiOyster-16S-XS](publications/matching/03_MiOyster-16S-XS.png)](publications/matching/03_MiOyster-16S-XS.png)
+Of the 2,224 records matched by either COI pair, 1,538 matched both, 672 matched only COI-SD and 14 matched only COI-LD. Each pair recovered the three records that the other had lost relative to its screening control (Data S1, file S9).
 
-[PDF](publications/matching/03_MiOyster-16S-XS.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+Together the two COI pairs retained all 2,102 screening matches and added 122. Of the gains, 117 were *C. virginica*, four *C. tulipa* and one *C. rhizophorae*. For *C. virginica*, COI-SD matched 192 of 194 records under the primary rule and none with at most one mismatch per primer (Fig. S1).
 
-### MiOyster-16S-XSD
+![Target coverage and non-target matches](publications/submission/figures/Fig3.png)
 
-[![MiOyster-16S-XSD](publications/matching/04_MiOyster-16S-XSD.png)](publications/matching/04_MiOyster-16S-XSD.png)
+**Fig. 3.** (A) Percentage of evaluable target records matched by each pair. (B) Non-target records in the corresponding MIDORI2 library. Tick labels show counts on a log10(count + 1) scale. Lines connect the three mismatch limits. SD-alt and LD-alt are alternative COI pairs. Denominators are given in Table 3.
 
-[PDF](publications/matching/04_MiOyster-16S-XSD.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+### 3.2 Predicted non-target amplification and sensitivity to scoring
 
-### MiOyster-COI-SD
+**Table 3.** Targets and non-targets in MIDORI2. Each target cell gives the number of matches over the evaluable records for that pair. The last row counts each record once across the two selected COI pairs.
 
-[![MiOyster-COI-SD](publications/matching/05_MiOyster-COI-SD.png)](publications/matching/05_MiOyster-COI-SD.png)
+| Pair | Exact | ≤1 mismatch | ≤2 mismatches | Non-targets (≤2) |
+| --- | ---: | ---: | ---: | ---: |
+| 16S-SD | 270/274 | 273/274 | 273/274 | 3 |
+| COI-SD | 1,281/2,226 | 1,837/2,226 | 2,210/2,226 | 5 |
+| COI-LD | 323/1,561 | 1,165/1,561 | 1,552/1,561 | 4 |
+| COI-SD-alt | 1,477/2,226 | 1,889/2,226 | 2,209/2,226 | 5 |
+| COI-LD-alt | 1,120/2,218 | 1,725/2,218 | 2,191/2,218 | 5 |
+| COI-SD or LD | 1,601/2,229 | 1,866/2,229 | 2,224/2,229 | 5 |
 
-[PDF](publications/matching/05_MiOyster-COI-SD.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+**Non-target records by primer pair.** WC2 requires a match at the last three bases and allows up to two mismatches per primer. The first three taxonomic columns sum to the WC2 total. Other labels in the focal genera are reported separately. The two rightmost columns each change one matching rule.
 
-### MiOyster-COI-LD
+| Pair | *Talonostrea* | Other Ostreidae | Other families | WC2 total | Other focal labels | G–T allowed | No terminal constraint |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 16S-SD | 0 | 2 | 1 | 3 | 14 | 49 | 1,156 |
+| COI-SD | 1 | 4 | 0 | 5 | 38 | 20 | 6 |
+| COI-LD | 1 | 3 | 0 | 4 | 31 | 362 | 17 |
 
-[![MiOyster-COI-LD](publications/matching/06_MiOyster-COI-LD.png)](publications/matching/06_MiOyster-COI-LD.png)
+The two COI searches together matched **5**, **378** and **19** unique non-target records under WC2, G–T pairing and removal of the terminal constraint, respectively. These counts describe database matches. Amplification in environmental samples remains untested.
 
-[PDF](publications/matching/06_MiOyster-COI-LD.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+[Pair counts](Data_S1/S1_assays.tsv) · [Non-target records](Data_S1/S4_background.tsv) · [COI unions](Data_S1/S6_combinations.tsv)
 
-### MiOyster-COI-SD-Mix
+The revised 16S pair matched three non-target records, down from 70 for the original pair. The two COI pairs together matched five, compared with 51 for the screening pairs. This was the lowest count among combinations retaining all previous target matches. Of the 46 records that matched LD-screen but no longer matched COI-LD, 44 were *Talonostrea*. All 46 spanned the revised window.
 
-Each column represents one of the 25 component pairs. The final column shows the best match for each reference. Expand a forward primer below the matrix to see its five alignments.
+Allowing G–T pairing increased the non-target count for 16S-SD to 49 and reversed the ranking of the two COI combinations. The screening pairs matched 350 non-target records and the selected pairs 378. The alternative combination matched 145 but lost five earlier target matches. Removing the terminal constraint alone raised the 16S count to 1,156 (Table S5).
 
-[![MiOyster-COI-SD-Mix](publications/matching/07_MiOyster-COI-SD-Mix.png)](publications/matching/07_MiOyster-COI-SD-Mix.png)
+### 3.3 Barcode sharing among labels
 
-[PDF](publications/matching/07_MiOyster-COI-SD-Mix.pdf) · [Back to comparison](#selecting-a-design-for-evaluation)
+On the same 43 mitogenomes, 16S-SD yielded 14 distinct inserts, COI-SD yielded 17 and COI-LD yielded 20. No insert carried more than one label within this panel.
 
-<details>
-<summary><strong>F1 × R1–R5</strong> · 5 alignments</summary>
+All three regions showed barcode sharing in MIDORI2 (Table 4). On the 1,538 records matched by both COI pairs, the long region yielded 358 distinct sequences and the short region 171. Three short inserts and two long inserts carried both *M. gigas* and *M. angulata* labels. Figure 4 shows within-genus identities for all three regions.
 
-**F1 × R1** · [PDF](publications/matching/08_mix11.pdf)
+All three 16S non-target records shared an insert with *M. gigas*. Four COI non-target records shared a continuous 414-bp sequence with target records across positions 178–591, encompassing both COI products.
 
-[![MiOyster-COI-SD-Mix F1 × R1](publications/matching/08_mix11.png)](publications/matching/08_mix11.png)
+**Table 4.** Barcode sharing in complete mitogenomes and MIDORI2. The first three rows use the same 43 genomes. The last two rows use the same 1,538 COI records. Each distinct insert counts once. The last column counts inserts shared by *M. gigas* and *M. angulata*.
 
-**F1 × R2** · [PDF](publications/matching/09_mix12.pdf)
+| Panel | Pair | Records | Distinct inserts | Multiple labels | Both names |
+| --- | --- | ---: | ---: | ---: | ---: |
+| Mitogenomes | 16S-SD | 43 | 14 | 0 | 0 |
+| Mitogenomes | COI-SD | 43 | 17 | 0 | 0 |
+| Mitogenomes | COI-LD | 43 | 20 | 0 | 0 |
+| MIDORI2 | 16S-SD | 273 | 58 | 5 | 1 |
+| MIDORI2 | COI-SD | 1,538 | 171 | 8 | 3 |
+| MIDORI2 | COI-LD | 1,538 | 358 | 12 | 2 |
 
-[![MiOyster-COI-SD-Mix F1 × R2](publications/matching/09_mix12.png)](publications/matching/09_mix12.png)
+![Within-genus barcode identity](publications/submission/figures/Fig4.png)
 
-**F1 × R3** · [PDF](publications/matching/10_mix13.pdf)
+**Fig. 4.** Pairwise identity of representative inserts within *Crassostrea* and *Magallana*. Each panel includes one sequence per database label. The two axes follow the same order. The colour scale spans 50–100% identity in every panel. Data S1, file S20 identifies the records used.
 
-[![MiOyster-COI-SD-Mix F1 × R3](publications/matching/10_mix13.png)](publications/matching/10_mix13.png)
+## 4 Discussion
 
-**F1 × R4** · [PDF](publications/matching/11_mix14.pdf)
+### 4.1 Primer coverage depends on the matching rule
 
-[![MiOyster-COI-SD-Mix F1 × R4](publications/matching/11_mix14.png)](publications/matching/11_mix14.png)
+The three pairs gave the same coverage on complete mitogenomes when two mismatches were allowed, yet only 16S-SD matched every genome exactly. The larger libraries revealed another difference. Most of the additional COI matches came from *C. virginica*, and neither COI pair matched this label under the one-mismatch rule. The gain in coverage therefore depends heavily on the recovery of imperfectly matched templates from this species.
 
-**F1 × R5** · [PDF](publications/matching/12_mix15.pdf)
+The terminal bases also influenced the apparent selectivity of 16S-SD. Removing the terminal constraint increased the number of non-target matches from three to more than a thousand. For COI, allowing G–T pairing changed which pair combination appeared more selective. The calculations cannot establish which rule best predicts enrichment in environmental samples. Primer bias can also affect the relationship between sequence counts and biomass (Elbrecht and Leese 2015).
 
-[![MiOyster-COI-SD-Mix F1 × R5](publications/matching/12_mix15.png)](publications/matching/12_mix15.png)
+### 4.2 Barcode length and reference sampling
 
-</details>
+The long COI region added only 14 matches to the short region but more than doubled the number of distinct sequences on the common panel. Its 247-bp insert shares just 55 reference positions with the 106-bp short insert (Table 2). The comparison therefore reflects both the length and the location of the barcode.
 
-<details>
-<summary><strong>F2 × R1–R5</strong> · 5 alignments</summary>
+No insert sequence carried more than one label among the 43 mitogenomes. Once additional accessions were included, even the long COI region contained inserts labelled as both *M. gigas* and *M. angulata*. Genome-wide differentiation between these oysters has been studied independently (Gagnaire et al. 2018). A mitochondrial read matching both names equally well should retain that ambiguity.
 
-**F2 × R1** · [PDF](publications/matching/13_mix21.pdf)
+The identical COI windows in four non-target records illustrate a related problem. A change of primer position within the shared interval cannot separate those sequences from the matching target records. Voucher-linked sequences would help distinguish uncertain identifications from limited variation in the marker.
 
-[![MiOyster-COI-SD-Mix F2 × R1](publications/matching/13_mix21.png)](publications/matching/13_mix21.png)
+### 4.3 Regional evaluation of MiOyster
 
-**F2 × R2** · [PDF](publications/matching/14_mix22.pdf)
+A regional evaluation could test whether the predicted gain for *C. virginica* translates into detection in local samples and whether the decline in matches to *Talonostrea* persists on reefs where both genera occur. The alternative COI combination merits comparison in this setting. Of its five lost target records, two were evaluable *M. gigas* mismatches and three lacked evaluable windows.
 
-[![MiOyster-COI-SD-Mix F2 × R2](publications/matching/14_mix22.png)](publications/matching/14_mix22.png)
+Sampling also varied among labels. Only 256 of 411 *M. gigas* records were evaluable for COI-SD, compared with all 716 *M. sikamea* records. The database informed primer selection, and the mitogenome panel overlaps that database. Independent evaluation will require samples of known composition.
 
-**F2 × R3** · [PDF](publications/matching/15_mix23.pdf)
+## 5 Conclusions
 
-[![MiOyster-COI-SD-Mix F2 × R3](publications/matching/15_mix23.png)](publications/matching/15_mix23.png)
+MiOyster combines a short 16S region with two overlapping COI regions. The 16S pair gave the highest exact matching on complete genomes. The short COI pair accounted for most COI matches, while the long region distinguished more sequence variants. Shared inserts in all three regions limit the certainty of some species assignments.
 
-**F2 × R4** · [PDF](publications/matching/16_mix24.pdf)
+## Data availability
 
-[![MiOyster-COI-SD-Mix F2 × R4](publications/matching/16_mix24.png)](publications/matching/16_mix24.png)
+[Data S1](Data_S1/) accompanies this manuscript and contains the primer catalogue, record-level results and insert comparisons. The archived MiOyster reference panel and original scanner are available at [the MiOyster repository](https://github.com/GUIBA-EX/MiOyster/tree/336cafcb35938365902aab130ecfc6c20b3ca30a). The MIDORI2 GB275 data release is available at [Zenodo](https://doi.org/10.5281/zenodo.25783633).
 
-**F2 × R5** · [PDF](publications/matching/17_mix25.pdf)
+## Declarations
 
-[![MiOyster-COI-SD-Mix F2 × R5](publications/matching/17_mix25.png)](publications/matching/17_mix25.png)
+**Author contributions.** Fei Xia conceived the study, directed the analyses and prepared the manuscript.
 
-</details>
+**Funding.** This research received no specific funding.
 
-<details>
-<summary><strong>F3 × R1–R5</strong> · 5 alignments</summary>
+**Competing interests.** The author declares no competing interests.
 
-**F3 × R1** · [PDF](publications/matching/18_mix31.pdf)
+**Ethics.** The analysis used public sequence records and involved no new sampling.
 
-[![MiOyster-COI-SD-Mix F3 × R1](publications/matching/18_mix31.png)](publications/matching/18_mix31.png)
+**AI assistance.** OpenAI Codex assisted with the analysis scripts, data checks, figures and manuscript drafting. The author is responsible for the interpretation and final text.
 
-**F3 × R2** · [PDF](publications/matching/19_mix32.pdf)
+## References
 
-[![MiOyster-COI-SD-Mix F3 × R2](publications/matching/19_mix32.png)](publications/matching/19_mix32.png)
+Cock PJA, Antao T, Chang JT, Chapman BA, Cox CJ, Dalke A, Friedberg I, Hamelryck T, Kauff F, Wilczynski B, de Hoon MJL (2009) Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 25:1422–1423. <https://doi.org/10.1093/bioinformatics/btp163>
 
-**F3 × R3** · [PDF](publications/matching/20_mix33.pdf)
+Elbrecht V, Leese F (2015) Can DNA-based ecosystem assessments quantify species abundance? Testing primer bias and biomass–sequence relationships with an innovative metabarcoding protocol. PLOS ONE 10:e0130324. <https://doi.org/10.1371/journal.pone.0130324>
 
-[![MiOyster-COI-SD-Mix F3 × R3](publications/matching/20_mix33.png)](publications/matching/20_mix33.png)
+Ficetola GF, Coissac E, Zundel S, Riaz T, Shehzad W, Bessière J, Taberlet P, Pompanon F (2010) An In silico approach for the evaluation of DNA barcodes. BMC Genomics 11:434. <https://doi.org/10.1186/1471-2164-11-434>
 
-**F3 × R4** · [PDF](publications/matching/21_mix34.pdf)
+Gagnaire PA, Lamy JB, Cornette F, Heurtebise S, Dégremont L, Flahauw E, Boudry P, Bierne N, Lapègue S (2018) Analysis of Genome-Wide Differentiation between Native and Introduced Populations of the Cupped Oysters Crassostrea gigas and Crassostrea angulata. Genome Biology and Evolution 10:2518–2534. <https://doi.org/10.1093/gbe/evy194>
 
-[![MiOyster-COI-SD-Mix F3 × R4](publications/matching/21_mix34.png)](publications/matching/21_mix34.png)
+Hsiao ST, Chuang SC, Chen KS, Ho PH, Wu CL, Chen CA (2016) DNA barcoding reveals that the common cupped oyster in Taiwan is the Portuguese oyster Crassostrea angulata (Ostreoida; Ostreidae), not C. gigas. Scientific Reports 6:34057. <https://doi.org/10.1038/srep34057>
 
-**F3 × R5** · [PDF](publications/matching/22_mix35.pdf)
+Katoh K, Standley DM (2013) MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Molecular Biology and Evolution 30:772–780. <https://doi.org/10.1093/molbev/mst010>
 
-[![MiOyster-COI-SD-Mix F3 × R5](publications/matching/22_mix35.png)](publications/matching/22_mix35.png)
+Leray M, Knowlton N, Machida RJ (2022) MIDORI2: A collection of quality controlled, preformatted, and regularly updated reference databases for taxonomic assignment of eukaryotic mitochondrial sequences. Environmental DNA 4:894–907. <https://doi.org/10.1002/edn3.303>
 
-</details>
+Meusnier I, Singer GAC, Landry JF, Hickey DA, Hebert PDN, Hajibabaei M (2008) A universal DNA mini-barcode for biodiversity analysis. BMC Genomics 9:214. <https://doi.org/10.1186/1471-2164-9-214>
 
-<details>
-<summary><strong>F4 × R1–R5</strong> · 5 alignments</summary>
+Shi X, Jiang Y, Cao L, Zeng C (2024) Development of environmental DNA metabarcoding primers for marine mollusks and comparison with published primers. BMC Ecology and Evolution 24:73. <https://doi.org/10.1186/s12862-024-02265-8>
 
-**F4 × R1** · [PDF](publications/matching/23_mix41.pdf)
+Untergasser A, Cutcutache I, Koressaar T, Ye J, Faircloth BC, Remm M, Rozen SG (2012) Primer3—new capabilities and interfaces. Nucleic Acids Research 40:e115. <https://doi.org/10.1093/nar/gks596>
 
-[![MiOyster-COI-SD-Mix F4 × R1](publications/matching/23_mix41.png)](publications/matching/23_mix41.png)
+Zhou Z, Qiu H, Chen Y, Qiu J, Zhang Y, Zhang J (2025) Species identity and spatial patterns of common oysters at oyster reefs of Guangdong, China. Frontiers in Marine Science 12:1602823. <https://doi.org/10.3389/fmars.2025.1602823>
 
-**F4 × R2** · [PDF](publications/matching/24_mix42.pdf)
+## Primer binding sites
 
-[![MiOyster-COI-SD-Mix F4 × R2](publications/matching/24_mix42.png)](publications/matching/24_mix42.png)
+Each target row shows a representative binding pattern for one label. The lower rows show non-target matches. Dots mark compatible bases, orange letters mark mismatches and teal shading marks the last three bases at the 3′ end. Both sites are shown in primer orientation. [S13](Data_S1/S13_binding_sites.tsv)
 
-**F4 × R3** · [PDF](publications/matching/25_mix43.pdf)
+### 16S-SD
 
-[![MiOyster-COI-SD-Mix F4 × R3](publications/matching/25_mix43.png)](publications/matching/25_mix43.png)
+[![16S-SD_F / 16S-SD_R](publications/submission/figures/16S-SD.png)](publications/submission/figures/16S-SD.pdf)
 
-**F4 × R4** · [PDF](publications/matching/26_mix44.pdf)
+### COI-SD
 
-[![MiOyster-COI-SD-Mix F4 × R4](publications/matching/26_mix44.png)](publications/matching/26_mix44.png)
+[![COI-SD_F / COI-SD_R](publications/submission/figures/COI-SD.png)](publications/submission/figures/COI-SD.pdf)
 
-**F4 × R5** · [PDF](publications/matching/27_mix45.pdf)
+### COI-LD
 
-[![MiOyster-COI-SD-Mix F4 × R5](publications/matching/27_mix45.png)](publications/matching/27_mix45.png)
+[![COI-LD_F / COI-LD_R](publications/submission/figures/COI-LD.png)](publications/submission/figures/COI-LD.pdf)
 
-</details>
+## Project resources
 
-<details>
-<summary><strong>F5 × R1–R5</strong> · 5 alignments</summary>
+[Manuscript files and methods](publications/submission/README.md) · [Supplementary Word](publications/submission/Supplementary.docx) · [Supplementary source](publications/submission/Supplementary.md) · [Figures](publications/submission/figures/) · [Scripts](publications/submission/source/)
 
-**F5 × R1** · [PDF](publications/matching/28_mix51.pdf)
+[Coordinates and lengths](Data_S1/sequences/primer_pairs.csv) · [Oligonucleotides](Data_S1/sequences/oligos.csv) · [Search codes and comparators](Data_S1/sequences/name_crosswalk.tsv)
 
-[![MiOyster-COI-SD-Mix F5 × R1](publications/matching/28_mix51.png)](publications/matching/28_mix51.png)
-
-**F5 × R2** · [PDF](publications/matching/29_mix52.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R2](publications/matching/29_mix52.png)](publications/matching/29_mix52.png)
-
-**F5 × R3** · [PDF](publications/matching/30_mix53.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R3](publications/matching/30_mix53.png)](publications/matching/30_mix53.png)
-
-**F5 × R4** · [PDF](publications/matching/31_mix54.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R4](publications/matching/31_mix54.png)](publications/matching/31_mix54.png)
-
-**F5 × R5** · [PDF](publications/matching/32_mix55.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R5](publications/matching/32_mix55.png)](publications/matching/32_mix55.png)
-
-</details>
-
-[Back to comparison](#selecting-a-design-for-evaluation)
+The original files in `sequences/`, `markers/` and the offline HTML reports belong to [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1). Use [Data S1](Data_S1/) for the current sequences and results.

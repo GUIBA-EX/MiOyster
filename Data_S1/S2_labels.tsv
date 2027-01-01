@@ -1,0 +1,2331 @@
+design	group	label	records	evaluable	unknown	exact	WC1	WC2
+MiOyster-v1-16S-SD	Talonostrea	Talonostrea salpinx	8	8	0	8	8	8
+MiOyster-v1-16S-SD	Talonostrea	Talonostrea sp.	17	17	0	17	17	17
+MiOyster-v1-16S-SD	Talonostrea	Talonostrea sp. QLD	3	3	0	3	3	3
+MiOyster-v1-16S-SD	Talonostrea	Talonostrea talonata	28	27	1	27	27	27
+MiOyster-v1-16S-SD	Talonostrea	Talonostrea zhanjiangensis	3	3	0	3	3	3
+MiOyster-v1-16S-SD	other_Ostreidae	Alectryonella plicatula	4	1	3	1	1	1
+MiOyster-v1-16S-SD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Booneostrea subucula	10	0	10	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea crenulifera	10	9	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea folium	17	0	17	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea frons	2	0	2	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea rosacea	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sandvichensis	10	7	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. 1 LC_2013	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. 2 LC_2013	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. 3 CL_2021	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. 4 CL_2021	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. MH_2014	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. MO_2014	4	0	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. QLD1	2	0	2	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. WA1 SL_2025	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. WA2 SL_2025	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Dendostrea sp. n. LH_2019	4	4	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Lopha cristagalli	2	0	2	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Nanostrea pinnicola	4	0	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Nanostrea sp. 1 QLD	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea algoensis	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea angasi	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea angelica	6	6	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea chilensis	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea circumpicta	12	11	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea conchaphila	12	12	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea denselamellosa	12	11	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea edulis	28	25	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea equestris	23	22	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea futamiensis	22	22	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea lurida	30	28	2	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea neostentina	3	3	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea permollis	3	3	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea puelchana	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea sorosubucula	8	7	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea sp. JL_2011	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Ostrea stentina	48	44	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Planostrea pestigris	3	0	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea amasa	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea circumsuta	6	6	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea commercialis	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata	40	35	5	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	11	11	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_2	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_9	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	8	8	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. G sensu Lam & Morton _2006_	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_3	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_3	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_6	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_8	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_9	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_10	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_11	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_14	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_15	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_17	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_3	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_8	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_9	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_14	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea echinata	18	15	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea forskali	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea glomerata	18	11	7	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea kegaki	26	23	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea malabonensis	10	8	2	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax	69	66	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax _lineage C_	4	4	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. LJ_2	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. LJ_5	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. XL_7	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_1	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_10	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_11	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_12	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_13	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_3	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_4	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_5	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_6	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_7	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_8	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_9	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mordoides	5	5	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea mytiloides	6	3	3	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea palmula	62	62	0	1	1	1
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea scyphophilla	68	58	10	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp.	15	11	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. 8_10	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. BER	6	2	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. ID122	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. ID133	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. ID138	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. ID143	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. ID163	2	1	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. KKL_2003	66	66	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. LC_2013	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. MH_2014a	3	3	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. MH_2014b	3	3	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73552	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73553	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73554	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73555	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73556	1	0	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. WAM73557	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage A	11	0	11	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage A NGW_2020	51	51	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage A SF_2019	29	29	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage B NGW_2020	4	4	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage B SL_2024	15	15	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage F SL_2024	9	9	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage J NGW_2020	4	4	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage J SF_2019	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	5	5	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	32	27	5	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	22	22	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	3	3	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	5	5	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	4	4	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	38	34	4	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	22	17	5	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	18	17	1	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	6	6	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	14	14	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	10	10	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Saccostrea spathulata	2	2	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Striostrea prismatica	15	15	0	0	0	0
+MiOyster-v1-16S-SD	other_Ostreidae	Teskeyostrea weberi	1	1	0	0	0	0
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea praia	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. 2 JL_2011	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. CA	3	3	0	3	3	3
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. CAN	3	2	1	2	2	2
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. DB1	3	2	1	2	2	2
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HN	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_1	2	2	0	2	2	2
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_2	7	7	0	7	7	7
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_3	4	4	0	4	4	4
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_4	4	4	0	4	4	4
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_5	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_6	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_7	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_8	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_9	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. MS_2011	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. RPE_2008	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. Raith2015	4	4	0	4	4	4
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. SC1	3	3	0	3	3	3
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. SC2	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	0	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Crassostrea sp. sensu Singarajah 1980	1	1	0	1	1	1
+MiOyster-v1-16S-SD	other_or_unresolved_focal	Magallana rivularis	1	1	0	1	1	1
+MiOyster-v1-16S-SD	target	Crassostrea brasiliana	10	9	1	9	9	9
+MiOyster-v1-16S-SD	target	Crassostrea corteziensis	9	9	0	9	9	9
+MiOyster-v1-16S-SD	target	Crassostrea madrasensis	4	4	0	4	4	4
+MiOyster-v1-16S-SD	target	Crassostrea mangle	1	1	0	1	1	1
+MiOyster-v1-16S-SD	target	Crassostrea rhizophorae	23	23	0	23	23	23
+MiOyster-v1-16S-SD	target	Crassostrea tulipa	24	23	1	23	23	23
+MiOyster-v1-16S-SD	target	Crassostrea virginica	6	4	2	4	4	4
+MiOyster-v1-16S-SD	target	Magallana angulata	15	13	2	13	13	13
+MiOyster-v1-16S-SD	target	Magallana ariakensis	41	37	4	37	37	37
+MiOyster-v1-16S-SD	target	Magallana belcheri	12	9	3	9	9	9
+MiOyster-v1-16S-SD	target	Magallana bilineata	35	29	6	28	28	28
+MiOyster-v1-16S-SD	target	Magallana dianbaiensis	5	5	0	5	5	5
+MiOyster-v1-16S-SD	target	Magallana gigas	50	45	5	44	44	44
+MiOyster-v1-16S-SD	target	Magallana gryphoides	5	4	1	4	4	4
+MiOyster-v1-16S-SD	target	Magallana hongkongensis	31	27	4	27	27	27
+MiOyster-v1-16S-SD	target	Magallana nippona	7	5	2	5	5	5
+MiOyster-v1-16S-SD	target	Magallana saidii	4	3	1	3	3	3
+MiOyster-v1-16S-SD	target	Magallana sikamea	27	22	5	22	22	22
+16S-SD	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+16S-SD	Talonostrea	Talonostrea sp.	17	17	0	0	0	0
+16S-SD	Talonostrea	Talonostrea sp. QLD	3	3	0	0	0	0
+16S-SD	Talonostrea	Talonostrea talonata	28	27	1	0	0	0
+16S-SD	Talonostrea	Talonostrea zhanjiangensis	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Alectryonella plicatula	4	1	3	1	1	1
+16S-SD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Booneostrea subucula	10	0	10	0	0	0
+16S-SD	other_Ostreidae	Dendostrea crenulifera	10	10	0	0	0	0
+16S-SD	other_Ostreidae	Dendostrea folium	17	1	16	0	0	0
+16S-SD	other_Ostreidae	Dendostrea frons	2	0	2	0	0	0
+16S-SD	other_Ostreidae	Dendostrea rosacea	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sandvichensis	10	7	3	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. 1 LC_2013	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. 2 LC_2013	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. 3 CL_2021	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. 4 CL_2021	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. MH_2014	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. MO_2014	4	0	4	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. QLD1	2	0	2	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. WA1 SL_2025	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. WA2 SL_2025	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Dendostrea sp. n. LH_2019	4	4	0	0	0	0
+16S-SD	other_Ostreidae	Lopha cristagalli	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Nanostrea pinnicola	4	0	4	0	0	0
+16S-SD	other_Ostreidae	Nanostrea sp. 1 QLD	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Ostrea algoensis	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea angasi	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea angelica	6	6	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea chilensis	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea circumpicta	12	11	1	0	0	0
+16S-SD	other_Ostreidae	Ostrea conchaphila	12	12	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea denselamellosa	12	11	1	0	0	0
+16S-SD	other_Ostreidae	Ostrea edulis	28	25	3	0	0	0
+16S-SD	other_Ostreidae	Ostrea equestris	23	22	1	0	0	0
+16S-SD	other_Ostreidae	Ostrea futamiensis	22	22	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea lurida	30	28	2	0	0	0
+16S-SD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea neostentina	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea permollis	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea puelchana	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea sorosubucula	8	7	1	0	0	0
+16S-SD	other_Ostreidae	Ostrea sp. JL_2011	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Ostrea stentina	48	44	4	0	0	0
+16S-SD	other_Ostreidae	Planostrea pestigris	3	0	3	0	0	0
+16S-SD	other_Ostreidae	Saccostrea amasa	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea circumsuta	6	6	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea commercialis	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata	40	36	4	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	11	11	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_2	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_9	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	8	8	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. G sensu Lam & Morton _2006_	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_3	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_3	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_6	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_8	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_9	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_10	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_11	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_14	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_15	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_17	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_3	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_8	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_9	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_14	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea echinata	18	16	2	0	0	0
+16S-SD	other_Ostreidae	Saccostrea forskali	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea glomerata	18	11	7	0	0	0
+16S-SD	other_Ostreidae	Saccostrea kegaki	26	23	3	0	0	0
+16S-SD	other_Ostreidae	Saccostrea malabonensis	10	9	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax	69	66	3	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax _lineage C_	4	4	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. LJ_2	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. LJ_5	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. XL_7	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_1	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_10	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_11	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_12	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_13	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_3	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_4	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_5	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_6	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_7	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_8	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordax complex sp. YM_9	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mordoides	5	5	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea mytiloides	6	4	2	0	0	0
+16S-SD	other_Ostreidae	Saccostrea palmula	62	62	0	1	1	1
+16S-SD	other_Ostreidae	Saccostrea scyphophilla	68	58	10	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp.	15	11	4	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. 8_10	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. BER	6	2	4	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. ID122	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. ID133	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. ID138	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. ID143	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. ID163	2	1	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. KKL_2003	66	66	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. LC_2013	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. MH_2014a	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. MH_2014b	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73552	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73553	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73554	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73555	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73556	1	0	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. WAM73557	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage A	11	0	11	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage A NGW_2020	51	51	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage A SF_2019	29	29	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage B NGW_2020	4	4	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage B SL_2024	15	15	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage F SL_2024	9	9	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage J NGW_2020	4	4	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage J SF_2019	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	5	5	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	32	27	5	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	22	22	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	3	3	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	5	5	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	4	4	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	38	34	4	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	22	17	5	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	18	17	1	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	6	6	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	14	14	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	10	10	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Saccostrea spathulata	2	2	0	0	0	0
+16S-SD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+16S-SD	other_Ostreidae	Striostrea prismatica	15	15	0	0	0	0
+16S-SD	other_Ostreidae	Teskeyostrea weberi	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea praia	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. 2 JL_2011	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. CA	3	3	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. CAN	3	2	1	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. DB1	3	2	1	2	2	2
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HN	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_1	2	2	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_2	7	7	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_3	4	4	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_4	4	4	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_5	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_6	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_7	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_8	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. HZ_2012_9	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. MS_2011	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. RPE_2008	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. Raith2015	4	4	0	4	4	4
+16S-SD	other_or_unresolved_focal	Crassostrea sp. SC1	3	3	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. SC2	1	1	0	0	0	0
+16S-SD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	0	1	1
+16S-SD	other_or_unresolved_focal	Crassostrea sp. sensu Singarajah 1980	1	1	0	1	1	1
+16S-SD	other_or_unresolved_focal	Magallana rivularis	1	1	0	1	1	1
+16S-SD	target	Crassostrea brasiliana	10	9	1	9	9	9
+16S-SD	target	Crassostrea corteziensis	9	9	0	9	9	9
+16S-SD	target	Crassostrea madrasensis	4	4	0	4	4	4
+16S-SD	target	Crassostrea mangle	1	1	0	1	1	1
+16S-SD	target	Crassostrea rhizophorae	23	23	0	23	23	23
+16S-SD	target	Crassostrea tulipa	24	23	1	23	23	23
+16S-SD	target	Crassostrea virginica	6	4	2	4	4	4
+16S-SD	target	Magallana angulata	15	13	2	13	13	13
+16S-SD	target	Magallana ariakensis	41	37	4	37	37	37
+16S-SD	target	Magallana belcheri	12	10	2	10	10	10
+16S-SD	target	Magallana bilineata	35	30	5	30	30	30
+16S-SD	target	Magallana dianbaiensis	5	5	0	4	5	5
+16S-SD	target	Magallana gigas	50	45	5	42	44	44
+16S-SD	target	Magallana gryphoides	5	4	1	4	4	4
+16S-SD	target	Magallana hongkongensis	31	27	4	27	27	27
+16S-SD	target	Magallana nippona	7	5	2	5	5	5
+16S-SD	target	Magallana saidii	4	3	1	3	3	3
+16S-SD	target	Magallana sikamea	27	22	5	22	22	22
+MiOyster-v1-COI-SD	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+MiOyster-v1-COI-SD	Talonostrea	Talonostrea sp.	26	21	5	0	0	0
+MiOyster-v1-COI-SD	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+MiOyster-v1-COI-SD	Talonostrea	Talonostrea talonata	54	54	0	1	1	1
+MiOyster-v1-COI-SD	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+MiOyster-v1-COI-SD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea aff. crenulifera	63	62	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea cf. crenulifera	38	38	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea folium	12	12	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea frons	8	5	3	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sandvichensis	24	23	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. RAO2	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Dendostrea sp. n. LH_2019	8	8	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Lopha cristagalli	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea angasi	34	34	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea angelica	8	8	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea chilensis	30	30	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea circumpicta	11	11	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea conchaphila	13	13	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea edulis	24	21	3	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea equestris	36	36	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea lurida	11	10	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. MS_2011	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea stentina	91	88	3	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Ostreidae sp. IP0432	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Planostrea pestigris	5	5	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata	72	72	0	0	1	1
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea echinata	181	181	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea glomerata	28	28	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea kegaki	34	34	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea malabonensis	173	172	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mordax	252	251	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mordoides	8	8	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea palmula	56	55	1	1	1	1
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea scyphophilla	16	15	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp.	15	15	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. MS_2010	11	11	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	23	3	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	39	3	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	36	2	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	10	1	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_Ostreidae	Striostrea prismatica	41	41	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea columbiensis	5	5	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	0	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	0	2
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	2	2	2
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	6	0	6	6	6
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	2	2	2
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. SC1	7	7	0	0	0	0
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	1	1	1
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	0	2
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	5	5
+MiOyster-v1-COI-SD	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	1	1
+MiOyster-v1-COI-SD	target	Crassostrea brasiliana	13	13	0	0	0	0
+MiOyster-v1-COI-SD	target	Crassostrea corteziensis	6	6	0	1	1	1
+MiOyster-v1-COI-SD	target	Crassostrea madrasensis	30	30	0	0	0	30
+MiOyster-v1-COI-SD	target	Crassostrea rhizophorae	65	65	0	0	0	2
+MiOyster-v1-COI-SD	target	Crassostrea tulipa	32	31	1	0	0	0
+MiOyster-v1-COI-SD	target	Crassostrea virginica	194	192	2	0	0	0
+MiOyster-v1-COI-SD	target	Magallana angulata	311	305	6	270	303	305
+MiOyster-v1-COI-SD	target	Magallana ariakensis	197	196	1	190	196	196
+MiOyster-v1-COI-SD	target	Magallana belcheri	54	54	0	2	48	53
+MiOyster-v1-COI-SD	target	Magallana bilineata	165	165	0	0	67	164
+MiOyster-v1-COI-SD	target	Magallana dianbaiensis	13	13	0	0	0	13
+MiOyster-v1-COI-SD	target	Magallana gigas	411	256	155	236	253	253
+MiOyster-v1-COI-SD	target	Magallana gryphoides	38	38	0	0	0	0
+MiOyster-v1-COI-SD	target	Magallana hongkongensis	119	119	0	115	118	118
+MiOyster-v1-COI-SD	target	Magallana nippona	6	6	0	0	1	6
+MiOyster-v1-COI-SD	target	Magallana saidii	18	18	0	18	18	18
+MiOyster-v1-COI-SD	target	Magallana sikamea	716	716	0	666	715	715
+MiOyster-v1-COI-LD	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+MiOyster-v1-COI-LD	Talonostrea	Talonostrea sp.	26	22	4	0	0	9
+MiOyster-v1-COI-LD	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	6
+MiOyster-v1-COI-LD	Talonostrea	Talonostrea talonata	54	24	30	1	1	23
+MiOyster-v1-COI-LD	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	7
+MiOyster-v1-COI-LD	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+MiOyster-v1-COI-LD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea aff. crenulifera	63	57	6	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea cf. crenulifera	38	35	3	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea folium	12	4	8	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea frons	8	2	6	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sandvichensis	24	11	13	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. RAO2	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Dendostrea sp. n. LH_2019	8	0	8	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Lopha cristagalli	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea angasi	34	3	31	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea angelica	8	7	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea chilensis	30	30	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea circumpicta	11	9	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea conchaphila	13	12	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea edulis	24	16	8	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea equestris	36	35	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea lurida	11	8	3	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. MS_2011	2	0	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea stentina	91	81	10	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Ostreidae sp. IP0432	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Planostrea pestigris	5	2	3	0	0	2
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata	72	59	13	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea echinata	181	95	86	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea glomerata	28	23	5	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea kegaki	34	33	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea malabonensis	173	148	25	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mordax	252	226	26	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mordoides	8	7	1	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea palmula	56	49	7	1	1	1
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea scyphophilla	16	13	3	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp.	15	10	5	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	0	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	0	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. MS_2010	11	0	11	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	10	16	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	37	5	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	31	7	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	9	2	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+MiOyster-v1-COI-LD	other_Ostreidae	Striostrea prismatica	41	39	2	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea columbiensis	5	4	1	0	0	4
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. ARG	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	0	2	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	0	2
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	0	2	2
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	0	1	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	0	6	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	0	2	2
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. SC1	7	0	7	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	0	1	0	0	0
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	0	0	1
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	0	2
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	5	12
+MiOyster-v1-COI-LD	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	0	0
+MiOyster-v1-COI-LD	target	Crassostrea brasiliana	13	13	0	0	0	13
+MiOyster-v1-COI-LD	target	Crassostrea corteziensis	6	5	1	1	3	5
+MiOyster-v1-COI-LD	target	Crassostrea madrasensis	30	15	15	0	0	15
+MiOyster-v1-COI-LD	target	Crassostrea rhizophorae	65	40	25	0	40	40
+MiOyster-v1-COI-LD	target	Crassostrea tulipa	32	2	30	0	0	2
+MiOyster-v1-COI-LD	target	Crassostrea virginica	194	74	120	0	74	74
+MiOyster-v1-COI-LD	target	Magallana angulata	311	194	117	183	194	194
+MiOyster-v1-COI-LD	target	Magallana ariakensis	197	188	9	5	184	188
+MiOyster-v1-COI-LD	target	Magallana belcheri	54	23	31	0	22	22
+MiOyster-v1-COI-LD	target	Magallana bilineata	165	119	46	0	0	116
+MiOyster-v1-COI-LD	target	Magallana dianbaiensis	13	13	0	0	0	13
+MiOyster-v1-COI-LD	target	Magallana gigas	411	211	200	206	210	210
+MiOyster-v1-COI-LD	target	Magallana gryphoides	38	38	0	0	0	37
+MiOyster-v1-COI-LD	target	Magallana hongkongensis	119	119	0	0	2	119
+MiOyster-v1-COI-LD	target	Magallana nippona	6	6	0	0	6	6
+MiOyster-v1-COI-LD	target	Magallana saidii	18	18	0	17	18	18
+MiOyster-v1-COI-LD	target	Magallana sikamea	716	326	390	166	316	326
+COI-SD-screen	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-SD-screen	Talonostrea	Talonostrea sp.	26	21	5	0	0	0
+COI-SD-screen	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+COI-SD-screen	Talonostrea	Talonostrea talonata	54	54	0	1	1	1
+COI-SD-screen	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+COI-SD-screen	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+COI-SD-screen	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea aff. crenulifera	63	62	1	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea cf. crenulifera	38	38	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea folium	12	12	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea frons	8	5	3	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sandvichensis	24	23	1	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. RAO2	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Dendostrea sp. n. LH_2019	8	8	0	0	0	0
+COI-SD-screen	other_Ostreidae	Lopha cristagalli	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea angasi	34	34	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea angelica	8	8	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea chilensis	30	30	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea circumpicta	11	11	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea conchaphila	13	13	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+COI-SD-screen	other_Ostreidae	Ostrea edulis	24	21	3	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea equestris	36	36	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea lurida	11	10	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. MS_2011	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea stentina	91	88	3	0	0	0
+COI-SD-screen	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-SD-screen	other_Ostreidae	Ostreidae sp. IP0432	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Planostrea pestigris	5	5	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata	72	72	0	0	1	1
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea echinata	181	181	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea glomerata	28	28	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea kegaki	34	34	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea malabonensis	173	172	1	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mordax	252	251	1	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mordoides	8	8	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea palmula	56	55	1	1	1	1
+COI-SD-screen	other_Ostreidae	Saccostrea scyphophilla	16	15	1	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp.	15	15	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. MS_2010	11	11	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	23	3	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	39	3	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	36	2	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	10	1	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-SD-screen	other_Ostreidae	Striostrea prismatica	41	41	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea columbiensis	5	5	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	2	2
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	2	2	2
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	6	0	6	6	6
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	2	2	2
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. SC1	7	7	0	0	0	0
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	1	1	1
+COI-SD-screen	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	2	2
+COI-SD-screen	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	5	12
+COI-SD-screen	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	1	1	1
+COI-SD-screen	target	Crassostrea brasiliana	13	13	0	0	0	0
+COI-SD-screen	target	Crassostrea corteziensis	6	6	0	1	1	1
+COI-SD-screen	target	Crassostrea madrasensis	30	30	0	0	18	30
+COI-SD-screen	target	Crassostrea rhizophorae	65	65	0	0	0	2
+COI-SD-screen	target	Crassostrea tulipa	32	31	1	0	0	0
+COI-SD-screen	target	Crassostrea virginica	194	192	2	0	0	0
+COI-SD-screen	target	Magallana angulata	311	305	6	270	303	305
+COI-SD-screen	target	Magallana ariakensis	197	197	0	191	197	197
+COI-SD-screen	target	Magallana belcheri	54	54	0	2	48	53
+COI-SD-screen	target	Magallana bilineata	165	165	0	0	163	165
+COI-SD-screen	target	Magallana dianbaiensis	13	13	0	0	13	13
+COI-SD-screen	target	Magallana gigas	411	256	155	236	253	253
+COI-SD-screen	target	Magallana gryphoides	38	38	0	0	0	36
+COI-SD-screen	target	Magallana hongkongensis	119	119	0	115	118	118
+COI-SD-screen	target	Magallana nippona	6	6	0	0	1	6
+COI-SD-screen	target	Magallana saidii	18	18	0	18	18	18
+COI-SD-screen	target	Magallana sikamea	716	716	0	666	715	715
+COI-LD-screen	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-LD-screen	Talonostrea	Talonostrea sp.	26	22	4	0	0	9
+COI-LD-screen	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	6
+COI-LD-screen	Talonostrea	Talonostrea talonata	54	24	30	1	1	23
+COI-LD-screen	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	7
+COI-LD-screen	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+COI-LD-screen	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea aff. crenulifera	63	57	6	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea cf. crenulifera	38	36	2	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea folium	12	4	8	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea frons	8	2	6	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sandvichensis	24	11	13	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. RAO2	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Dendostrea sp. n. LH_2019	8	0	8	0	0	0
+COI-LD-screen	other_Ostreidae	Lopha cristagalli	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea angasi	34	3	31	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea angelica	8	7	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea chilensis	30	30	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea circumpicta	11	9	2	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea conchaphila	13	12	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+COI-LD-screen	other_Ostreidae	Ostrea edulis	24	16	8	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea equestris	36	35	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea lurida	11	8	3	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. MS_2011	2	0	2	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea stentina	91	81	10	0	0	0
+COI-LD-screen	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Ostreidae sp. IP0432	1	0	1	0	0	0
+COI-LD-screen	other_Ostreidae	Planostrea pestigris	5	2	3	0	0	2
+COI-LD-screen	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata	72	59	13	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea echinata	181	95	86	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea glomerata	28	24	4	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea kegaki	34	33	1	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea malabonensis	173	148	25	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mordax	252	226	26	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mordoides	8	7	1	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea palmula	56	49	7	1	1	1
+COI-LD-screen	other_Ostreidae	Saccostrea scyphophilla	16	13	3	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp.	15	10	5	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	0	2	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	0	2	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. MS_2010	11	0	11	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	10	16	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	37	5	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	31	7	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	9	2	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-LD-screen	other_Ostreidae	Striostrea prismatica	41	39	2	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea columbiensis	5	4	1	0	0	4
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. ARG	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	2
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	0	2
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	0	2	2
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	0	1	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	0	6	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	2	2	2
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. SC1	7	0	7	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	0	1	0	0	0
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	0	0	1
+COI-LD-screen	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	0	2
+COI-LD-screen	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	5	5	12
+COI-LD-screen	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	0	0
+COI-LD-screen	target	Crassostrea brasiliana	13	13	0	0	0	13
+COI-LD-screen	target	Crassostrea corteziensis	6	5	1	1	3	5
+COI-LD-screen	target	Crassostrea madrasensis	30	16	14	0	0	16
+COI-LD-screen	target	Crassostrea rhizophorae	65	64	1	0	64	64
+COI-LD-screen	target	Crassostrea tulipa	32	28	4	0	0	28
+COI-LD-screen	target	Crassostrea virginica	194	75	119	0	75	75
+COI-LD-screen	target	Magallana angulata	311	195	116	184	195	195
+COI-LD-screen	target	Magallana ariakensis	197	188	9	178	188	188
+COI-LD-screen	target	Magallana belcheri	54	23	31	20	22	22
+COI-LD-screen	target	Magallana bilineata	165	122	43	0	0	119
+COI-LD-screen	target	Magallana dianbaiensis	13	13	0	0	0	13
+COI-LD-screen	target	Magallana gigas	411	211	200	206	210	210
+COI-LD-screen	target	Magallana gryphoides	38	38	0	0	0	37
+COI-LD-screen	target	Magallana hongkongensis	119	119	0	1	2	119
+COI-LD-screen	target	Magallana nippona	6	6	0	1	6	6
+COI-LD-screen	target	Magallana saidii	18	18	0	17	18	18
+COI-LD-screen	target	Magallana sikamea	716	427	289	221	413	427
+COI-SD-alt	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-SD-alt	Talonostrea	Talonostrea sp.	26	21	5	0	0	0
+COI-SD-alt	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+COI-SD-alt	Talonostrea	Talonostrea talonata	54	54	0	1	1	1
+COI-SD-alt	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+COI-SD-alt	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+COI-SD-alt	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea aff. crenulifera	63	63	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea cf. crenulifera	38	38	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea folium	12	12	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea frons	8	5	3	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sandvichensis	24	23	1	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. RAO2	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Dendostrea sp. n. LH_2019	8	8	0	0	0	0
+COI-SD-alt	other_Ostreidae	Lopha cristagalli	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea angasi	34	34	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea angelica	8	8	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea chilensis	30	29	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea circumpicta	11	11	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea conchaphila	13	13	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+COI-SD-alt	other_Ostreidae	Ostrea edulis	24	21	3	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea equestris	36	36	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea lurida	11	10	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. MS_2011	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea stentina	91	89	2	0	0	0
+COI-SD-alt	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-SD-alt	other_Ostreidae	Ostreidae sp. IP0432	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Planostrea pestigris	5	5	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata	72	72	0	0	1	1
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea echinata	181	181	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea glomerata	28	28	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea kegaki	34	34	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea malabonensis	173	172	1	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mordax	252	252	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mordoides	8	8	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea palmula	56	55	1	1	1	1
+COI-SD-alt	other_Ostreidae	Saccostrea scyphophilla	16	15	1	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp.	15	15	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. MS_2010	11	11	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	21	5	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	39	3	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	36	2	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	10	1	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-SD-alt	other_Ostreidae	Striostrea prismatica	41	41	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea columbiensis	5	5	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	2	2
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	2	2	2
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	1	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	1	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	6	0	0	6	6
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	2	2	2
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. SC1	7	7	0	0	0	0
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	0	1	1
+COI-SD-alt	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	2	2
+COI-SD-alt	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	5	12
+COI-SD-alt	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	1	1
+COI-SD-alt	target	Crassostrea brasiliana	13	13	0	0	1	13
+COI-SD-alt	target	Crassostrea corteziensis	6	6	0	1	1	1
+COI-SD-alt	target	Crassostrea madrasensis	30	30	0	1	30	30
+COI-SD-alt	target	Crassostrea rhizophorae	65	65	0	0	15	64
+COI-SD-alt	target	Crassostrea tulipa	32	32	0	0	0	31
+COI-SD-alt	target	Crassostrea virginica	194	194	0	0	0	192
+COI-SD-alt	target	Magallana angulata	311	305	6	302	305	305
+COI-SD-alt	target	Magallana ariakensis	197	197	0	196	197	197
+COI-SD-alt	target	Magallana belcheri	54	54	0	0	53	53
+COI-SD-alt	target	Magallana bilineata	165	164	1	34	164	164
+COI-SD-alt	target	Magallana dianbaiensis	13	13	0	0	13	13
+COI-SD-alt	target	Magallana gigas	411	256	155	244	253	253
+COI-SD-alt	target	Magallana gryphoides	38	38	0	0	0	36
+COI-SD-alt	target	Magallana hongkongensis	119	119	0	1	119	119
+COI-SD-alt	target	Magallana nippona	6	6	0	0	6	6
+COI-SD-alt	target	Magallana saidii	18	18	0	0	18	18
+COI-SD-alt	target	Magallana sikamea	716	716	0	698	714	714
+COI-LD-alt	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-LD-alt	Talonostrea	Talonostrea sp.	26	20	6	0	0	0
+COI-LD-alt	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+COI-LD-alt	Talonostrea	Talonostrea talonata	54	54	0	0	1	1
+COI-LD-alt	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+COI-LD-alt	other_Ostreidae	Alectryonella plicatula	2	2	0	0	1	1
+COI-LD-alt	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea aff. crenulifera	63	62	1	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea cf. crenulifera	38	37	1	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea folium	12	12	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea frons	8	5	3	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sandvichensis	24	23	1	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. RAO2	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Dendostrea sp. n. LH_2019	8	8	0	0	0	0
+COI-LD-alt	other_Ostreidae	Lopha cristagalli	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea angasi	34	34	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea angelica	8	8	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea chilensis	30	29	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea circumpicta	11	11	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea conchaphila	13	13	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea denselamellosa	4	4	0	0	1	1
+COI-LD-alt	other_Ostreidae	Ostrea edulis	24	21	3	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea equestris	36	36	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea lurida	11	10	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. MS_2011	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea stentina	91	85	6	0	0	0
+COI-LD-alt	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-LD-alt	other_Ostreidae	Ostreidae sp. IP0432	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Planostrea pestigris	5	5	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata	72	72	0	0	1	1
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea echinata	181	181	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea glomerata	28	27	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea kegaki	34	34	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea malabonensis	173	172	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mordax	252	251	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mordoides	8	8	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea palmula	56	53	3	0	1	1
+COI-LD-alt	other_Ostreidae	Saccostrea scyphophilla	16	15	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp.	15	15	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. KML_2015	22	21	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. MS_2010	11	11	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	17	9	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	39	3	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	35	3	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	10	1	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-LD-alt	other_Ostreidae	Striostrea prismatica	41	41	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea columbiensis	5	5	0	0	0	5
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	0	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	0	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	0	2
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	1	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	2	2	2
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	0	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	6	0	0	0	6
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	0	0	2
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. SC1	7	7	0	0	0	0
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	1	1	1
+COI-LD-alt	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	0	2
+COI-LD-alt	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	12	12
+COI-LD-alt	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	0	1
+COI-LD-alt	target	Crassostrea brasiliana	13	13	0	0	0	13
+COI-LD-alt	target	Crassostrea corteziensis	6	6	0	0	1	6
+COI-LD-alt	target	Crassostrea madrasensis	30	30	0	0	0	18
+COI-LD-alt	target	Crassostrea rhizophorae	65	65	0	0	64	65
+COI-LD-alt	target	Crassostrea tulipa	32	31	1	0	1	31
+COI-LD-alt	target	Crassostrea virginica	194	191	3	0	190	191
+COI-LD-alt	target	Magallana angulata	311	305	6	294	301	303
+COI-LD-alt	target	Magallana ariakensis	197	196	1	0	0	192
+COI-LD-alt	target	Magallana belcheri	54	54	0	0	50	52
+COI-LD-alt	target	Magallana bilineata	165	163	2	0	0	161
+COI-LD-alt	target	Magallana dianbaiensis	13	13	0	0	0	13
+COI-LD-alt	target	Magallana gigas	411	254	157	5	246	250
+COI-LD-alt	target	Magallana gryphoides	38	38	0	0	38	38
+COI-LD-alt	target	Magallana hongkongensis	119	119	0	118	118	119
+COI-LD-alt	target	Magallana nippona	6	6	0	0	2	6
+COI-LD-alt	target	Magallana saidii	18	18	0	0	0	18
+COI-LD-alt	target	Magallana sikamea	716	716	0	703	714	715
+COI-LD	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-LD	Talonostrea	Talonostrea sp.	26	22	4	0	0	0
+COI-LD	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+COI-LD	Talonostrea	Talonostrea talonata	54	24	30	0	1	1
+COI-LD	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+COI-LD	other_Ostreidae	Alectryonella plicatula	2	2	0	0	1	1
+COI-LD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-LD	other_Ostreidae	Dendostrea aff. crenulifera	63	57	6	0	0	0
+COI-LD	other_Ostreidae	Dendostrea cf. crenulifera	38	36	2	0	0	0
+COI-LD	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea folium	12	4	8	0	0	0
+COI-LD	other_Ostreidae	Dendostrea frons	8	2	6	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sandvichensis	24	11	13	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. RAO2	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Dendostrea sp. n. LH_2019	8	0	8	0	0	0
+COI-LD	other_Ostreidae	Lopha cristagalli	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea angasi	34	3	31	0	0	0
+COI-LD	other_Ostreidae	Ostrea angelica	8	7	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea chilensis	30	30	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea circumpicta	11	9	2	0	0	0
+COI-LD	other_Ostreidae	Ostrea conchaphila	13	12	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea denselamellosa	4	4	0	0	1	1
+COI-LD	other_Ostreidae	Ostrea edulis	24	16	8	0	0	0
+COI-LD	other_Ostreidae	Ostrea equestris	36	35	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea lurida	11	9	2	0	0	0
+COI-LD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. MS_2011	2	0	2	0	0	0
+COI-LD	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Ostrea stentina	91	81	10	0	0	0
+COI-LD	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Ostreidae sp. IP0432	1	0	1	0	0	0
+COI-LD	other_Ostreidae	Planostrea pestigris	5	2	3	0	0	0
+COI-LD	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata	72	59	13	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea echinata	181	95	86	0	0	0
+COI-LD	other_Ostreidae	Saccostrea glomerata	28	24	4	0	0	0
+COI-LD	other_Ostreidae	Saccostrea kegaki	34	33	1	0	0	0
+COI-LD	other_Ostreidae	Saccostrea malabonensis	173	148	25	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mordax	252	226	26	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mordoides	8	7	1	0	0	0
+COI-LD	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea palmula	56	50	6	0	1	1
+COI-LD	other_Ostreidae	Saccostrea scyphophilla	16	14	2	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp.	15	10	5	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	0	2	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	0	2	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. MS_2010	11	0	11	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	10	16	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	37	5	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	31	7	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	9	2	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-LD	other_Ostreidae	Striostrea prismatica	41	39	2	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea columbiensis	5	4	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	0	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. ARG	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	0	2
+COI-LD	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	0	2	2
+COI-LD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	0	0	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	0	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	0	6	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	2	2	2
+COI-LD	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. SC1	7	0	7	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	0	1	0	0	0
+COI-LD	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	1	1	1
+COI-LD	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	0	2
+COI-LD	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	5	5	12
+COI-LD	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	0	1
+COI-LD	target	Crassostrea brasiliana	13	13	0	0	0	13
+COI-LD	target	Crassostrea corteziensis	6	5	1	0	1	5
+COI-LD	target	Crassostrea madrasensis	30	16	14	0	0	16
+COI-LD	target	Crassostrea rhizophorae	65	64	1	0	0	63
+COI-LD	target	Crassostrea tulipa	32	28	4	0	0	28
+COI-LD	target	Crassostrea virginica	194	75	119	0	0	75
+COI-LD	target	Magallana angulata	311	195	116	0	194	195
+COI-LD	target	Magallana ariakensis	197	188	9	183	188	188
+COI-LD	target	Magallana belcheri	54	23	31	21	22	22
+COI-LD	target	Magallana bilineata	165	122	43	0	0	117
+COI-LD	target	Magallana dianbaiensis	13	13	0	0	0	13
+COI-LD	target	Magallana gigas	411	211	200	1	209	210
+COI-LD	target	Magallana gryphoides	38	38	0	0	0	37
+COI-LD	target	Magallana hongkongensis	119	119	0	117	119	119
+COI-LD	target	Magallana nippona	6	6	0	1	6	6
+COI-LD	target	Magallana saidii	18	18	0	0	0	18
+COI-LD	target	Magallana sikamea	716	427	289	0	426	427
+COI-SD	Talonostrea	Talonostrea salpinx	8	8	0	0	0	0
+COI-SD	Talonostrea	Talonostrea sp.	26	21	5	0	0	0
+COI-SD	Talonostrea	Talonostrea sp. QLD	6	6	0	0	0	0
+COI-SD	Talonostrea	Talonostrea talonata	54	54	0	1	1	1
+COI-SD	Talonostrea	Talonostrea zhanjiangensis	7	7	0	0	0	0
+COI-SD	other_Ostreidae	Alectryonella plicatula	2	2	0	1	1	1
+COI-SD	other_Ostreidae	Anomiostrea coralliophila	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Booneostrea subucula	13	11	2	0	0	0
+COI-SD	other_Ostreidae	Dendostrea aff. crenulifera	63	63	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea cf. crenulifera	38	38	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea crenulifera	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea folium	12	12	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea frons	8	5	3	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sandvichensis	24	23	1	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp.	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. C01_91	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. IP0430	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. MO_2014	4	4	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. QLD2	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. RAO2	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Dendostrea sp. n. LH_2019	8	8	0	0	0	0
+COI-SD	other_Ostreidae	Lopha cristagalli	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Nanostrea pinnicola	5	5	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea angasi	34	34	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea angelica	8	8	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea chilensis	30	29	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea circumpicta	11	11	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea conchaphila	13	13	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea denselamellosa	4	4	0	1	1	1
+COI-SD	other_Ostreidae	Ostrea edulis	24	21	3	0	0	0
+COI-SD	other_Ostreidae	Ostrea equestris	36	36	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea futamiensis	24	24	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea lurida	11	10	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea megodon	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea neostentina	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea oleomargarita	9	9	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea permollis	9	9	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea puelchana	4	4	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea sorosubucula	13	5	8	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp.	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0738	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0752	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0753	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0754	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0760	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0766	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0767	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0768	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0770	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0771	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0772	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0773	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0776	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0777	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0778	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0779	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0780	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0781	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0805	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0806	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0807	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0808	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0816	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0819	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0821	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0822	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0834	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0836	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0839	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0840	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0841	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0842	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0846	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0848	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0850	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0852	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0853	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0855	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0856	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0874	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. 2mm_0875	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. MS_2011	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea sp. STH_2012	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Ostrea stentina	91	89	2	0	0	0
+COI-SD	other_Ostreidae	Ostrea stentina complex sp. CC_2020	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp.	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0792	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0794	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0828	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0829	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0876	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0878	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0880	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0882	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0883	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0889	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0894	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. 2mm_0895	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. HAW01	4	4	0	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. IP0391	1	0	1	0	0	0
+COI-SD	other_Ostreidae	Ostreidae sp. IP0432	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Planostrea pestigris	5	5	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea circumsuta	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata	72	72	0	0	0	1
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. C sensu Lam & Morton _2006_	5	5	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_7	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. DS_8	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. F sensu Lam & Morton _2006_	3	3	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. HT_1	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_1	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_11	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_12	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_13	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_14	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_15	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_4	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_7	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. LJ_8	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_10	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_2	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_4	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. SC_7	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_13	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_16	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_5	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. XL_6	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_15	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea cuccullata complex sp. YM_2	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea echinata	181	181	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea glomerata	28	28	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea kegaki	34	34	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea malabonensis	173	172	1	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mordax	252	252	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mordax _lineage A_	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mordax _lineage B_	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mordax _lineage C_	3	3	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mordoides	8	8	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea mytiloides	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea palmula	56	55	1	1	1	1
+COI-SD	other_Ostreidae	Saccostrea scyphophilla	16	15	1	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp.	15	15	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 1 JL_2011	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 1 MS_2011	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 1 STH_2012	3	3	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 2 JL_2011	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 2 MS_2011	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 2 STH_2012	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 2 TO_2014	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 3 STH_2012	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 3 TO_2014	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 5 STH_2012	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 6 STH_2012	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 8 STH_2012	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. 9 STH_2012	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. BER	6	6	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. ID122	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. ID133	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. ID138	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. ID143	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. ID163	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. KML_2015	22	22	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. MIEE2015_6Sa1	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. MS_2010	11	11	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. O300	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. P3___10	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. T73752_1	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. WKM03	3	3	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. lineage A	4	4	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. lineage J SL_2024	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage B	26	21	5	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C	37	37	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C1_	4	4	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage C _sublineage C2_	6	6	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D1_	7	7	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D2_	3	3	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage D _sublineage D3_	2	2	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage E	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage F	42	39	3	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage G	38	36	2	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage H	7	7	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage I	32	32	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J	11	10	1	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J1_	11	11	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage J _sublineage J2_	15	15	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea sp. non_mordax lineage L	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Saccostrea spathulata	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Striostrea margaritacea	1	1	0	0	0	0
+COI-SD	other_Ostreidae	Striostrea prismatica	41	41	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea columbiensis	5	5	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. 1 JL_2011	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. A KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. ARG	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. B KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. C KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. CHT_2010	2	2	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. D KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. DB1	2	2	0	0	2	2
+COI-SD	other_or_unresolved_focal	Crassostrea sp. E KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. F KL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG02.1	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.1	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.3	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.4	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG07.5	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG08.4	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.1	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.2	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.3	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.4	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HG10.5	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. HL_2008	2	2	0	2	2	2
+COI-SD	other_or_unresolved_focal	Crassostrea sp. KL_2003	1	1	0	1	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. KRA_Hyb	1	1	0	1	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. MS_2010	6	6	0	0	6	6
+COI-SD	other_or_unresolved_focal	Crassostrea sp. RE_2008	2	2	0	0	2	2
+COI-SD	other_or_unresolved_focal	Crassostrea sp. Raith2015	1	1	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. SC1	7	7	0	0	0	0
+COI-SD	other_or_unresolved_focal	Crassostrea sp. SL_2003	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. WE_2008	1	1	0	0	1	1
+COI-SD	other_or_unresolved_focal	Crassostrea sp. YSW_2015	2	2	0	0	2	2
+COI-SD	other_or_unresolved_focal	Magallana cuttackensis	12	12	0	0	0	12
+COI-SD	other_or_unresolved_focal	Magallana sp. _in_ bivalves_	1	1	0	0	1	1
+COI-SD	target	Crassostrea brasiliana	13	13	0	0	1	13
+COI-SD	target	Crassostrea corteziensis	6	6	0	1	1	1
+COI-SD	target	Crassostrea madrasensis	30	30	0	1	30	30
+COI-SD	target	Crassostrea rhizophorae	65	65	0	0	15	64
+COI-SD	target	Crassostrea tulipa	32	32	0	0	0	31
+COI-SD	target	Crassostrea virginica	194	194	0	0	0	192
+COI-SD	target	Magallana angulata	311	305	6	302	305	305
+COI-SD	target	Magallana ariakensis	197	197	0	2	196	197
+COI-SD	target	Magallana belcheri	54	54	0	0	2	53
+COI-SD	target	Magallana bilineata	165	164	1	34	164	164
+COI-SD	target	Magallana dianbaiensis	13	13	0	0	13	13
+COI-SD	target	Magallana gigas	411	256	155	244	253	253
+COI-SD	target	Magallana gryphoides	38	38	0	0	0	36
+COI-SD	target	Magallana hongkongensis	119	119	0	0	119	119
+COI-SD	target	Magallana nippona	6	6	0	0	5	6
+COI-SD	target	Magallana saidii	18	18	0	0	18	18
+COI-SD	target	Magallana sikamea	716	716	0	697	715	715

@@ -1,0 +1,7 @@
+id	project_id	previous_draft_id	search_pair
+16S-SD_F	MiOyster-16S-SD_F	MiOyster-v2-16S-SD_F	16S-A6
+16S-SD_R	MiOyster-16S-SD_R	MiOyster-v2-16S-SD_R	16S-A6
+COI-SD_F	MiOyster-COI-SD_F	MiOyster-v2-COI-SD_F	S303
+COI-SD_R	MiOyster-COI-SD_R	MiOyster-v2-COI-SD_R	S303
+COI-LD_F	MiOyster-COI-LD_F	MiOyster-v2-COI-LD_F	L207
+COI-LD_R	MiOyster-COI-LD_R	MiOyster-v2-COI-LD_R	L207

@@ -1,0 +1,203 @@
+design	midori_id	group	family	label	exact	WC1	shared_targets
+MiOyster-v1-16S-SD	KC429254.1.<1.>494	outside_Ostreidae	Gryphaeidae	Hyotissa mcgintyi	0	0	
+MiOyster-v1-16S-SD	MT332232.1.<1.>469	outside_Ostreidae	Gryphaeidae	Hyotissa mcgintyi	0	0	
+MiOyster-v1-16S-SD	MT332231.1.<1.>469	outside_Ostreidae	Gryphaeidae	Hyotissa mcgintyi	0	0	
+MiOyster-v1-16S-SD	LC374385.1.<1.>524	outside_Ostreidae	Gryphaeidae	Hyotissa quercinus	0	0	
+MiOyster-v1-16S-SD	PP070397.1.<1.>441	outside_Ostreidae	Gryphaeidae	Neopycnodonte cochlear	0	0	
+MiOyster-v1-16S-SD	JF496758.1.<1.>491	outside_Ostreidae	Gryphaeidae	Neopycnodonte cochlear	0	0	
+MiOyster-v1-16S-SD	AY376600.1.<1.>491	outside_Ostreidae	Gryphaeidae	Neopycnodonte cochlear	0	1	
+MiOyster-v1-16S-SD	PP070398.1.<1.>413	outside_Ostreidae	Gryphaeidae	Neopycnodonte zibrowii	0	0	
+MiOyster-v1-16S-SD	LC374386.1.<1.>471	outside_Ostreidae	Gryphaeidae	Pycnodonte taniguchii	0	1	
+MiOyster-v1-16S-SD	MW143047.1.1767.2479	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Magallana gigas
+MiOyster-v1-16S-SD	OQ551179.1.<1.>530	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Magallana gigas
+MiOyster-v1-16S-SD	OR339990.1.<1.>493	Talonostrea	Ostreidae	Talonostrea sp. QLD	1	1	
+MiOyster-v1-16S-SD	OR339988.1.<1.>493	Talonostrea	Ostreidae	Talonostrea sp. QLD	1	1	
+MiOyster-v1-16S-SD	OR339989.1.<1.>493	Talonostrea	Ostreidae	Talonostrea sp. QLD	1	1	
+MiOyster-v1-16S-SD	LC897552.1.<1.>470	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897538.1.<1.>468	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897541.1.<1.>448	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897543.1.<1.>459	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897553.1.<1.>460	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897548.1.<1.>461	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897545.1.<1.>467	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897549.1.<1.>459	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897547.1.<1.>461	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897550.1.<1.>466	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897551.1.<1.>469	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	OR466943.1.<1.>496	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	OR466940.1.<1.>418	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	OR466936.1.<1.>418	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	OR466942.1.<1.>499	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	OR466938.1.<1.>418	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	LC897546.1.<1.>458	Talonostrea	Ostreidae	Talonostrea sp.	1	1	
+MiOyster-v1-16S-SD	MZ099729.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099724.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099725.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099734.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099715.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099719.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099726.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	MZ099722.1.<1.>448	Talonostrea	Ostreidae	Talonostrea salpinx	1	1	
+MiOyster-v1-16S-SD	LC897573.1.<1.>450	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897570.1.<1.>473	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897563.1.<1.>439	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897600.1.<1.>450	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897564.1.<1.>467	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897565.1.<1.>472	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897574.1.<1.>462	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897597.1.<1.>449	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897592.1.<1.>410	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897596.1.<1.>464	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897598.1.<1.>472	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897584.1.<1.>449	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897595.1.<1.>463	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897579.1.<1.>464	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897582.1.<1.>465	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897558.1.<1.>466	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897604.1.<1.>471	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897561.1.<1.>449	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897576.1.<1.>449	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897588.1.<1.>450	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897585.1.<1.>463	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897590.1.<1.>471	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	MT822275.1.1698.2333	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	KX364275.1.<1.>490	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897575.1.<1.>463	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	KC847133.1.<1.>510	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	LC897601.1.<1.>466	Talonostrea	Ostreidae	Talonostrea talonata	1	1	
+MiOyster-v1-16S-SD	JX899655.1.<1.>466	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	1	1	
+MiOyster-v1-16S-SD	JX899654.1.<1.>466	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	1	1	
+MiOyster-v1-16S-SD	JX899653.1.<1.466	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	1	1	
+MiOyster-v1-16S-SD	OQ777142.1.<1.>403	outside_Ostreidae	Ellobiidae	Cassidula nucleus	1	1	Magallana gigas
+16S-SD	MW143047.1.1767.2479	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Magallana gigas
+16S-SD	OQ551179.1.<1.>530	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Magallana gigas
+16S-SD	OQ777142.1.<1.>403	outside_Ostreidae	Ellobiidae	Cassidula nucleus	1	1	Magallana gigas
+MiOyster-v1-COI-SD	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+MiOyster-v1-COI-SD	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+MiOyster-v1-COI-SD	MZ686563.1.<1.>535	other_Ostreidae	Ostreidae	Saccostrea cuccullata	0	1	
+MiOyster-v1-COI-SD	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+MiOyster-v1-COI-SD	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+MiOyster-v1-COI-LD	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana gigas
+MiOyster-v1-COI-LD	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana gigas
+MiOyster-v1-COI-LD	MT822278.1.1.1602	other_Ostreidae	Ostreidae	Planostrea pestigris	0	0	
+MiOyster-v1-COI-LD	PQ226016.1.<1.>569	other_Ostreidae	Ostreidae	Planostrea pestigris	0	0	
+MiOyster-v1-COI-LD	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana gigas
+MiOyster-v1-COI-LD	OR339801.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	OR339800.1.<1.>625	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	OR339799.1.<1.>577	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	OR339802.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	OR339797.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	OR339798.1.<1.>580	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+MiOyster-v1-COI-LD	PX309573.1.<1.>651	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PX309572.1.<1.>651	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PX309568.1.<1.>656	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PX309569.1.<1.>656	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PZ830516.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PZ830513.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PZ830512.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PZ830515.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PX309571.1.<1.>624	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+MiOyster-v1-COI-LD	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana gigas
+MiOyster-v1-COI-LD	MT822275.1.1.1605	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	PZ112649.1.<1.>661	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	PZ112651.1.<1.>661	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	KC683515.1.<1.>657	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598573.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598577.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598565.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598576.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598574.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598562.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598560.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598561.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598567.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598559.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598563.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598572.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598575.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598566.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598571.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598569.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598570.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	MK598568.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+MiOyster-v1-COI-LD	JX899646.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899652.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899651.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899650.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899649.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899648.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+MiOyster-v1-COI-LD	JX899647.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-SD-screen	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-screen	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-screen	MZ686563.1.<1.>535	other_Ostreidae	Ostreidae	Saccostrea cuccullata	0	1	
+COI-SD-screen	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-screen	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-LD-screen	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-screen	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-screen	MT822278.1.1.1602	other_Ostreidae	Ostreidae	Planostrea pestigris	0	0	
+COI-LD-screen	PQ226016.1.<1.>569	other_Ostreidae	Ostreidae	Planostrea pestigris	0	0	
+COI-LD-screen	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-screen	OR339801.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	OR339800.1.<1.>625	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	OR339799.1.<1.>577	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	OR339802.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	OR339797.1.<1.>648	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	OR339798.1.<1.>580	Talonostrea	Ostreidae	Talonostrea sp. QLD	0	0	
+COI-LD-screen	PX309573.1.<1.>651	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PX309572.1.<1.>651	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PX309568.1.<1.>656	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PX309569.1.<1.>656	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PZ830516.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PZ830513.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PZ830512.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PZ830515.1.<1.>649	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PX309571.1.<1.>624	Talonostrea	Ostreidae	Talonostrea sp.	0	0	
+COI-LD-screen	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-screen	MT822275.1.1.1605	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	PZ112649.1.<1.>661	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	PZ112651.1.<1.>661	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	KC683515.1.<1.>657	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598573.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598577.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598565.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598576.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598574.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598562.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598560.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598561.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598567.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598559.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598563.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598572.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598575.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598566.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598571.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598569.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598570.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	MK598568.2.<1.>639	Talonostrea	Ostreidae	Talonostrea talonata	0	0	
+COI-LD-screen	JX899646.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899652.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899651.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899650.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899649.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899648.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-LD-screen	JX899647.1.<1.>574	Talonostrea	Ostreidae	Talonostrea zhanjiangensis	0	0	
+COI-SD-alt	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-alt	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-alt	MZ686563.1.<1.>535	other_Ostreidae	Ostreidae	Saccostrea cuccullata	0	1	
+COI-SD-alt	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD-alt	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-LD-alt	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-alt	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-alt	MZ686563.1.<1.>535	other_Ostreidae	Ostreidae	Saccostrea cuccullata	0	1	
+COI-LD-alt	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD-alt	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	0	1	Crassostrea corteziensis; Magallana gigas
+COI-LD	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	0	1	Crassostrea corteziensis; Magallana gigas
+COI-SD	MW143047.1.1.1617	other_Ostreidae	Ostreidae	Alectryonella plicatula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD	PX417281.1.<1.>648	other_Ostreidae	Ostreidae	Ostrea denselamellosa	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD	MZ686563.1.<1.>535	other_Ostreidae	Ostreidae	Saccostrea cuccullata	0	0	
+COI-SD	OQ709476.1.<1.>700	other_Ostreidae	Ostreidae	Saccostrea palmula	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas
+COI-SD	PX417284.1.<1.>648	Talonostrea	Ostreidae	Talonostrea talonata	1	1	Crassostrea corteziensis; Magallana angulata; Magallana gigas

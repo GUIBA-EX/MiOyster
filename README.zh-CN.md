@@ -1,324 +1,261 @@
-# MiOyster · 牡蛎 eDNA 宏条形码的 16S 和 COI 引物
-
-**Fei Xia** · [English](README.md) · [引物 FASTA](sequences/all_testing_primers.fasta) · [引物总表 CSV](sequences/all_testing_primers.csv) · [英文预印本](publications/MiOyster_preprint.pdf) · [非目标扩增](#非目标扩增) · [引物匹配图](#引物匹配图) · [离线工具](#离线查询与复算)
-
-MiOyster 面向广义牡蛎属 *Crassostrea*（含 *Magallana*）的海水环境 DNA 宏条形码调查，提供 6 对单独引物和 1 套混合方案。**所有方案均为计算筛选的候选，尚未经过实验室或野外样品验证。**
-
-## 如何选择
-
-点击方案名查看匹配图。内区长度不含两端引物。核心组包括 41 条印太和 2 条大西洋完整线粒体基因组。表中 **WC2** 包含完全匹配，允许每条引物最多有 2 处错配，并要求每条引物的 3′ 末三位均匹配。
-
-| 方案与匹配图 | 产物 / 内区 (bp) | 印太完全匹配 | 核心完全匹配 | 核心 WC2 |
-|:---|---:|---:|---:|---:|
-| [16S-S](#mioyster-16s-s) | 162 / 122 | 41/41 | 42/43 | 43/43 |
-| [16S-SD](#mioyster-16s-sd) | 162 / 122 | 41/41 | 43/43 | 43/43 |
-| [16S-XS](#mioyster-16s-xs) | 139 / 95 | 37/41 | 37/43 | 41/43 |
-| [16S-XSD](#mioyster-16s-xsd) | 139 / 95 | 41/41 | 41/43 | 41/43 |
-| [COI-SD](#mioyster-coi-sd) | 163 / 119 | 35/41 | 35/43 | 41/43 |
-| [COI-LD](#mioyster-coi-ld) | 295 / 253 | 20/41 | 20/43 | 43/43 |
-| [COI-SD-Mix](#mioyster-coi-sd-mix) | 160–169 / 119 | 41/41 | 41/43 | 41/43 |
+[English](README.md) · **简体中文**
 
-- **印太地区调查**　加入片段和补充组装后，16S-S 完全匹配 211/212 条可评价记录，COI-SD-Mix 完全匹配 1,776/1,882 条。若只使用一对 COI 引物，COI-SD 与混合方案保留相同的 119 bp 内区。
-- **兼顾大西洋物种**　只有 16S-SD 完全匹配全部 43 条核心参考。COI-LD 在 WC2 条件下匹配两条大西洋参考，但均未完全匹配。
-- **区分近缘种**　在完整线粒体基因组中，*M. gigas* 与 *M. angulata* 的 COI-LD 内区相差 [6–9 个碱基](markers/COI/results/distances.tsv)。纳入片段后，有两种内区序列同时对应这两个物种。遇到这些序列时，应保留两个候选物种。
+# MiOyster 广义巨牡蛎属环境 DNA 宏条形码线粒体 PCR 引物组
 
-<details>
-<summary>查看覆盖概览图、非目标匹配及判读说明</summary>
+**Fei Xia**
 
-![各方案的产物长度及完整线粒体基因组匹配数](figures/MiOyster_overview.svg)
+东京大学新领域创成科学研究科先端生命科学专攻，日本千叶县柏市 277-8561
 
-图中末列为其他 45 条牡蛎科完整线粒体参考的 WC2 匹配数。另有 *Talonostrea* 和 DB1 各 1 条，在分标记报告中单列。两个标记均位于线粒体，各自的片段库和可评价记录数不同。片段未覆盖足够的结合位点且未检出匹配时记为未知。仅凭参考序列匹配结果无法确定野外检出率或物种特异性。
+*通讯作者* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[16S 详细结果](16S.zh-CN.md) · [COI 详细结果](markers/COI/README.zh-CN.md) · [跨标记比较数据](results/marker_comparison.csv)
+[PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [稿件源文件](publications/submission/MiOyster_v2.md) · [补充材料](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [引用](publications/submission/MiOyster_v2.bib)
 
-</details>
+**引物** · [引物对及片段长度](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-## 非目标扩增
+> **版本 2** · 预印本报告的是计算预测结果。请从上方下载本版引物。[旧版 v1](https://github.com/GUIBA-EX/MiOyster/tree/v1) 中部分引物与本版同名，序列不同。
 
-**16S-S 和 16S-SD 均完全匹配全部 57 条 *Talonostrea* 片段。** 如果调查范围不包括该属，这两对引物存在明显的非目标扩增风险。这 7 套方案的属特异性均未得到实验验证。
+**目录** · [摘要](#摘要) · [引言](#1-引言) · [方法](#2-材料与方法) · [结果](#3-结果) · [非目标扩增](#32-非目标扩增预测与匹配规则的影响) · [讨论](#4-讨论) · [结论](#5-结论) · [参考文献](#参考文献) · [逐对匹配图](#逐对匹配图) · [项目资源](#项目资源)
 
-主表各单元格显示 **WC2 成对匹配记录数 / 去重后筛查的记录数**。WC2 允许每条引物最多 2 处错配，且 3′ 末三位必须匹配。完整基因组均指线粒体基因组。“其他牡蛎科”不含目标类群、DB1 和单列的 *Talonostrea*。部分片段缺少结合位点，表中比例不能作为实验扩增率。
+## 摘要
 
-| 方案 | 其他牡蛎科完整基因组 | 其他牡蛎科片段 | *Talonostrea* 完整基因组 | *Talonostrea* 片段 | 牡蛎科外完整基因组 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| [16S-S](#mioyster-16s-s) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
-| [16S-SD](#mioyster-16s-sd) | 1/45 | 1/1041 | 1/1 | 57/57 | 0/436 |
-| [16S-XS](#mioyster-16s-xs) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
-| [16S-XSD](#mioyster-16s-xsd) | 1/45 | 1/1041 | 0/1 | 0/57 | 0/436 |
-| [COI-SD](#mioyster-coi-sd) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [COI-LD](#mioyster-coi-ld) | 2/45 | 3/1766 | 1/1 | 44/100 | 0/436 |
-| [COI-SD-Mix](#mioyster-coi-sd-mix) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
+利用环境 DNA（eDNA）调查广义巨牡蛎属时，引物结合位点的变异会影响检出范围，不同物种名称下也可能出现相同的条形码序列。本研究评估了 MiOyster 的三对线粒体引物，分别覆盖 16S 短片段、细胞色素 c 氧化酶亚基 I（COI）短片段和 COI 长片段。在 43 条目标类群完整线粒体基因组中，16S 引物与所有基因组完全匹配，COI 短、长片段引物分别与 21 和 14 条完全匹配。允许每条引物最多有两处错配、同时要求 3′ 末端三位完全匹配时，三对引物均覆盖全部 43 条基因组。按此规则，16S 引物在 MIDORI2 中匹配 274 条可评估目标记录中的 273 条，另匹配 3 条非目标记录。两对 COI 引物分别检索、合并去重后，匹配 2,229 条可评估目标记录中的 2,224 条，另匹配 5 条非目标记录。允许 G–T 配对后，两项非目标匹配数分别增至 49 和 378 条。在两对 COI 引物共同匹配的 1,538 条记录中，长片段有 358 种不同的插入序列，短片段有 171 种。两个区段均存在 *Magallana gigas* 与 *M. angulata* 共享的序列。这些结果可用于选择待实测的引物。仅凭覆盖率还无法判断物种鉴定是否可靠。
 
-在 436 条牡蛎科外完整参考中，7 套方案均无 WC2 命中。但在另一组科外片段中，16S-S 和 16S-SD 均命中了 *Neopycnodonte cochlear*（JF496758.1）。7 套方案还都命中了标注为 *Alectryonella plicatula* 的 NC_056354.1。该记录的 COI 与 *M. gigas* KJ855241.1 完全一致，物种标注需复核。
+**关键词** 环境 DNA · 牡蛎科 · *Crassostrea* · *Magallana* · 引物特异性 · 条形码共享
 
-<details>
-<summary>放宽错配规则后，各方案的命中数如何变化</summary>
+## 1 引言
 
-GT2 允许 G–T 配对，包括 3′ 末端。WC2 Free 取消末三位匹配要求，仍限制每条引物最多 2 处错配。去掉末端限制后，16S-SD 对其他牡蛎科完整线粒体基因组的命中数从 1/45 增至 45/45。
+同一牡蛎礁上可共存多种壳形相近的牡蛎。台湾的 DNA 条形码研究将当地常见牡蛎的鉴定结果从 *Crassostrea gigas* 修订为 *C. angulata*（Hsiao et al. 2016）。广东牡蛎礁调查则结合 16S 和 COI 研究物种分布（Zhou et al. 2025）。这两个区段也为直接从环境中获取 DNA 的调查提供了基础。
 
-| 方案 | 其他牡蛎科片段（GT2） | *Talonostrea* 片段（GT2） | 其他牡蛎科完整基因组（WC2 Free） |
-| :--- | ---: | ---: | ---: |
-| 16S-S | 106/1041 | 57/57 | 13/45 |
-| 16S-SD | 106/1041 | 57/57 | 45/45 |
-| 16S-XS | 1/1041 | 47/57 | 1/45 |
-| 16S-XSD | 1/1041 | 56/57 | 1/45 |
-| COI-SD | 5/1766 | 2/100 | 1/45 |
-| COI-LD | 3/1766 | 45/100 | 2/45 |
-| COI-SD-Mix | 44/1766 | 9/100 | 1/45 |
+软体动物通用引物可以同时调查多个类群（Shi et al. 2024）。针对广义巨牡蛎属的调查还要兼顾目标物种间的变异，尽量减少与同一礁区其他牡蛎的匹配。参考序列取样范围过窄，可能高估引物的选择性。
 
-</details>
+序列变异所处的位置很重要。靠近引物 3′ 端的差异可能影响模板检出，而两个结合位点之间的差异有助于区分物种。较短的线粒体条形码适用于片段化 DNA（Meusnier et al. 2008），但缩短片段也可能丢失信息位点。用同一批参考序列比较不同区段，有助于区分条形码选择和取样差异各自的影响。
 
-<details>
-<summary>COI SD-Mix 全部 25 种配对的 WC2 结果</summary>
+我们为广义 *Crassostrea* 开发了 MiOyster（表 1、2）。首先在同一批完整线粒体基因组上比较三对引物，随后利用规模更大的公共参考库评估匹配规则对目标覆盖率和非目标匹配数的影响，最后考察 COI 长片段能够多识别多少序列变异，以及能否区分共享短条形码的物种。
 
-点击配对名称查看逐碱基匹配图。同一参考可能被多种配对命中，混合组汇总时只计一次，因此不能将各行命中数相加。
+**表 1.** MiOyster 引物对及参考产物长度。前三行为最终选用的引物，其余为筛选对照、备选引物和原始 v1 引物。16S 参考序列为 NC_001276.1，COI 参考序列为 KJ855241.1 的 COI 编码区。
 
-| 配对 | 其他牡蛎科完整基因组 | 其他牡蛎科片段 | *Talonostrea* 完整基因组 | *Talonostrea* 片段 | 牡蛎科外完整基因组 |
-| :--- | ---: | ---: | ---: | ---: | ---: |
-| [F1 × R1](publications/matching/08_mix11.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R2](publications/matching/09_mix12.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R3](publications/matching/10_mix13.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R4](publications/matching/11_mix14.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F1 × R5](publications/matching/12_mix15.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F2 × R1](publications/matching/13_mix21.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R2](publications/matching/14_mix22.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R3](publications/matching/15_mix23.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R4](publications/matching/16_mix24.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F2 × R5](publications/matching/17_mix25.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F3 × R1](publications/matching/18_mix31.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R2](publications/matching/19_mix32.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R3](publications/matching/20_mix33.png) | 1/45 | 2/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R4](publications/matching/21_mix34.png) | 1/45 | 3/1766 | 0/1 | 1/100 | 0/436 |
-| [F3 × R5](publications/matching/22_mix35.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R1](publications/matching/23_mix41.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R2](publications/matching/24_mix42.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R3](publications/matching/25_mix43.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R4](publications/matching/26_mix44.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F4 × R5](publications/matching/27_mix45.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R1](publications/matching/28_mix51.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R2](publications/matching/29_mix52.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R3](publications/matching/30_mix53.png) | 0/45 | 0/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R4](publications/matching/31_mix54.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
-| [F5 × R5](publications/matching/32_mix55.png) | 0/45 | 1/1766 | 0/1 | 0/100 | 0/436 |
+| 标记 | 分组 | 引物对 | 正向（5′–3′） | 反向（5′–3′） | bp |
+| --- | --- | --- | --- | --- | --- |
+| 16S | 最终 | SD | GACCCCGTGCAACTTTG | CGTARCTTCTCCTWKGATCGA | 143 |
+| COI | 最终 | SD | AAYGCATTTAGATTTTGRRT | GCAAGGTCYATRCARAC | 143 |
+| COI | 最终 | LD | AGRTCTCTTATTCGYTGRAG | ATTGTYCATCCTGCBCC | 284 |
+| COI | 筛选对照 | SD | TGCTTCWAGTWGCAGAYAT | CCATGATARGAGTAAGTBGA | 160 |
+| COI | 筛选对照 | LD | AGRTCTCTTATTCGYTGRAG | GAGGGTARATTGTYCAYCC | 292 |
+| COI | 备选 | SD | AYGCATTTAGATTYTGRGT | GCAAGGTCYATRCARAC | 142 |
+| COI | 备选 | LD | ATGCTTSAAGTRGCRGA | CCYCCAACWGATCGYAT | 269 |
+| 16S | v1 | SD | ARAAGACCCCGTGCAACTTTG | GCCTGTTATCCCCGGCGTA | 162 |
+| COI | v1 | SD | ATGCTTCWAGTWGCAGAYATRC | CYCCATGATARGAGTAAGTBGA | 163 |
+| COI | v1 | LD | TYAGGTCTCTTATTCGYTGRAG | GGAGGGTARATTGTYCAYCC | 295 |
 
-</details>
+S 和 L 分别表示短、长片段，D 表示至少一条引物含简并位点。三对最终引物去除两端引物后的插入序列依次为 105、106 和 247 bp。筛选对照为中间阶段的 COI 引物。原始 v1 的 COI 短片段引物仅用于历史比较，其简并度超过本版每条引物最多 8 种序列的上限。
 
-[16S 统计](results/comparison.tsv) · [COI 统计](markers/COI/results/comparison.tsv) · [各组分配对结果](markers/COI/results/assay_comparison.tsv) · [补充表 S5](publications/tables/TableS5.tsv)
+**表 2.** 三对 MiOyster 引物的六条寡核苷酸。末列按引物方向列出参考坐标，括号内为 IUPAC 简并碱基所代表的序列种数。
 
-## 引物清单
+| 引物对 | 编号 | 序列（5′–3′） | 坐标与简并度 |
+| --- | --- | --- | --- |
+| 16S-SD | 16S-SD_F | GACCCCGTGCAACTTTG | 17,550–17,566 (1) |
+| 16S-SD | 16S-SD_R | CGTARCTTCTCCTWKGATCGA | 17,692–17,672 (8) |
+| COI-SD | COI-SD_F | AAYGCATTTAGATTTTGRRT | 370–389 (8) |
+| COI-SD | COI-SD_R | GCAAGGTCYATRCARAC | 512–496 (8) |
+| COI-LD | COI-LD_F | AGRTCTCTTATTCGYTGRAG | 178–197 (8) |
+| COI-LD | COI-LD_R | ATTGTYCATCCTGCBCC | 461–445 (6) |
 
-[7 套方案](sequences/primer_sets.csv)共使用 22 个引物编号，按序列[去重后为 20 条](sequences/unique_oligos.csv)。序列均按 5′ 到 3′ 方向书写，不含接头。XS、S 和 L 分别表示超短、短和长片段，D 表示简并设计，`_F` 和 `_R` 分别表示正向和反向。
+后缀 `_F` 和 `_R` 分别表示正向和反向。编号可加项目前缀，例如 `COI-SD_F` 和 `MiOyster-COI-SD_F` 指同一条引物。Data S1 保留了三对引物与检索代号 16S-A6、S303 和 L207 的对应关系。旧版 v1 也使用 SD、LD 后缀，所指序列与本版不同。
 
-| 标记 | 配对与组分 | 序列 |
-|---|---|---|
-| 16S | [4 对引物](sequences/primer_pairs.csv) | [FASTA](sequences/primers.fasta) |
-| COI | [2 对引物](markers/COI/sequences/primer_pairs.csv) | [FASTA](markers/COI/sequences/primers.fasta) |
-| COI SD-Mix | [5 条正向和 5 条反向组分](markers/COI/sequences/pool.tsv) | [27 条不同的变体](sequences/COI_SD-Mix_variants.csv) |
+[带项目前缀的 FASTA](Data_S1/sequences/MiOyster_S-L.fasta) · [带项目前缀的 CSV](Data_S1/sequences/MiOyster_S-L.csv) · [新旧编号对照](Data_S1/sequences/identifier_history.tsv)
 
-混合组的 10 条组分展开后得到 27 条不同的序列，其中 R1 和 R2 共用 1 条变体。25 种配对中只要有一种匹配，该记录就计入一次。计算未模拟扩增竞争或丰度。[新旧编号对照](sequences/id_map.csv)
+## 2 材料与方法
 
-## 预印本与补充材料
+### 2.1 引物组与参考序列
 
-*MiOyster: in silico evaluation of 16S and COI primers for cupped oyster eDNA metabarcoding* · Fei Xia · 英文预印本，未经同行评审
+MiOyster 包含一对 16S 引物和两对 COI 引物，编号为 16S-SD、COI-SD 和 COI-LD。对照表以 v1 标明原始版本。每条引物的简并度为各位点允许碱基种数的乘积，上限为 8。
 
-- **正文** · [PDF](publications/MiOyster_preprint.pdf) · [Word](publications/MiOyster_preprint.docx)
-- **补充材料** · [PDF](publications/Supplementary.pdf) · [Word](publications/Supplementary.docx) · [图表与源文件](publications/README.md)
+首先在 MiOyster 原始参考集的 43 条目标类群完整线粒体基因组上比较三对引物，这些记录涵盖 11 个物种标签。随后检索 MIDORI2 GB275 的物种级 UNIQ 数据库（Leray et al. 2022），其中 16S 和 COI 各有 475,603 和 3,240,715 条记录。两套数据来源有部分登录号重叠。
 
-## 离线查询与复算
+我们保留各参考集提供的名称，将 *Magallana* 纳入广义 *Crassostrea*。MIDORI2 目标集的 16S 部分有 309 条记录、18 个标签，COI 部分有 2,388 条记录、17 个标签。非目标记录包括 *Talonostrea*、两个目标属之外的其他牡蛎及归入其他已知科的记录。目标属内的其他或未定标签及科级归属未定的记录另计。
 
-下载 [report.html](report.html) 并在本地浏览器打开，可切换标记、导出序列和查询已去除引物的 ASV。数据目录和复算流程见[项目文件说明](PROJECT_FILES.md)。
+### 2.2 引物区段的选择
 
-<details>
-<summary>批量查询、文件校验与重新计算</summary>
+我们比较了不同结合位置、引物长度和多态位点的 IUPAC 编码。修订后的 16S 产物长 143 bp，位于原来 162 bp 的区间内（图 1）。两段 COI 产物分别长 143 和 284 bp（图 2），在 KJ855241.1 上重叠 92 bp。短片段的末端比长片段向后延伸 51 bp。
 
-安装 Biopython 后，从仓库根目录运行以下示例。将最后一个参数替换为自己的去引物 FASTA 文件即可批量查询。
+我们比较了 19 对 16S 候选引物。COI 最后一轮筛选包括 49 对短片段和 65 对长片段引物。原始 COI 短片段引物超过简并度上限，因此以符合上限的 SD-screen 和 LD-screen 作为筛选对照。熔解温度由 Primer3 估算（Untergasser et al. 2012）。筛选标准及参考坐标见补充材料 S1。
 
-```sh
-python3 scripts/lookup.py MiOyster-16S-S sequences/MiOyster-16S-S_inserts.fasta
-python3 scripts/lookup.py MiOyster-COI-SD-Mix markers/COI/sequences/MiOyster-COI-SD-Mix_inserts.fasta
-```
+每对引物单独评估。合并两对 COI 的匹配结果时，每条记录只计一次。在 3,185 个组合中，优先保留筛选对照匹配到的全部目标记录，并尽量减少非目标匹配，再比较单对覆盖率、完全匹配数及结果对评分规则的敏感性。另保留 SD-alt 和 LD-alt 供比较。
 
-运行 `python3 scripts/verify.py` 校验本地文件。复算需准备 Python 3.10–3.12、C++17 编译器、gzip 和 [Python 依赖](requirements.txt)。运行 `sh scripts/rebuild.sh` 可从冻结输入重新生成两套标记结果及合并清单。**该命令会覆盖衍生文件。**
+### 2.3 目标与非目标匹配
 
-[16S 方法](docs/METHODS.md) · [COI 方法](markers/COI/docs/METHODS.md)
+在两条链上检索长度为 70–450 bp、碱基明确的产物。主规则要求每条引物最多有两处错配，且 3′ 末端三位完全匹配。另统计完全匹配和每条引物最多一处错配的结果。两项敏感性分析分别允许 G–T 配对或取消末端限制。每种规则下，同一条记录无论产生多少个产物均只计一次。
 
-</details>
+使用 Biopython 局部比对投射参考坐标（Cock et al. 2009）。记录覆盖所需区段或在主规则下产生匹配产物时，即可纳入评估。COI 并集要求至少一个区段可评估。通过包含序列坐标的记录编号追踪结合位点变化时新增和丢失的记录。
 
-## 引物匹配图
+碱基频率图采用所有可评估的 16S 记录和完整覆盖两段 COI 的记录。每个物种标签最多展示两条，优先选取缺失位点最少的记录。
 
-[32 张匹配图合集 PDF](publications/Matching_atlas.pdf) · [单图 PDF 和 PNG](publications/matching/README.md) · [返回方案对照表](#如何选择)
+![16S 引物位置与碱基频率](publications/submission/figures/Fig1.png)
 
-逐碱基比对图每行对应一条代表性参考序列。正反向结合位点均按引物的 5′ 到 3′ 方向展示。橙色标记错配，红色标记方框内 3′ 末三位的错配。**NA** 表示无法完整展示该位点的比对。图中完全匹配单独标为 **Exact**，**WC2** 仅标记符合规则但有错配的记录。点击图片可查看原尺寸 PNG。
+**图 1.** 原始及修订版 16S-SD 在 NC_001276.1 上的位置。箭头标示正向（F）和反向（R）引物位点。图中 35 条记录代表 18 个目标标签。颜色表示所示碱基在 274 条可评估记录中的频率。白色为缺口或未确定的碱基。
 
-[16S](#mioyster-16s-s) · [COI](#mioyster-coi-sd) · [COI SD-Mix](#mioyster-coi-sd-mix)
+![COI 引物位置与碱基频率](publications/submission/figures/Fig2.png)
 
-### MiOyster-16S-S
+**图 2.** COI-SD 和 COI-LD 在 KJ855241.1 编码区上的位置。箭头标示正向（F）和反向（R）引物位点。图中 34 条记录代表 17 个目标标签。颜色表示所示碱基在覆盖两个 COI 区段的 1,558 条记录中的频率。白色为缺口或未确定的碱基。
 
-[![MiOyster-16S-S](publications/matching/01_MiOyster-16S-S.png)](publications/matching/01_MiOyster-16S-S.png)
+### 2.4 条形码共享与序列一致性
 
-[PDF](publications/matching/01_MiOyster-16S-S.pdf) · [返回方案对照表](#如何选择)
+去除引物后，按原有物种标签归纳相同的插入序列（Ficetola et al. 2010）。在 43 条线粒体基因组上比较全部三个区段，在两对 COI 引物共同匹配的 MIDORI2 记录上比较两段 COI。每个标签在每个区段选取最常见的插入序列构建一致性矩阵。16S 用 MAFFT v7.526 比对（Katoh and Standley 2013），COI 直接比较。计算两两一致性时排除任一序列存在缺口的位点。
 
-### MiOyster-16S-SD
+## 3 结果
 
-[![MiOyster-16S-SD](publications/matching/02_MiOyster-16S-SD.png)](publications/matching/02_MiOyster-16S-SD.png)
+### 3.1 完整线粒体基因组和公共参考记录的匹配情况
 
-[PDF](publications/matching/02_MiOyster-16S-SD.pdf) · [返回方案对照表](#如何选择)
+16S-SD 与全部 43 条目标线粒体基因组完全匹配。COI-SD 和 COI-LD 分别完全匹配 21 和 14 条。允许每条引物最多有一处错配时，后两者的匹配数分别增至 40 和 36 条。采用主规则时，三对引物均匹配全部 43 条记录（Data S1，S21）。
 
-### MiOyster-16S-XS
+在 MIDORI2 可评估的记录中，16S-SD、COI-SD 和 COI-LD 的完全匹配数分别为 270/274、1,281/2,226 和 323/1,561。按主规则计算，三对引物的覆盖率均超过 99%（图 3、表 3）。唯一可评估但未匹配的 16S 记录标注为 *M. gigas*（图 S1）。
 
-[![MiOyster-16S-XS](publications/matching/03_MiOyster-16S-XS.png)](publications/matching/03_MiOyster-16S-XS.png)
+两对 COI 引物合计匹配 2,224 条记录。其中 1,538 条为两对共有，672 条仅匹配 COI-SD，14 条仅匹配 COI-LD。相较各自的筛选对照，两对引物各自丢失的 3 条记录均由另一对补回（Data S1，S9）。
 
-[PDF](publications/matching/03_MiOyster-16S-XS.pdf) · [返回方案对照表](#如何选择)
+两对 COI 引物合并后保留了筛选对照的全部 2,102 条目标匹配，新增 122 条。其中 *C. virginica* 117 条、*C. tulipa* 4 条、*C. rhizophorae* 1 条。按主规则，COI-SD 匹配 *C. virginica* 的 194 条可评估记录中的 192 条。若每条引物最多允许一处错配，则一条也未匹配（图 S1）。
 
-### MiOyster-16S-XSD
+![目标覆盖率与非目标匹配](publications/submission/figures/Fig3.png)
 
-[![MiOyster-16S-XSD](publications/matching/04_MiOyster-16S-XSD.png)](publications/matching/04_MiOyster-16S-XSD.png)
+**图 3.** （A）各引物对在可评估目标记录中的匹配比例。（B）相应 MIDORI2 库中的非目标匹配数。纵轴按 log₁₀（记录数 + 1）变换，刻度标注原始条数。连线连接三个错配上限的结果。SD-alt 和 LD-alt 为备选 COI 引物。各组分母见表 3。
 
-[PDF](publications/matching/04_MiOyster-16S-XSD.pdf) · [返回方案对照表](#如何选择)
+### 3.2 非目标扩增预测与匹配规则的影响
 
-### MiOyster-COI-SD
+**表 3.** MIDORI2 的目标与非目标匹配。目标列为匹配记录数与该引物对可评估记录数之比。末行合并两对最终 COI 引物的结果，每条记录仅计一次。
 
-[![MiOyster-COI-SD](publications/matching/05_MiOyster-COI-SD.png)](publications/matching/05_MiOyster-COI-SD.png)
+| 引物对 | 完全匹配 | ≤1 处错配 | ≤2 处错配 | 非目标（≤2） |
+| --- | ---: | ---: | ---: | ---: |
+| 16S-SD | 270/274 | 273/274 | 273/274 | 3 |
+| COI-SD | 1,281/2,226 | 1,837/2,226 | 2,210/2,226 | 5 |
+| COI-LD | 323/1,561 | 1,165/1,561 | 1,552/1,561 | 4 |
+| COI-SD-alt | 1,477/2,226 | 1,889/2,226 | 2,209/2,226 | 5 |
+| COI-LD-alt | 1,120/2,218 | 1,725/2,218 | 2,191/2,218 | 5 |
+| COI 并集 | 1,601/2,229 | 1,866/2,229 | 2,224/2,229 | 5 |
 
-[PDF](publications/matching/05_MiOyster-COI-SD.pdf) · [返回方案对照表](#如何选择)
+**逐对引物的非目标匹配记录数。** 主规则 WC2 要求 3′ 末端三位完全匹配，每条引物最多允许两处错配。前三个分类列相加即 WC2 合计。目标属内的其他标签另计。最右两列各自仅改变一项匹配规则。
 
-### MiOyster-COI-LD
+| 引物对 | *Talonostrea* | 其他牡蛎科 | 其他科 | WC2 合计 | 目标属内另计 | 允许 G–T | 取消末端限制 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 16S-SD | 0 | 2 | 1 | 3 | 14 | 49 | 1,156 |
+| COI-SD | 1 | 4 | 0 | 5 | 38 | 20 | 6 |
+| COI-LD | 1 | 3 | 0 | 4 | 31 | 362 | 17 |
 
-[![MiOyster-COI-LD](publications/matching/06_MiOyster-COI-LD.png)](publications/matching/06_MiOyster-COI-LD.png)
+两对 COI 分别检索并按记录去重后，主规则、允许 G–T 配对、取消末端限制三种条件下的非目标匹配数依次为 **5、378 和 19**。这些数字表示数据库记录匹配数，实际样品中的扩增情况尚待验证。
 
-[PDF](publications/matching/06_MiOyster-COI-LD.pdf) · [返回方案对照表](#如何选择)
+[逐对统计](Data_S1/S1_assays.tsv) · [非目标明细](Data_S1/S4_background.tsv) · [COI 并集](Data_S1/S6_combinations.tsv)
 
-### MiOyster-COI-SD-Mix
+修订版 16S 引物的非目标匹配由原始设计的 70 条降至 3 条。两对 COI 引物合并后的非目标匹配由筛选对照的 51 条降至 5 条，在保留全部筛选对照目标匹配的组合中最低。LD-screen 匹配而 COI-LD 未匹配的 46 条非目标记录中有 44 条属于 *Talonostrea*。这 46 条记录均覆盖修订后的区段。
 
-矩阵每列对应一种配对，最后一列汇总各参考序列的最佳匹配结果。展开矩阵下方的正向引物分组，即可查看它与 5 条反向引物的逐碱基比对。
+允许 G–T 配对后，16S-SD 的非目标匹配增至 49 条，两个 COI 组合的相对表现也发生逆转。筛选对照组合匹配 350 条，最终组合匹配 378 条。备选组合匹配 145 条，但丢失了原有的 5 条目标记录。仅取消末端匹配限制，16S 的非目标匹配便增至 1,156 条（表 S5）。
 
-[![MiOyster-COI-SD-Mix](publications/matching/07_MiOyster-COI-SD-Mix.png)](publications/matching/07_MiOyster-COI-SD-Mix.png)
+### 3.3 不同标签间的条形码共享
 
-[PDF](publications/matching/07_MiOyster-COI-SD-Mix.pdf) · [返回方案对照表](#如何选择)
+在相同的 43 条线粒体基因组上，16S-SD、COI-SD 和 COI-LD 分别得到 14、17 和 20 种不同的插入序列。此参考集内未发现同一插入序列对应多个物种标签的情况。
 
-<details>
-<summary><strong>F1 × R1–R5</strong> · 5 张匹配图</summary>
+在 MIDORI2 中，三个区段均有条形码共享现象（表 4）。在两对 COI 引物共同匹配的 1,538 条记录中，长片段有 358 种不同的插入序列，短片段有 171 种。其中 3 种短片段和 2 种长片段同时标注为 *M. gigas* 和 *M. angulata*。图 4 展示了三个区段的属内序列一致性。
 
-**F1 × R1** · [PDF](publications/matching/08_mix11.pdf)
+3 条 16S 非目标记录的插入序列均与 *M. gigas* 共享。4 条 COI 非目标记录在参考坐标 178–591 之间与目标记录连续 414 bp 完全相同，覆盖两段 COI 产物。
 
-[![MiOyster-COI-SD-Mix F1 × R1](publications/matching/08_mix11.png)](publications/matching/08_mix11.png)
+**表 4.** 完整线粒体基因组和 MIDORI2 中的条形码共享情况。前三行基于同一批 43 条基因组，末两行基于同一批 1,538 条 COI 记录。每种插入序列计一次。末列统计 *M. gigas* 与 *M. angulata* 共享的插入序列种数。
 
-**F1 × R2** · [PDF](publications/matching/09_mix12.pdf)
+| 参考集 | 引物对 | 记录数 | 插入序列种数 | 多标签共享 | 两物种共享 |
+| --- | --- | ---: | ---: | ---: | ---: |
+| 线粒体基因组 | 16S-SD | 43 | 14 | 0 | 0 |
+| 线粒体基因组 | COI-SD | 43 | 17 | 0 | 0 |
+| 线粒体基因组 | COI-LD | 43 | 20 | 0 | 0 |
+| MIDORI2 | 16S-SD | 273 | 58 | 5 | 1 |
+| MIDORI2 | COI-SD | 1,538 | 171 | 8 | 3 |
+| MIDORI2 | COI-LD | 1,538 | 358 | 12 | 2 |
 
-[![MiOyster-COI-SD-Mix F1 × R2](publications/matching/09_mix12.png)](publications/matching/09_mix12.png)
+![属内条形码序列一致性](publications/submission/figures/Fig4.png)
 
-**F1 × R3** · [PDF](publications/matching/10_mix13.pdf)
+**图 4.** *Crassostrea* 和 *Magallana* 属内代表性插入序列的两两一致性。每个面板中，每个数据库标签选取一条代表序列。横纵轴顺序一致，所有面板均采用 50%–100% 的色标。记录编号见 Data S1 的 S20。
 
-[![MiOyster-COI-SD-Mix F1 × R3](publications/matching/10_mix13.png)](publications/matching/10_mix13.png)
+## 4 讨论
 
-**F1 × R4** · [PDF](publications/matching/11_mix14.pdf)
+### 4.1 匹配规则影响引物覆盖率
 
-[![MiOyster-COI-SD-Mix F1 × R4](publications/matching/11_mix14.png)](publications/matching/11_mix14.png)
+允许两处错配时，三对引物在完整线粒体基因组上的覆盖率相同，但只有 16S-SD 能完全匹配每条基因组。扩大参考库后还发现，COI 新增的匹配主要来自 *C. virginica*。每条引物最多允许一处错配时，两对 COI 引物均未匹配该标签。因此，预测覆盖率的增幅很大程度上取决于能否检出这一物种中与引物存在错配的模板。
 
-**F1 × R5** · [PDF](publications/matching/12_mix15.pdf)
+末端碱基也会影响对 16S-SD 选择性的判断。取消末端限制后，非目标匹配由 3 条增至一千多条。对于 COI，是否允许 G–T 配对会改变不同组合的选择性排序。仅凭计算结果无法确定哪种规则最能预测环境样品中的富集效果。引物偏好性还可能影响序列数与生物量的关系（Elbrecht and Leese 2015）。
 
-[![MiOyster-COI-SD-Mix F1 × R5](publications/matching/12_mix15.png)](publications/matching/12_mix15.png)
+### 4.2 条形码长度与参考序列取样
 
-</details>
+COI 长片段仅比短片段多覆盖 14 条记录，但在共同匹配记录中区分出的序列种数超过短片段的两倍。长片段的 247 bp 插入序列与短片段的 106 bp 插入序列仅共享 55 个参考位点（表 2），因此差异同时反映条形码长度和位置的影响。
 
-<details>
-<summary><strong>F2 × R1–R5</strong> · 5 张匹配图</summary>
+在 43 条线粒体基因组中，未见插入序列跨标签共享。加入更多登录记录后，即使在 COI 长片段中，也出现了同时标注为 *M. gigas* 和 *M. angulata* 的序列。已有独立研究探讨这两种牡蛎的全基因组分化（Gagnaire et al. 2018）。线粒体读段与两个名称同等匹配时，应保留这种鉴定上的不确定性。
 
-**F2 × R1** · [PDF](publications/matching/13_mix21.pdf)
+4 条非目标记录的 COI 区段与目标记录完全相同。在这一共享区间内改变引物位置，仍无法将这些序列与对应的目标记录区分开来。关联凭证标本的序列有助于判断问题源于鉴定不确定性，还是标记本身的变异有限。
 
-[![MiOyster-COI-SD-Mix F2 × R1](publications/matching/13_mix21.png)](publications/matching/13_mix21.png)
+### 4.3 MiOyster 的区域评估
 
-**F2 × R2** · [PDF](publications/matching/14_mix22.pdf)
+区域评估可以检验 *C. virginica* 的预测覆盖增幅能否转化为当地样品中的实际检出，以及目标属和 *Talonostrea* 共存时，后者的匹配减少能否在实际样品中重现。备选 COI 组合也值得比较。它丢失的 5 条目标记录中，2 条是可评估但有错配的 *M. gigas* 记录，另 3 条缺少可评估区段。
 
-[![MiOyster-COI-SD-Mix F2 × R2](publications/matching/14_mix22.png)](publications/matching/14_mix22.png)
+各标签的取样也不均衡。411 条 *M. gigas* 记录中仅 256 条可用于评估 COI-SD，而 *M. sikamea* 的 716 条记录全部可评估。参考库参与了引物筛选，线粒体基因组参考集也与该库重叠。独立验证仍需使用组成已知的样品。
 
-**F2 × R3** · [PDF](publications/matching/15_mix23.pdf)
+## 5 结论
 
-[![MiOyster-COI-SD-Mix F2 × R3](publications/matching/15_mix23.png)](publications/matching/15_mix23.png)
+MiOyster 包含一个 16S 短片段和两个互有重叠的 COI 区段。16S 引物在完整基因组上的完全匹配率最高，COI 短片段贡献了大多数 COI 匹配，长片段则能区分更多序列变体。三个区段均出现了插入序列共享，部分物种鉴定结果因而存在不确定性。
 
-**F2 × R4** · [PDF](publications/matching/16_mix24.pdf)
+## 数据可用性
 
-[![MiOyster-COI-SD-Mix F2 × R4](publications/matching/16_mix24.png)](publications/matching/16_mix24.png)
+随文提供的 [Data S1](Data_S1/) 包含引物目录、逐条记录的匹配结果及插入序列比较。原始参考集和检索程序见 [MiOyster 旧版仓库](https://github.com/GUIBA-EX/MiOyster/tree/336cafcb35938365902aab130ecfc6c20b3ca30a)。MIDORI2 GB275 数据见 [Zenodo](https://doi.org/10.5281/zenodo.25783633)。
 
-**F2 × R5** · [PDF](publications/matching/17_mix25.pdf)
+## 声明
 
-[![MiOyster-COI-SD-Mix F2 × R5](publications/matching/17_mix25.png)](publications/matching/17_mix25.png)
+**作者贡献**　Fei Xia 构思研究、指导分析并撰写稿件。
 
-</details>
+**经费**　本研究未获得专项经费。
 
-<details>
-<summary><strong>F3 × R1–R5</strong> · 5 张匹配图</summary>
+**利益冲突**　作者声明无利益冲突。
 
-**F3 × R1** · [PDF](publications/matching/18_mix31.pdf)
+**伦理**　本研究使用公开序列记录，未开展新的采样。
 
-[![MiOyster-COI-SD-Mix F3 × R1](publications/matching/18_mix31.png)](publications/matching/18_mix31.png)
+**人工智能辅助**　OpenAI Codex 协助编写分析脚本、核查数据、制作图件及起草稿件。作者对结果解释和最终文本负责。
 
-**F3 × R2** · [PDF](publications/matching/19_mix32.pdf)
+## 参考文献
 
-[![MiOyster-COI-SD-Mix F3 × R2](publications/matching/19_mix32.png)](publications/matching/19_mix32.png)
+Cock PJA, Antao T, Chang JT, Chapman BA, Cox CJ, Dalke A, Friedberg I, Hamelryck T, Kauff F, Wilczynski B, de Hoon MJL (2009) Biopython: freely available Python tools for computational molecular biology and bioinformatics. Bioinformatics 25:1422–1423. <https://doi.org/10.1093/bioinformatics/btp163>
 
-**F3 × R3** · [PDF](publications/matching/20_mix33.pdf)
+Elbrecht V, Leese F (2015) Can DNA-based ecosystem assessments quantify species abundance? Testing primer bias and biomass–sequence relationships with an innovative metabarcoding protocol. PLOS ONE 10:e0130324. <https://doi.org/10.1371/journal.pone.0130324>
 
-[![MiOyster-COI-SD-Mix F3 × R3](publications/matching/20_mix33.png)](publications/matching/20_mix33.png)
+Ficetola GF, Coissac E, Zundel S, Riaz T, Shehzad W, Bessière J, Taberlet P, Pompanon F (2010) An In silico approach for the evaluation of DNA barcodes. BMC Genomics 11:434. <https://doi.org/10.1186/1471-2164-11-434>
 
-**F3 × R4** · [PDF](publications/matching/21_mix34.pdf)
+Gagnaire PA, Lamy JB, Cornette F, Heurtebise S, Dégremont L, Flahauw E, Boudry P, Bierne N, Lapègue S (2018) Analysis of Genome-Wide Differentiation between Native and Introduced Populations of the Cupped Oysters Crassostrea gigas and Crassostrea angulata. Genome Biology and Evolution 10:2518–2534. <https://doi.org/10.1093/gbe/evy194>
 
-[![MiOyster-COI-SD-Mix F3 × R4](publications/matching/21_mix34.png)](publications/matching/21_mix34.png)
+Hsiao ST, Chuang SC, Chen KS, Ho PH, Wu CL, Chen CA (2016) DNA barcoding reveals that the common cupped oyster in Taiwan is the Portuguese oyster Crassostrea angulata (Ostreoida; Ostreidae), not C. gigas. Scientific Reports 6:34057. <https://doi.org/10.1038/srep34057>
 
-**F3 × R5** · [PDF](publications/matching/22_mix35.pdf)
+Katoh K, Standley DM (2013) MAFFT multiple sequence alignment software version 7: improvements in performance and usability. Molecular Biology and Evolution 30:772–780. <https://doi.org/10.1093/molbev/mst010>
 
-[![MiOyster-COI-SD-Mix F3 × R5](publications/matching/22_mix35.png)](publications/matching/22_mix35.png)
+Leray M, Knowlton N, Machida RJ (2022) MIDORI2: A collection of quality controlled, preformatted, and regularly updated reference databases for taxonomic assignment of eukaryotic mitochondrial sequences. Environmental DNA 4:894–907. <https://doi.org/10.1002/edn3.303>
 
-</details>
+Meusnier I, Singer GAC, Landry JF, Hickey DA, Hebert PDN, Hajibabaei M (2008) A universal DNA mini-barcode for biodiversity analysis. BMC Genomics 9:214. <https://doi.org/10.1186/1471-2164-9-214>
 
-<details>
-<summary><strong>F4 × R1–R5</strong> · 5 张匹配图</summary>
+Shi X, Jiang Y, Cao L, Zeng C (2024) Development of environmental DNA metabarcoding primers for marine mollusks and comparison with published primers. BMC Ecology and Evolution 24:73. <https://doi.org/10.1186/s12862-024-02265-8>
 
-**F4 × R1** · [PDF](publications/matching/23_mix41.pdf)
+Untergasser A, Cutcutache I, Koressaar T, Ye J, Faircloth BC, Remm M, Rozen SG (2012) Primer3—new capabilities and interfaces. Nucleic Acids Research 40:e115. <https://doi.org/10.1093/nar/gks596>
 
-[![MiOyster-COI-SD-Mix F4 × R1](publications/matching/23_mix41.png)](publications/matching/23_mix41.png)
+Zhou Z, Qiu H, Chen Y, Qiu J, Zhang Y, Zhang J (2025) Species identity and spatial patterns of common oysters at oyster reefs of Guangdong, China. Frontiers in Marine Science 12:1602823. <https://doi.org/10.3389/fmars.2025.1602823>
 
-**F4 × R2** · [PDF](publications/matching/24_mix42.pdf)
+## 逐对匹配图
 
-[![MiOyster-COI-SD-Mix F4 × R2](publications/matching/24_mix42.png)](publications/matching/24_mix42.png)
+上半部分展示各目标标签的代表性结合位点，下半部分展示非目标匹配。圆点表示与引物相容的碱基，橙色字母表示错配，浅青色标出 3′ 末端三位。两端均按引物自身的 5′→3′ 方向显示。 [S13](Data_S1/S13_binding_sites.tsv)
 
-**F4 × R3** · [PDF](publications/matching/25_mix43.pdf)
+### 16S-SD
 
-[![MiOyster-COI-SD-Mix F4 × R3](publications/matching/25_mix43.png)](publications/matching/25_mix43.png)
+[![16S-SD_F / 16S-SD_R](publications/submission/figures/16S-SD.png)](publications/submission/figures/16S-SD.pdf)
 
-**F4 × R4** · [PDF](publications/matching/26_mix44.pdf)
+### COI-SD
 
-[![MiOyster-COI-SD-Mix F4 × R4](publications/matching/26_mix44.png)](publications/matching/26_mix44.png)
+[![COI-SD_F / COI-SD_R](publications/submission/figures/COI-SD.png)](publications/submission/figures/COI-SD.pdf)
 
-**F4 × R5** · [PDF](publications/matching/27_mix45.pdf)
+### COI-LD
 
-[![MiOyster-COI-SD-Mix F4 × R5](publications/matching/27_mix45.png)](publications/matching/27_mix45.png)
+[![COI-LD_F / COI-LD_R](publications/submission/figures/COI-LD.png)](publications/submission/figures/COI-LD.pdf)
 
-</details>
+## 项目资源
 
-<details>
-<summary><strong>F5 × R1–R5</strong> · 5 张匹配图</summary>
+[稿件与复现说明](publications/submission/README.md) · [补充材料 Word](publications/submission/Supplementary.docx) · [补充材料源文件](publications/submission/Supplementary.md) · [图件](publications/submission/figures/) · [脚本](publications/submission/source/)
 
-**F5 × R1** · [PDF](publications/matching/28_mix51.pdf)
+[坐标与片段长度](Data_S1/sequences/primer_pairs.csv) · [引物参数](Data_S1/sequences/oligos.csv) · [筛选代号及对照组](Data_S1/sequences/name_crosswalk.tsv)
 
-[![MiOyster-COI-SD-Mix F5 × R1](publications/matching/28_mix51.png)](publications/matching/28_mix51.png)
-
-**F5 × R2** · [PDF](publications/matching/29_mix52.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R2](publications/matching/29_mix52.png)](publications/matching/29_mix52.png)
-
-**F5 × R3** · [PDF](publications/matching/30_mix53.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R3](publications/matching/30_mix53.png)](publications/matching/30_mix53.png)
-
-**F5 × R4** · [PDF](publications/matching/31_mix54.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R4](publications/matching/31_mix54.png)](publications/matching/31_mix54.png)
-
-**F5 × R5** · [PDF](publications/matching/32_mix55.pdf)
-
-[![MiOyster-COI-SD-Mix F5 × R5](publications/matching/32_mix55.png)](publications/matching/32_mix55.png)
-
-</details>
-
-[返回方案对照表](#如何选择)
+原有的 `sequences/`、`markers/` 和离线 HTML 报告属于 [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)。本版序列和结果均见 [Data S1](Data_S1/)。

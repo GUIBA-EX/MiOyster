@@ -1,5 +1,9 @@
 # MiOyster project files
 
+**Current version** · [Primers](Data_S1/sequences/) · [Preprint and figures](publications/submission/) · [Data S1](Data_S1/)
+
+## Archived v1 files
+
 [English overview](README.md) · [中文说明](README.zh-CN.md)
 
 The [English preprint and supporting files](publications/README.md) include the [article](publications/MiOyster_preprint.pdf), [supplement](publications/Supplementary.pdf), [individual matching plates](publications/matching/README.md), [downloadable tables](publications/tables/) and [reproducible figure scripts](publications/source/).

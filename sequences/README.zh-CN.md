@@ -1,4 +1,6 @@
-# MiOyster 16S 与 COI 引物总表
+# MiOyster 16S 与 COI 引物总表（旧版 v1）
+
+当前版本请见 [Data S1](../Data_S1/sequences/)。部分同名引物序列已变更。
 
 按 [MiCucumber](https://github.com/GUIBA-EX/MiCucumber/blob/main/sequences/all_testing_primers.csv) 的长度档和 [MiPhyllo](https://github.com/GUIBA-EX/MiPhyllo) 的标记与方向分隔方式，统一使用 `MiOyster-标记-长度档[D]_方向`。例如 `MiOyster-16S-SD_F`。XS、S 和 L 依次为超短、短和长片段，D 表示简并方案，F 和 R 表示正向与反向。SD-Mix 是同一短窗口的混合方案。上述长度档用于本项目内的相对分组。
 

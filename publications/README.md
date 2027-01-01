@@ -1,4 +1,8 @@
-# MiOyster preprint
+# MiOyster publications
+
+**Current preprint** · [Article and supporting information](submission/README.md) · [Data S1](../Data_S1/)
+
+## Archived v1 preprint
 
 **MiOyster: in silico evaluation of 16S and COI primers for cupped oyster eDNA metabarcoding**
 
