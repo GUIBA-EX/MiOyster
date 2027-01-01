@@ -5,7 +5,7 @@ import re
 def arr(seq):
     return ArrayObject([F(x) for x in seq])
 Path('vector').mkdir(exist_ok=True)
-for name,images in [('MiOyster_v2',{4:'Fig1',5:'Fig2',6:'Fig3',8:'Fig4'}),('Supplementary',{5:'FigS1'})]:
+for name,images in [('MiOyster_v2',{4:'Fig1',5:'Fig2',6:'Fig3',8:'Fig4',9:'Fig5'}),('Supplementary',{5:'FigS1',8:'FigS2'})]:
     doc=PdfWriter(clone_from='docs/'+name+'.pdf')
     sources=[]
     for num,img in images.items():

@@ -2,7 +2,7 @@
 
 **Current version** · [Primers](Data_S1/sequences/) · [Preprint and figures](publications/submission/) · [Data S1](Data_S1/)
 
-The current release (v2.1) adds 16S-S. [Version 2](https://github.com/GUIBA-EX/MiOyster/tree/v2) preserves the three-pair catalogue, preprint and supporting files.
+Version 2.2 adds the external primer comparison. [Version 2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1) introduced 16S-S. [Version 2](https://github.com/GUIBA-EX/MiOyster/tree/v2) preserves the three-pair catalogue, preprint and supporting files.
 
 ## Archived v1 files
 

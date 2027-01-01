@@ -70,7 +70,7 @@ def build(stem,supp):
     assert len(imgs)==len(d.inline_shapes)
     for i,sh in enumerate(d.inline_shapes):
         w,h=Image.open(imgs[i]).size
-        wd=([269] if supp else [259,259,174,269])[i]
+        wd=([269,174] if supp else [259,259,174,269,174])[i]
         sh.height=Mm(wd*h/w)
         sh.width=Mm(wd)
     refs=False
@@ -95,7 +95,7 @@ def build(stem,supp):
                 p.text=t
             typ(p,[0,16,13,11.5][lv],1.06,0 if lv==1 else 7,7 if lv==1 else 4,True,False)
             f.keep_together=f.keep_with_next=True
-            if supp and lv==2 and not t.startswith(('S1 ','S5 ')): f.page_break_before=True
+            if supp and lv==2 and not t.startswith(('S1 ','S5 ','S6 ')): f.page_break_before=True
             if t=='References':refs=True
             if t=='4 Discussion':discussion=True
             if t=='Data availability':discussion=False
@@ -123,7 +123,7 @@ def build(stem,supp):
             else:typ(p,11.15,1.18,0,6)
         if not supp and t.startswith(('Table 1.', '2 Materials and methods','3.2 Non-target','Data availability')):f.page_break_before=True
         if t.startswith(('Fig. 1.', 'Fig. 2.', 'Fig. 4.', 'Fig. S1.')):typ(p,12.25,1.075,3,0)
-    widths=[[14,17,12,57,62,12],[23,30,62,59],[36,30,34,34,40],[31,21,23,33,35,31]] if not supp else [[24,15,60,19,32,24],[24,28,31,29,34,28],[44,24,19,23,40,24],[29,31,37,35,42],[45,32,42,55],[30,24,28,29,29,34]]
+    widths=[[14,17,12,57,62,12],[23,30,62,59],[36,30,34,34,40],[31,21,23,33,35,31]] if not supp else [[24,15,60,19,32,24],[24,28,31,29,34,28],[44,24,19,23,40,24],[29,31,37,35,42],[45,32,42,55],[30,24,28,29,29,34],[33,13,21,21,21,20,21,24],[33,24,25,25,20,24,23],[34,14,21,21,21,21,21,21]]
     assert len(d.tables)==len(widths)
     for k,tbl in enumerate(d.tables):
         tbl.autofit=False
@@ -144,12 +144,12 @@ def build(stem,supp):
             for j,c in enumerate(row.cells):
                 c.width=Mm(widths[k][j])
                 c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
-                if not supp and ((k==0 and ii in (5,7,9)) or (k==1 and ii in (3,5,7)) or (k==3 and ii==5)):
+                if (supp and k in (6,7) and ii==6) or not supp and ((k==0 and ii in (5,7,9)) or (k==1 and ii in (3,5,7)) or (k==3 and ii==5)):
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'top',val='single',sz=4,color='999999')
                 if ii==0:
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'bottom',val='single',sz=4,color='444444')
                 for p in c.paragraphs:
-                    typ(p,(9.25 if k==0 and supp else (10 if not supp and k<2 else 9.55)),1.,0,0,ii==0)
+                    typ(p,(9.0 if supp and k>=6 else 9.25 if k==0 and supp else (10 if not supp and k<2 else 9.55)),1.,0,0,ii==0)
                     p.alignment=A.LEFT if j==0 or (supp and (k,j) in [(0,2)]) or (not supp and (k,j) in [(0,3),(0,4),(1,2),(1,3)]) else A.CENTER
                     if ii and ((not supp and (k,j) in ((0,3),(0,4),(1,2))) or (supp and (k,j)==(0,2))):
                         for run in p.runs:
@@ -181,7 +181,7 @@ def build(stem,supp):
                 p.text='ABSTRACT'
                 typ(p,11.5,1.0,8,5,True)
                 rule(p,'top')
-            elif t[0].isdigit() or re.match(r'^S[1-6] ',t):
+            elif t[0].isdigit() or re.match(r'^S[1-8] ',t):
                 a,b=t.split(' ',1)
                 p.text=a+'  |  '+b
                 if not supp:typ(p,13 if st=='Heading 2' else 11.25,1.02,6,4,True)
@@ -205,7 +205,7 @@ def build(stem,supp):
             rule(p)
         if (supp and i<3) or not t.strip():continue
         if not supp and i>next(j for j,q in enumerate(ps) if q.text=='References'):
-            typ(p,9.75,1.095,0,6)
+            typ(p,9.35,1.045,0,4)
             pf.left_indent=Mm(3)
             pf.first_line_indent=Mm(-3)
             continue
@@ -254,7 +254,8 @@ def build(stem,supp):
         section_end(p,1,True)
     if supp:
         section_end(before('S5 Coverage'),first=True)
-        section_end(None,large=True)
+        section_end(before('S6 Comparison'),large=True)
+        section_end(None)
         for prefix in ['S5 Coverage']:typ(at(prefix),16,1.05,2,8,True,False)
     else:
         for p in ps:p.paragraph_format.page_break_before=False
@@ -280,6 +281,8 @@ def build(stem,supp):
         section_end(before('Table 4.'),2,True)
         section_end(below(d.tables[3]),1,True)
         section_end(at('Fig. 4.'),large=True)
+        section_end(before('Fig. 5.',2),2)
+        section_end(at('Fig. 5.'),1,True)
         section_end(before('Data availability'),2)
         end_balance(at('Data availability'))
         section_end(at('References'))

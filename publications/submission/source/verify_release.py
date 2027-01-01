@@ -6,7 +6,7 @@ seqs=list(csv.DictReader(open(seq/'oligos.csv')))
 primers=list(csv.DictReader(open(seq/'primer_pairs.csv')))
 aliases_rows=list(read(seq/'name_crosswalk.tsv'))
 assert len(aliases_rows)==11
-for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8],10),('Supplementary',6,[5],5)]:
+for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8,9],11),('Supplementary',9,[5,8],8)]:
  d=Document(base/(stem+'.docx'));assert len(d.tables)==nt and len(d.inline_shapes)==len(figs)
  text=(base/(stem+'.md')).read_text()
  word='\n'.join(p.text for p in d.paragraphs)+'\n'+'\n'.join(c.text for t in d.tables for r in t.rows for c in r.cells)
@@ -41,7 +41,7 @@ assert 'v2' not in title and title in (base/'Supplementary.md').read_text()
 for stem in ['MiOyster_v2','Supplementary']:
  assert title in Document(base/(stem+'.docx')).core_properties.title
  assert title in PdfReader(base/(stem+'.pdf')).metadata.title
-assert 'Fig. S2' not in (base/'MiOyster_v2.md').read_text()+(base/'Supplementary.md').read_text()
+assert all('Fig. S2' in (base/f).read_text() for f in ['MiOyster_v2.md','Supplementary.md'])
 data=list(read(out/'S21_mitogenomes.tsv'))
 assert len(set(r['accession'] for r in data))==len(data)==43
 assert len(set(r['label'] for r in data))==11
@@ -55,10 +55,10 @@ pan=list(read(out/'S19_windows.tsv'))
 for k,n,h,w in [('16S',274,35,201),('COI',1558,34,391)]:
  rows=[r for r in pan if r['marker']==k]
  assert len(rows)==n and sum(int(r['displayed']) for r in rows)==h and all(len(r['projection'])==w for r in rows)
-for a,n in [('MiOyster_v2',4),('Supplementary',1)]:
+for a,n in [('MiOyster_v2',5),('Supplementary',2)]:
  d=(base/(a+'.md')).read_text()
  figures=re.findall(r'!\[.*?\]\(figures/(Fig\w+).png\)',d)
- assert figures==(['FigS1'] if n==1 else ['Fig1','Fig2','Fig3','Fig4'])
+ assert figures==(['FigS1','FigS2'] if n==2 else ['Fig1','Fig2','Fig3','Fig4','Fig5'])
 print('Titles, window and insert panels and figure numbering passed.')
 
 # Check MiCucumber-style IDs across the manuscript and both download formats.

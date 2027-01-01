@@ -128,3 +128,77 @@ For each marker we plotted at most two records per target label. We prioritised 
 ![Label-level coverage](figures/FigS1.png)
 
 **Fig. S1.** Fraction of evaluable records matched within each reference label under exact matching (A), up to one mismatch (B) and up to two mismatches (C) per primer. Each n gives the denominator for the pair to its right. Values are percentages. Dashes indicate absence from the COI panel.
+
+## S6 Comparison with external barcode primers
+
+We transcribed the oyster pair in Table 2 of Gense et al. (2021), the three pairs in Table 5 of the Noosa project report (McDougall and Walker 2021) and the four new 16S and COI pairs in Table 1 of Shi et al. (2024). Gense-Oys is our shorthand for the oyster row. We excluded adapters and retained the published IUPAC codes, including degeneracies above the MiOyster design limit. The external pairs are separate from the MiOyster FASTA.
+
+**Table S7.** Target records matched across the full libraries. Product lengths are nominal or reference lengths. All 309 target records for 16S and 2,388 for COI were searched, including partial records. WC1 and WC2 are cumulative counts. The final columns count target labels, distinct inserts and inserts shared among labels under WC2. Counts depend on the number of matched records.
+
+| Pair | bp | Exact | WC1 | WC2 | Labels | Inserts | Shared |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 16S-S | 148 | 193 | 273 | 273 | 18 | 58 | 5 |
+| 16S-SD | 143 | 270 | 273 | 273 | 18 | 58 | 5 |
+| Gense-Oys | 150 | 274 | 276 | 276 | 17 | 32 | 3 |
+| Ostreid_16S | 317 | 177 | 242 | 242 | 16 | 66 | 3 |
+| Moll16S | 228 | 0 | 0 | 0 | 0 | 0 | 0 |
+| COI-SD | 143 | 1,281 | 1,837 | 2,210 | 17 | 220 | 10 |
+| COI-LD | 284 | 323 | 1,165 | 1,552 | 17 | 360 | 12 |
+| COI_oys | 356 | 0 | 0 | 109 | 5 | 64 | 1 |
+| COI_sacc | 356 | 0 | 1 | 1 | 1 | 1 | 0 |
+| MollCOI154 | 154 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MollCOI253 | 253 | 0 | 0 | 0 | 0 | 0 | 0 |
+| MollCOI255 | 255 | 0 | 0 | 0 | 0 | 0 | 0 |
+
+**Table S8.** Non-target records in the full marker libraries. The first three columns partition WC2 hits. Other oysters exclude the focal genera and *Talonostrea*. GT2 allows G–T pairing and Free removes only the terminal constraint. Both changes are relative to WC2.
+
+| Pair | Talonostrea | Other oysters | Other families | WC2 | GT2 | Free |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 16S-S | 0 | 2 | 1 | 3 | 41 | 396 |
+| 16S-SD | 0 | 2 | 1 | 3 | 49 | 1,156 |
+| Gense-Oys | 57 | 1,098 | 73 | 1,228 | 4,830 | 1,383 |
+| Ostreid_16S | 57 | 1,010 | 0 | 1,067 | 1,071 | 1,067 |
+| Moll16S | 0 | 0 | 576 | 576 | 619 | 596 |
+| COI-SD | 1 | 4 | 0 | 5 | 20 | 6 |
+| COI-LD | 1 | 3 | 0 | 4 | 362 | 17 |
+| COI_oys | 0 | 47 | 35,854 | 35,901 | 103,778 | 38,421 |
+| COI_sacc | 0 | 46 | 5,978 | 6,024 | 53,560 | 6,989 |
+| MollCOI154 | 0 | 0 | 2,900 | 2,900 | 258,662 | 14,090 |
+| MollCOI253 | 0 | 0 | 126 | 126 | 4,601 | 671 |
+| MollCOI255 | 0 | 0 | 97 | 97 | 976 | 22,396 |
+
+The target list was constant across all pairs. A non-target match can fall within the original scope of a broad assay. For example, 573 of the 576 Moll16S matches were assigned to Pectinidae. These counts do not estimate read proportions or assay performance in the original applications.
+
+## S7 Matched panels and diagnostic assays
+
+### Common reference panels
+
+We used the same 43 complete target mitogenomes for all twelve barcode pairs (Data S1, S26). For comparisons within MIDORI2 we restricted the target panel to records with all four oyster windows mapped using the projection criteria in S2. A hit alone did not establish eligibility. The 16S windows on NC_001276.1 were 17,547–17,694 (16S-S), 17,550–17,692 (16S-SD), 17,420–17,565 (Gense-Oys) and 17,392–17,708 (Ostreid_16S). The COI windows on KJ855241.1 were 370–512 (COI-SD), 178–461 (COI-LD) and 445–800 for both Noosa pairs. The latter coordinates describe the homologous interval, irrespective of primer mismatches.
+
+The intersections contained 248 and 57 records, respectively. Exact matches in the order above were 173, 246, 247 and 177 for 16S and 26, 13, 0 and 0 for COI. We did not assign windows to the four broad mollusc assays. We report their full-library counts and mitogenome matches. For any pair, an unmatched partial record may lack the required sequence.
+
+### Species-specific PCR
+
+Wang and Guo (2008) used product lengths to identify five oyster species. We evaluated the five inner COI reverse primers individually with LCO1490 (Folmer et al. 1994). Wang and Guo cite Folmer for the outer primers but do not print the forward sequence in Table 2. LCO1490 is therefore an explicit assumption. We retained the intentional substitutions at the penultimate position in four primers, omitting the alternative bases in parentheses. We extended the upper product limit from 450 to 600 bp for this separate screen to include the 546-bp product. Nuclear 28S lies outside the mitochondrial libraries.
+
+**Table S9.** Separate diagnostic sensitivity check. T counts matches to the entire cupped oyster target list and B counts matches to the defined background. Neither count measures identification of the intended species.
+
+| Reverse ID | bp | T WC2 | T GT2 | T Free | B WC2 | B GT2 | B Free |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| COCar183r | 183 | 0 | 0 | 0 | 0 | 0 | 0 |
+| COCan222r | 222 | 0 | 0 | 1 | 0 | 32 | 3 |
+| COCgi269r | 269 | 0 | 0 | 4 | 0 | 0 | 1 |
+| COChk387r | 387 | 0 | 0 | 0 | 0 | 9 | 0 |
+| COCsi546r | 546 | 0 | 0 | 1 | 0 | 0 | 0 |
+
+The terminal rule conflicts with the deliberate mismatches in these primers. Removing it recovered six target record–pair matches. This comparison omits multiplex competition and product-size discrimination. Zero WC2 matches do not contradict the published species identifications.
+
+### Data and checks
+
+S23 identifies every pair and source. S24–S30 contain the summaries, individual records and mapped intervals. Repeating the search for the four MiOyster pairs reproduced the previous target states and non-target counts. S27 retains records matched under any of the five rules. S25 also includes all target records without a match.
+
+## S8 Reference labels in the full libraries
+
+![Target matches by label for MiOyster and external primers](figures/FigS2.png)
+
+**Fig. S2.** Numbers of target records matched under WC2 by 16S (A) and COI (B) primers. Colour gives the fraction of all records under that label, including fragments. The n column includes records lacking one or both sites. Fig. S1 instead uses pair-specific evaluable records. Bold primer names identify MiOyster. Source data are in S28.

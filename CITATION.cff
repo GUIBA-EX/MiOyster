@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "Please cite the MiOyster repository and identify the commit used in your analysis."
 title: "MiOyster, a set of mitochondrial PCR primers for metabarcoding environmental DNA from cupped oysters"
-version: "2.1"
+version: "2.2"
 authors:
   - family-names: Xia
     given-names: Fei
