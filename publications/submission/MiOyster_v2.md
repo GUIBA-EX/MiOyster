@@ -1,4 +1,4 @@
-# MiOyster, a set of mitochondrial PCR primers for metabarcoding environmental DNA from cupped oysters
+# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters: in silico matches to over 99% of evaluable target records
 
 **Fei Xia**
 
@@ -8,7 +8,7 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 ## Abstract
 
-Environmental DNA surveys of cupped oysters must distinguish closely related species while limiting amplification of other bivalves. We compared four MiOyster primer pairs with eight published or publicly reported pairs targeting mitochondrial 16S or cytochrome c oxidase subunit I (COI). With up to two mismatches per primer and exact matching at the last three bases, all four MiOyster pairs matched all 43 complete target mitogenomes. Both MiOyster 16S pairs matched all 248 MIDORI2 records spanning four oyster primer windows. A seafood identification pair matched 247 of these records and 1,228 non-target records across the library, compared with three non-targets for each MiOyster pair. The degenerate 16S pair matched 246 of the 248 targets exactly and the non-degenerate pair matched 173. Both MiOyster COI pairs matched all 57 records spanning the four oyster COI windows. Across 1,538 records matched by both, the long insert yielded 358 distinct sequences and the short insert 171. Both regions contained barcodes shared by *Magallana gigas* and *M. angulata*. The comparisons identify candidates for field testing and show where species assignments remain ambiguous.
+We developed MiOyster, a set of four PCR primer pairs for metabarcoding environmental DNA from cupped oysters. Two pairs target a 105-bp region of the mitochondrial 16S rRNA gene and two target 106-bp and 247-bp regions of the cytochrome c oxidase subunit I (COI) gene. We compared MiOyster with eight published or publicly reported primer pairs using 43 complete oyster mitogenomes and the MIDORI2 reference database. In silico, all four pairs matched all 43 mitogenomes when we allowed up to two mismatches per primer and required an exact match at the last three bases of each 3′ end. Each 16S pair matched 273 of 274 evaluable target records in MIDORI2. The short and long COI pairs matched 2,210 of 2,226 and 1,552 of 1,561 evaluable records, respectively. Each pair matched only three to five non-target records across its marker library. Among 1,538 records matched by both COI pairs, the longer region yielded 358 distinct sequences compared with 171 for the shorter region. Both regions contained sequences shared by *Magallana gigas* and *M. angulata*. These results support field testing of MiOyster for cupped oyster surveys, although shared barcodes limit species identification.
 
 **Keywords** Environmental DNA · Ostreidae · *Crassostrea* · *Magallana* · primer specificity · barcode sharing
 

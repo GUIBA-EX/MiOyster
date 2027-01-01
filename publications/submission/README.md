@@ -1,4 +1,4 @@
-# MiOyster, a set of mitochondrial PCR primers for metabarcoding environmental DNA from cupped oysters
+# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters: in silico matches to over 99% of evaluable target records
 
 **Fei Xia**, The University of Tokyo, Japan
 

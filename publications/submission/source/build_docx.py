@@ -194,9 +194,9 @@ def build(stem,supp):
                 p.text=a+'  |  '+b
                 if not supp:typ(p,13 if st=='Heading 2' else 11.25,1.02,6,4,True)
             elif i==0 and not supp:
-                p.text=t.replace(' for metabarcoding', ' for\nmetabarcoding')
+                p.text=t.replace(" environmental DNA", "\nenvironmental DNA").replace(" matches to over", "\nmatches to over")
                 elem(p._p.get_or_add_pPr(),'suppressAutoHyphens',val='1')
-                typ(p,19,1.02,0,8,True)
+                typ(p,17,1.0,0,6,True)
             continue
         if p._p.xpath('.//w:drawing'):continue
         if not supp and i in (1,2,3):
@@ -211,6 +211,9 @@ def build(stem,supp):
         if not supp and i==5:
             typ(p,10.45,1.055,0,7)
             rule(p)
+        if supp and i==1:
+            elem(p._p.get_or_add_pPr(),'suppressAutoHyphens',val='1')
+            pf.right_indent=Mm(0)
         if (supp and i<3) or not t.strip():continue
         if not supp and i>next(j for j,q in enumerate(ps) if q.text=='References'):
             typ(p,9.35,1.045,0,4)
