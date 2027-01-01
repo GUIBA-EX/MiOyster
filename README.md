@@ -8,11 +8,11 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 *Correspondence* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [Source](publications/submission/MiOyster_v2.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite](publications/submission/MiOyster_v2.bib)
+**Preprint** · [PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [Source](publications/submission/MiOyster_v2.md) · [Supporting Information](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [Cite](publications/submission/MiOyster_v2.bib)
 
 **Primers** · [Pairs and lengths](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-S](Data_S1/sequences/16S-S.fasta) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-> **Version 2.2** · [Compare 12 primer pairs](#34-comparison-with-published-and-publicly-reported-primers) · [Benchmark data](Data_S1/S24_benchmark.tsv) · [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1) · [v2](https://github.com/GUIBA-EX/MiOyster/tree/v2) · [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)
+> **Version 2.2** · [Compare 12 primer pairs](#34-comparison-with-published-and-publicly-reported-primers) · [Benchmark data](Data_S1/S24_benchmark.tsv) · [Files and methods](publications/submission/README.md)
 >
 > Predictions only. The four MiOyster pairs are unchanged from v2.1. Some v1 IDs refer to different sequences.
 
@@ -323,4 +323,6 @@ Each target row shows a representative binding pattern for one label. The lower 
 
 [Coordinates and lengths](Data_S1/sequences/primer_pairs.csv) · [Oligonucleotides](Data_S1/sequences/oligos.csv) · [Search codes and comparators](Data_S1/sequences/name_crosswalk.tsv)
 
-The original files in `sequences/`, `markers/` and the offline HTML reports belong to [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1). Use [Data S1](Data_S1/) for the current sequences and results.
+**Earlier versions** · [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1) · [v2](https://github.com/GUIBA-EX/MiOyster/tree/v2) · [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)
+
+The [full v2.2 archive](https://github.com/GUIBA-EX/MiOyster/tree/v2.2) includes the earlier reports, intermediate files and TIFF exports. The [current catalogue](Data_S1/sequences/) contains the four final pairs.

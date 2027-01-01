@@ -1,4 +1,4 @@
-from assemble import *
+from mioyster_data import *
 from reportlab.pdfgen.canvas import Canvas
 from reportlab.pdfbase import pdfmetrics as pm
 from reportlab.pdfbase.ttfonts import TTFont

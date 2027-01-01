@@ -1,5 +1,5 @@
 """Summarise completed GB275 scans. Count a record once per pair and rule."""
-from assemble import read,write,out,Path,Counter,defaultdict
+from mioyster_data import read,write,out,Path,Counter,defaultdict
 import csv,sys,gzip,re,io
 tmp=Path(sys.argv[1])
 tests={r['assay']:r for r in read(out/'S23_benchmark_primers.tsv')}

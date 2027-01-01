@@ -8,11 +8,11 @@
 
 *通讯作者* [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
-[PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [稿件源文件](publications/submission/MiOyster_v2.md) · [补充材料](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [引用](publications/submission/MiOyster_v2.bib)
+**预印本** · [PDF](publications/submission/MiOyster_v2.pdf) · [Word](publications/submission/MiOyster_v2.docx) · [稿件源文件](publications/submission/MiOyster_v2.md) · [补充材料](publications/submission/Supplementary.pdf) · [Data S1](Data_S1/) · [引用](publications/submission/MiOyster_v2.bib)
 
 **引物** · [引物对及片段长度](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-S](Data_S1/sequences/16S-S.fasta) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-> **版本 2.2** · [十二对引物横向比较](#34-与已发表及公开报告引物的比较) · [比较数据](Data_S1/S24_benchmark.tsv) · [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1) · [v2](https://github.com/GUIBA-EX/MiOyster/tree/v2) · [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)
+> **版本 2.2** · [十二对引物横向比较](#34-与已发表及公开报告引物的比较) · [比较数据](Data_S1/S24_benchmark.tsv) · [文件与复现说明](publications/submission/README.md)
 >
 > 全文结果为计算预测。四对 MiOyster 引物与 v2.1 相同，v1 中部分同名引物序列不同。
 
@@ -323,4 +323,6 @@ Zhou Z, Qiu H, Chen Y, Qiu J, Zhang Y, Zhang J (2025) Species identity and spati
 
 [坐标与片段长度](Data_S1/sequences/primer_pairs.csv) · [引物参数](Data_S1/sequences/oligos.csv) · [筛选代号及对照组](Data_S1/sequences/name_crosswalk.tsv)
 
-原有的 `sequences/`、`markers/` 和离线 HTML 报告属于 [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)。本版序列和结果均见 [Data S1](Data_S1/)。
+**早期版本** · [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1) · [v2](https://github.com/GUIBA-EX/MiOyster/tree/v2) · [v1](https://github.com/GUIBA-EX/MiOyster/tree/v1)
+
+早期报告、中间文件和 TIFF 图件保存在 [v2.2 完整存档](https://github.com/GUIBA-EX/MiOyster/tree/v2.2)。四对最终版引物见[当前引物目录](Data_S1/sequences/)。

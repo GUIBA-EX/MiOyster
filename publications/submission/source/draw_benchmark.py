@@ -1,5 +1,5 @@
 """Manuscript comparison charts, drawn directly from the supplementary data."""
-from assemble import base,out,read,Counter,defaultdict
+from mioyster_data import base,out,read,Counter,defaultdict
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt

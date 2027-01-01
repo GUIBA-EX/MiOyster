@@ -1,4 +1,4 @@
-from assemble import *
+from mioyster_data import *
 from docx import Document
 import subprocess, re
 from pypdf import PdfReader
@@ -73,7 +73,7 @@ for stem, prefix in [('all_testing_primers',''), ('MiOyster_S-L','MiOyster-')]:
     assert read_fasta(seq/(stem+'.fasta')) == ids
     with open(seq/(stem+'.csv')) as f:
         assert [(row['id'],row['sequence_5to3']) for row in csv.DictReader(f)] == ids
-assert read_fasta(seq/'primers.fasta') == list(expected.items())
+assert read_fasta(seq/'all_testing_primers.fasta') == list(expected.items())
 assert sum((read_fasta(seq/(k+'.fasta')) for k in main.values()),[]) == list(expected.items())
 table = Document(base/'MiOyster_v2.docx').tables[1]
 assert [(r.cells[1].text,r.cells[2].text) for r in table.rows[1:]] == list(expected.items())

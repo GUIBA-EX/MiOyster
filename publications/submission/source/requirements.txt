@@ -1,0 +1,7 @@
+biopython==1.87
+matplotlib
+numpy
+Pillow
+pypdf>=6,<7
+python-docx
+reportlab

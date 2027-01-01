@@ -1,5 +1,5 @@
 """Independent table checks from the distributed record files. No raw library required."""
-from assemble import read,out,Counter,defaultdict
+from mioyster_data import read,out,Counter,defaultdict
 stats={r['assay']:r for r in read(out/'S24_benchmark.tsv')}
 definitions={r['assay']:r for r in read(out/'S23_benchmark_primers.tsv')}
 assert set(definitions)==set(stats) and len(stats)==17

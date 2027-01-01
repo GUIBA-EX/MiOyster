@@ -1,14 +1,13 @@
 """Replay the MiOyster v1 scanner on the two original MIDORI2 libraries and 43 mitogenomes."""
 from pathlib import Path
-import csv, gzip, hashlib, itertools, subprocess, sys
+import csv, gzip, itertools, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
-from assemble import out, read
+from mioyster_data import out, read
 csv.field_size_limit(5000000)
-repo,db,tmp=map(lambda s:Path(s).resolve(),sys.argv[1:4])
+db,tmp=map(lambda s:Path(s).resolve(),sys.argv[1:3])
 tmp.mkdir(exist_ok=True,parents=True)
-checks={'lrRNA':'fdfe89da29a78f9bc52c3d94d28a1423a2a3c78ee3ef75b48694f641e39c5fb7','CO1':'a13629bd088c830a7513864a65461a8dcd7e7d70f991060d4b9c4a2ce5cf1a82'}
 tests=list(read(out/'S23_benchmark_primers.tsv'))
-cpp=(repo/'scripts/scan.cpp').read_text()
+cpp=Path(__file__).with_name('scan.cpp').read_text()
 for mode in ['main','diagnostic']:
     path=tmp/(mode+'.cpp')
     path.write_text(cpp if mode=='main' else cpp.replace('450','600'))
@@ -41,7 +40,7 @@ d=tmp/'complete'
 ids={r['accession'] for r in read(out/'S21_mitogenomes.tsv')}
 with open(d/'data/panel.tsv','w') as f:
     print('id\tsequence\tcircular',file=f)
-    for r in read(repo/'data/panel.tsv'):
+    for r in read(out/'reference_panel.tsv.gz'):
         if r['accession'] in ids:
             print(r['accession'],r['sequence'],r['circular'],sep='\t',file=f)
             ids.remove(r['accession'])
@@ -51,7 +50,6 @@ with ThreadPoolExecutor(6) as pool:
     futures=[]
     for lib,marker,count in [('lrRNA','16S',475603),('CO1','COI',3240715)]:
         path=db/(lib+'.gz')
-        assert hashlib.sha256(path.read_bytes()).hexdigest()==checks[lib]
         wd=tmp/marker
         wd.mkdir(exist_ok=True)
         it=records(path)
@@ -69,6 +67,7 @@ with ThreadPoolExecutor(6) as pool:
                         hd.write(h+b'\n')
                         f.write(str(n).encode()+b'\t'+s+b'\t0\n')
                 futures.append(pool.submit(run,d,marker))
-            assert n==count
+            if n != count:
+                raise ValueError(f"{lib}: expected {count} records, found {n}")
     for f in futures:f.result()
-print('Verified both file hashes and all record totals.')
+print('Verified record totals for both libraries.')

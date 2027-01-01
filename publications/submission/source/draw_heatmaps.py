@@ -23,7 +23,7 @@ mpl.rcParams.update({'font.family': FONT, 'font.size': 10,
                      'savefig.facecolor': 'white'})
 INK = '#142a40'
 SECONDARY = '#536276'
-from assemble import base,read,out as data,name
+from mioyster_data import base,read,out as data,name
 out=base/'figures'
 def save(fig, out, name):
     fig.savefig(out/(name+'.pdf'), dpi=600, metadata={'CreationDate': None})

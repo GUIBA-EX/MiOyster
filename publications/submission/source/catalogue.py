@@ -1,7 +1,6 @@
 """Export the selected MiOyster primers with MiCucumber-style identifiers."""
-from assemble import out, seq, read, write
+from mioyster_data import seq, read, write
 import csv
-import shutil
 
 def fasta(stem, rows):
     (seq / (stem + '.fasta')).write_text(''.join(
@@ -32,5 +31,3 @@ codes = {r['assay']:r['archive'] for r in read(seq / 'name_crosswalk.tsv')}
 write(seq / 'identifier_history.tsv', [dict(id=r['id'], project_id='MiOyster-'+r['id'],
       previous_draft_id=('MiOyster-16S-A5_'+r['direction'] if r['assay']=='S' else 'MiOyster-v2-'+r['id']), search_pair=codes[r['id'].split('_')[0]])
       for r in oligos])
-if seq != out / 'sequences':
-    shutil.copytree(seq, out / 'sequences', dirs_exist_ok=True)

@@ -1,6 +1,6 @@
-from assemble import *
+from mioyster_data import *
 ps={r['assay']:r for r in csv.DictReader(open(seq/'primer_pairs.csv'))}
-fasta=(seq/'primers.fasta').read_text().splitlines()
+fasta=(seq/'all_testing_primers.fasta').read_text().splitlines()
 assert len(fasta)==16 and len(ps)==4
 assert dict(zip([x[1:] for x in fasta[::2]],fasta[1::2]))=={p[q+'_id']:p[q+'_5to3'] for p in ps.values() for q in 'FR'}=={r['id']:r['sequence_5to3'] for r in csv.DictReader(open(seq/'oligos.csv'))}
 states=defaultdict(dict);bg=defaultdict(set);info={};tbl={r['design']:r for r in read(out/'S1_assays.tsv')}

@@ -1,10 +1,10 @@
 """Additional checks for the oyster-directed barcode pairs with identifiable windows."""
-from assemble import *
+from mioyster_data import *
 from Bio.Align import PairwiseAligner
 from Bio.Seq import reverse_complement
 import sys
 csv.field_size_limit(5000000)
-repo,tmp=map(Path,sys.argv[1:3])
+tmp=Path(sys.argv[1])
 tests={r['assay']:r for r in read(out/'S23_benchmark_primers.tsv')}
 rows={(r['assay'],r['midori_id']):r for r in read(out/'S25_targets.tsv')}
 old={(r['design'],r['midori_id']):r for r in read(out/'S3_target_records.tsv')}
@@ -12,8 +12,7 @@ result=[]
 for m,refid,offset,end,windows in [
  ('16S','NC_001276.1',17340,17790,{'16S-S':(17547,17694),'16S-SD':(17550,17692),'Gense-Oys':(17420,17565),'Ostreid_16S':(17392,17708)}),
  ('COI','KJ855241.1',1,810,{'COI-SD':(370,512),'COI-LD':(178,461),'COI_oys':(445,800),'COI_sacc':(445,800)})]:
-    root=repo if m=='16S' else repo/'markers/COI'
-    ref=next(r['sequence'] for r in read(root/'data/panel.tsv') if r['accession']==refid)[offset-1:end]
+    ref=next(r['sequence'] for r in read(out/'reference_panel.tsv.gz') if r['accession']==refid)[offset-1:end]
     aln=PairwiseAligner(mode='local',match_score=2,mismatch_score=-3 if m=='16S' else -2,open_gap_score=-6 if m=='16S' else -9,extend_gap_score=-1 if m=='16S' else -2)
     keys=[i for a,i in rows if a==next(iter(windows))]
     need=set(keys)

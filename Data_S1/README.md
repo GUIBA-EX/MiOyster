@@ -1,25 +1,30 @@
 # Data S1. MiOyster v2.2
 
-The primary files are [primer pairs](sequences/primer_pairs.csv), [oligonucleotides](sequences/oligos.csv), [FASTA](sequences/primers.fasta) and the [identifier crosswalk](sequences/name_crosswalk.tsv). The [FASTA](sequences/all_testing_primers.fasta) and [CSV](sequences/all_testing_primers.csv) use short IDs such as `16S-SD_F`. The [project FASTA](sequences/MiOyster_S-L.fasta) and [project CSV](sequences/MiOyster_S-L.csv) add `MiOyster-` to each ID. Both sets contain the same eight sequences. See [pairs and spans](sequences/MiOyster_pairs_with_spans.csv) and [previous names](sequences/identifier_history.tsv). Record the version or commit when reusing these IDs. The original repository did not include v1 in its identifiers. In these tables the v1 prefix distinguishes those sequences from the revised pairs. SD-screen and LD-screen are intermediate candidates, distinct from v1. The alternative pairs are comparison designs.
+## Primer files
 
-**Version 2.2** adds [external primer comparisons](S24_benchmark.tsv). The four MiOyster pairs and S1–S22 are unchanged from [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1/Data_S1).
+| Purpose | Downloads |
+|---|---|
+| Eight oligonucleotides with short IDs, e.g. `16S-SD_F` | [FASTA](sequences/all_testing_primers.fasta) · [CSV](sequences/all_testing_primers.csv) |
+| The same sequences with the `MiOyster-` prefix | [FASTA](sequences/MiOyster_S-L.fasta) · [CSV](sequences/MiOyster_S-L.csv) |
+| Pair definitions and lengths | [Pairs and spans](sequences/MiOyster_pairs_with_spans.csv) · [Coordinates](sequences/primer_pairs.csv) · [Oligonucleotide properties](sequences/oligos.csv) |
+| Names used in earlier analyses | [Identifier history](sequences/identifier_history.tsv) · [Search codes and comparators](sequences/name_crosswalk.tsv) |
 
-**Version 2.1** added [16S-S](sequences/16S-S.fasta), previously 16S-A5. The other three pairs retain their [v2 sequences](https://github.com/GUIBA-EX/MiOyster/tree/v2/Data_S1/sequences). The [v1 16S-S](https://github.com/GUIBA-EX/MiOyster/tree/v1/sequences) has different sequences.
+Version 2.2 adds the [external comparison](S24_benchmark.tsv). The four pairs and S1–S22 are unchanged from [v2.1](https://github.com/GUIBA-EX/MiOyster/tree/v2.1/Data_S1). Cite the version when reusing IDs. The [v1 catalogue](https://github.com/GUIBA-EX/MiOyster/tree/v1/sequences) used some of the same IDs for different sequences. The `v1` prefix identifies those records here. Rows marked `screen` or `alt` are comparison candidates.
 
 ## Files
 
 | File numbers | Contents |
 |---|---|
-| S1–S5 | Pair statistics, results by reference label, target states, non-target matches and variant temperatures |
-| S6–S9 | Unions of the two COI matches, record-level gains and losses, changes by label and recovery by the other pair |
-| S10–S11 | Contiguous COI identity windows and record-level background checks under different scoring rules |
-| S12–S14 | Products under the primary rule, binding-site examples and target insert sequences for the four selected pairs |
-| S15 | Original MiOyster panel results, including the 43 complete mitogenomes in the core columns |
-| S16–S17 | All 114 COI pair summaries and 3,185 short–long unions |
-| S18 | Both inserts for the 1,538 target records matched by both selected COI pairs |
-| S19 | Reference projections for Figs. 1 and 2. The displayed flag selects the plotted rows. First coordinates are 17,520 and 150, respectively. |
-| S20 | Representative inserts for the six panels of Fig. 4. Both 16S pairs share the 16S-SD rows because their matched inserts agree record by record. The frequency column counts occurrences within a label. |
-| S21 | Matched states and inserts from the same 43 complete target mitogenomes for all four pairs. Labels follow the original MiOyster panel. |
+| [S1](S1_assays.tsv) · [S2](S2_labels.tsv) · [S3](S3_target_records.tsv) · [S4](S4_background.tsv) · [S5](S5_thermodynamics.tsv) | Pair statistics, results by reference label, target states, non-target matches and variant temperatures |
+| [S6](S6_combinations.tsv) · [S7](S7_combination_changes.tsv) · [S8](S8_combination_labels.tsv) · [S9](S9_recovery.tsv) | Unions of the two COI matches, record-level gains and losses, changes by label and recovery by the other pair |
+| [S10](S10_identity.tsv) · [S11](S11_COI_sensitivity.tsv) | Contiguous COI identity windows and record-level background checks under different scoring rules |
+| [S12](S12_products.tsv) · [S13](S13_binding_sites.tsv) · [S14](S14_inserts.tsv) | Products under the primary rule, binding-site examples and target insert sequences for the four selected pairs |
+| S15 [16S](S15_16S_core.tsv) · [COI](S15_COI_core.tsv) | Original MiOyster panel results, including the 43 complete mitogenomes in the core columns |
+| [S16](S16_COI_search.tsv) · [S17](S17_COI_unions.tsv) | All 114 COI pair summaries and 3,185 short–long unions |
+| [S18](S18_shared_panel.tsv) | Both inserts for the 1,538 target records matched by both selected COI pairs |
+| [S19](S19_windows.tsv) | Reference projections for Figs. 1 and 2. The displayed flag selects the plotted rows. First coordinates are 17,520 and 150, respectively. |
+| [S20](S20_identity_panel.tsv) | Representative inserts for the six panels of Fig. 4. Both 16S pairs share the 16S-SD rows because their matched inserts agree record by record. The frequency column counts occurrences within a label. |
+| [S21](S21_mitogenomes.tsv) | Matched states and inserts from the same 43 complete target mitogenomes for all four pairs. Labels follow the original MiOyster panel. |
 | [S22](S22_16S_comparison.tsv) | Both 16S matching states for 309 MIDORI2 target records. The 273 matched records each have one shared insert. NA marks an unmatched or unevaluable record. |
 | [S23](S23_benchmark_primers.tsv) | Sequences in primer orientation, source, reference or reported length and comparison group. |
 | [S24](S24_benchmark.tsv) | Per-pair counts for five scoring rules, non-target partitions, complete genomes and insert diversity. |
@@ -31,6 +36,8 @@ The primary files are [primer pairs](sequences/primer_pairs.csv), [oligonucleoti
 | [S30](S30_oyster_windows.tsv) | Per-record mappings and shared panels for the eight oyster barcode pairs. The common flag requires all four windows of the marker to map. |
 
 The S numbers here index data files. The nine numbered tables in Supporting Information S1 form a separate series. S1 and S2 supply Figs. 3 and S1, respectively. In S13 each target example is the most frequent pair of binding-site sequences for that label, with ties resolved by sequence order. All non-target products under the primary rule are retained.
+
+The [compressed reference panel](reference_panel.tsv.gz) contains the 43 complete mitogenomes listed in S21, in their [original order](https://github.com/GUIBA-EX/MiOyster/blob/v1/data/panel.tsv). The [reproduction guide](../publications/submission/README.md) describes the scanner, external reference libraries and figure sources.
 
 ## Interpretation
 

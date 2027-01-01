@@ -17,7 +17,7 @@ from matplotlib.colors import ListedColormap
 from matplotlib.patches import Rectangle, Patch
 
 import sys
-from assemble import base,read,out as data
+from mioyster_data import base,read,out as data
 out=base/'figures'
 def draw(gene,name,first,last,coordinate_rows):
     rows=[r for r in read(data/'S19_windows.tsv') if r['marker']==gene]

@@ -6,7 +6,7 @@ mpl.use('Agg')
 import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from matplotlib import font_manager
-from assemble import base,read,out as data,name
+from mioyster_data import base,read,out as data,name
 out=base/'figures'
 for p in Path('/System/Library/Fonts/Supplemental').glob('Arial*.ttf'):font_manager.fontManager.addfont(str(p))
 font='Arial' if Path('/System/Library/Fonts/Supplemental/Arial.ttf').exists() else 'DejaVu Sans'
