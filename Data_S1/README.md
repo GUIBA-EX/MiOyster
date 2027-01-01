@@ -1,4 +1,4 @@
-# Data S1. MiOyster v2.2
+# Data S1. MiOyster v2.2.2
 
 ## Primer files
 

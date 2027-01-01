@@ -12,7 +12,7 @@
 
 **引物** · [引物对及片段长度](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-S](Data_S1/sequences/16S-S.fasta) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-> **版本 2.2** · [十二对引物横向比较](#34-与已发表及公开报告引物的比较) · [比较数据](Data_S1/S24_benchmark.tsv) · [文件与复现说明](publications/submission/README.md)
+> **版本 2.2.2** · [十二对引物横向比较](#34-与已发表及公开报告引物的比较) · [比较数据](Data_S1/S24_benchmark.tsv) · [文件与复现说明](publications/submission/README.md)
 >
 > 全文结果为计算预测。四对 MiOyster 引物与 v2.1 相同，v1 中部分同名引物序列不同。
 

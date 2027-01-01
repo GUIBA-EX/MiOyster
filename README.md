@@ -12,7 +12,7 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 **Primers** · [Pairs and lengths](Data_S1/sequences/MiOyster_pairs_with_spans.csv) · [FASTA](Data_S1/sequences/all_testing_primers.fasta) · [CSV](Data_S1/sequences/all_testing_primers.csv) · [16S-S](Data_S1/sequences/16S-S.fasta) · [16S-SD](Data_S1/sequences/16S-SD.fasta) · [COI-SD](Data_S1/sequences/COI-SD.fasta) · [COI-LD](Data_S1/sequences/COI-LD.fasta)
 
-> **Version 2.2** · [Compare 12 primer pairs](#34-comparison-with-published-and-publicly-reported-primers) · [Benchmark data](Data_S1/S24_benchmark.tsv) · [Files and methods](publications/submission/README.md)
+> **Version 2.2.2** · [Compare 12 primer pairs](#34-comparison-with-published-and-publicly-reported-primers) · [Benchmark data](Data_S1/S24_benchmark.tsv) · [Files and methods](publications/submission/README.md)
 >
 > Predictions only. The four MiOyster pairs are unchanged from v2.1. Some v1 IDs refer to different sequences.
 

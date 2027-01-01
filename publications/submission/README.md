@@ -2,7 +2,7 @@
 
 **Fei Xia**, The University of Tokyo, Japan
 
-**Version 2.2** compares four MiOyster pairs with eight external barcode pairs. The five species-specific diagnostic comparisons are reported separately. [Previous preprint](https://github.com/GUIBA-EX/MiOyster/tree/v2.1/publications/submission) · [Primer sources](../../Data_S1/S23_benchmark_primers.tsv) · [Comparison data](../../Data_S1/S24_benchmark.tsv)
+**Version 2.2.2** compares four MiOyster pairs with eight external barcode pairs. The five species-specific diagnostic comparisons are reported separately. [Previous preprint](https://github.com/GUIBA-EX/MiOyster/tree/v2.1/publications/submission) · [Primer sources](../../Data_S1/S23_benchmark_primers.tsv) · [Comparison data](../../Data_S1/S24_benchmark.tsv)
 
 [Manuscript PDF](MiOyster_v2.pdf) · [Word](MiOyster_v2.docx) · [Source](MiOyster_v2.md) · [Supporting Information S1](Supplementary.pdf) · [Supporting Information Word](Supplementary.docx) · [Data S1](../../Data_S1/README.md)
 
