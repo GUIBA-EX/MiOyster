@@ -6,7 +6,7 @@ seqs=list(csv.DictReader(open(seq/'oligos.csv')))
 primers=list(csv.DictReader(open(seq/'primer_pairs.csv')))
 aliases_rows=list(read(seq/'name_crosswalk.tsv'))
 assert len(aliases_rows)==11
-for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8,9],11),('Supplementary',9,[5,8],8)]:
+for stem,nt,figs,npg in [('MiOyster_v2',3,[3,4,5,7,8],10),('Supplementary',9,[5,8],8)]:
  d=Document(base/(stem+'.docx'));assert len(d.tables)==nt and len(d.inline_shapes)==len(figs)
  text=(base/(stem+'.md')).read_text()
  word='\n'.join(p.text for p in d.paragraphs)+'\n'+'\n'.join(c.text for t in d.tables for r in t.rows for c in r.cells)
@@ -19,14 +19,21 @@ for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8,9],11),('Supplementary',9,[5,
   for r in seqs:assert r['sequence_5to3'] in t,(stem,r['id'])
   assert not re.search('MiCucumber|Holothuroidea|sea cucumber|Working preprint|TODO',t,re.I)
  assert all(len(y.strip())>80 for y in pages)
- if nt==4:
-  for r,z in zip(d.tables[0].rows[1:5],primers,strict=True):
-   assert [v.text for v in r.cells[3:]]==[z['F_5to3'],z['R_5to3'],z['product_bp']]
-  for t in d.tables[:2]:
-   for r in t.rows[1:]:
-    for c in r.cells:
-     if re.fullmatch('[ACGTRYKWB]{15,}',c.text):assert c.text in pages[1]
-  for v in aliases_rows:assert all(v[k] in pages[1] for k in ['F_5to3','R_5to3'])
+ if nt==3:
+  expected_rows=[]
+  for z in primers:
+   for direction in 'FR':
+    pos='–'.join(format(int(z[direction+i]),',') for i in '53')
+    values=[z[direction+'_id'],z[direction+'_5to3'],pos,z['degeneracy_'+direction],z['product_bp'],z['insert_bp']]
+    expected_rows.append(values)
+    assert all(v in pages[0] for v in values),values
+  assert [[c.text for c in row.cells] for row in d.tables[0].rows[1:]]==expected_rows
+  assert [r.cells[0].text for r in d.tables[1].rows[1:-1]]==[z['assay'] for z in primers]
+  assert re.findall(r'[*][*]Table (\d+)\.',text)==['1','2','3']
+  assert 'Table 4' not in text
+  for file in [base/'MiOyster_v2.md',base.parents[1]/'README.md',base.parents[1]/'README.zh-CN.md']:
+   rows=[line.strip('| ').split(' | ') for line in file.read_text().splitlines() if re.match(r'^\| (?:16S|COI)-[SL]D?_[FR] \|',line)]
+   assert rows==expected_rows,file
  assert all((base/x).is_file() for x in re.findall(r'!\[.*?\]\((figures/.*?)\)',text))
  print(stem,npg,'pages,',nt,'tables,',len(figs),'vector plates, text and sequence checks passed')
 assert len(list(read(out/'S16_COI_search.tsv')))==114
@@ -75,12 +82,12 @@ for stem, prefix in [('all_testing_primers',''), ('MiOyster_S-L','MiOyster-')]:
         assert [(row['id'],row['sequence_5to3']) for row in csv.DictReader(f)] == ids
 assert read_fasta(seq/'all_testing_primers.fasta') == list(expected.items())
 assert sum((read_fasta(seq/(k+'.fasta')) for k in main.values()),[]) == list(expected.items())
-table = Document(base/'MiOyster_v2.docx').tables[1]
-assert [(r.cells[1].text,r.cells[2].text) for r in table.rows[1:]] == list(expected.items())
+table = Document(base/'MiOyster_v2.docx').tables[0]
+assert [(r.cells[0].text,r.cells[1].text) for r in table.rows[1:]] == list(expected.items())
 for k in main.values():
     labels = subprocess.check_output(['pdftotext',str(base/'figures'/(k+'.pdf')),'-'],text=True)
     assert all(k+'_'+d in labels for d in 'FR')
-print('Primer IDs agree across Table 2, the catalogue exports and all four binding plates.')
+print('Primer IDs agree across Table 1, the catalogue exports and all four binding plates.')
 
 assert all(r['16S-S_insert']==r['16S-SD_insert'] for r in data)
 pairs16=list(read(out/'S22_16S_comparison.tsv'))

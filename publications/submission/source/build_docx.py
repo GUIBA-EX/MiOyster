@@ -123,7 +123,7 @@ def build(stem,supp):
             else:typ(p,11.15,1.18,0,6)
         if not supp and t.startswith(('Table 1.', '2 Materials and methods','3.2 Non-target','Data availability')):f.page_break_before=True
         if t.startswith(('Fig. 1.', 'Fig. 2.', 'Fig. 4.', 'Fig. S1.')):typ(p,12.25,1.075,3,0)
-    widths=[[14,17,12,57,62,12],[23,30,62,59],[36,30,34,34,40],[31,21,23,33,35,31]] if not supp else [[24,15,60,19,32,24],[24,28,31,29,34,28],[44,24,19,23,40,24],[29,31,37,35,42],[45,32,42,55],[30,24,28,29,29,34],[33,13,21,21,21,20,21,24],[33,24,25,25,20,24,23],[34,14,21,21,21,21,21,21]]
+    widths=[[22,52,28,22,26,24],[36,30,34,34,40],[31,21,23,33,35,31]] if not supp else [[24,15,60,19,32,24],[24,28,31,29,34,28],[44,24,19,23,40,24],[29,31,37,35,42],[45,32,42,55],[30,24,28,29,29,34],[33,13,21,21,21,20,21,24],[33,24,25,25,20,24,23],[34,14,21,21,21,21,21,21]]
     assert len(d.tables)==len(widths)
     for k,tbl in enumerate(d.tables):
         tbl.autofit=False
@@ -135,7 +135,7 @@ def build(stem,supp):
             elem(bord,pos,val='single' if pos in ('top','bottom') else 'nil',sz=7,color='202020')
         mar=elem(pr,'tblCellMar')
         for side in ['top','left','bottom','right']:
-            elem(mar,side,w=('84' if not supp and k in (0,1) else '60') if side in ['top','bottom'] else '45',type='dxa')
+            elem(mar,side,w=('52' if not supp and k==0 else '60') if side in ['top','bottom'] else '45',type='dxa')
         for j,col in enumerate(tbl.columns):col.width=Mm(widths[k][j])
         for ii,row in enumerate(tbl.rows):
             rp=row._tr.get_or_add_trPr()
@@ -144,14 +144,14 @@ def build(stem,supp):
             for j,c in enumerate(row.cells):
                 c.width=Mm(widths[k][j])
                 c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
-                if (supp and k in (6,7) and ii==6) or not supp and ((k==0 and ii in (5,7,9)) or (k==1 and ii in (3,5,7)) or (k==3 and ii==5)):
+                if (supp and k in (6,7) and ii==6) or not supp and ((k==0 and ii in (3,5,7)) or (k in (1,2) and ii==5)):
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'top',val='single',sz=4,color='999999')
                 if ii==0:
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'bottom',val='single',sz=4,color='444444')
                 for p in c.paragraphs:
-                    typ(p,(9.0 if supp and k>=6 else 9.25 if k==0 and supp else (10 if not supp and k<2 else 9.55)),1.,0,0,ii==0)
-                    p.alignment=A.LEFT if j==0 or (supp and (k,j) in [(0,2)]) or (not supp and (k,j) in [(0,3),(0,4),(1,2),(1,3)]) else A.CENTER
-                    if ii and ((not supp and (k,j) in ((0,3),(0,4),(1,2))) or (supp and (k,j)==(0,2))):
+                    typ(p,(9.0 if supp and k>=6 else 9.25 if k==0 and supp else (10 if not supp and k==0 else 9.55)),1.,0,0,ii==0)
+                    p.alignment=A.LEFT if j==0 or (supp and (k,j) in [(0,2)]) or (not supp and (k,j)==(0,1)) else A.CENTER
+                    if ii and ((not supp and (k,j)==(0,1)) or (supp and (k,j)==(0,2))):
                         for run in p.runs:
                             run.font.name='Courier New'
                             run.font.size=Pt(9.25 if supp else 9.65)
@@ -160,6 +160,14 @@ def build(stem,supp):
                         for run in p.runs:run.bold=True
                     p.paragraph_format.keep_with_next=ii==0
                     p.paragraph_format.widow_control=False
+        if not supp and k==0:
+            for i in range(1,9,2):
+                for j in (4,5):
+                    tbl.cell(i+1,j).text=''
+                    cell=tbl.cell(i,j).merge(tbl.cell(i+1,j))
+                    for para in cell.paragraphs[1:]:
+                        cell._tc.remove(para._p)
+                    cell.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
     # The cover and wide tables span the text block. Separate Word sections
     # keep both columns editable and retain the large figure pages.
     from copy import deepcopy
@@ -201,7 +209,7 @@ def build(stem,supp):
             typ(p,9.2,1.0,1,5)
             continue
         if not supp and i==5:
-            typ(p,10.55,1.08,0,9)
+            typ(p,10.45,1.055,0,7)
             rule(p)
         if (supp and i<3) or not t.strip():continue
         if not supp and i>next(j for j,q in enumerate(ps) if q.text=='References'):
@@ -216,10 +224,10 @@ def build(stem,supp):
                 label.text=label.text[:-1].replace('Fig.','FIGURE').replace('Table','TABLE')+'  | '
             continue
         if not supp and i>5:
-            if i<13:typ(p,10.35,1.085,0,5)
-            elif i<=16:typ(p,9.6,1.04,4,6)
-            elif i<29:typ(p,11.25,1.2,0,8)
-            elif i<51:typ(p,11.05,1.17,0,7)
+            if i<13:typ(p,10.25,1.045,0,4)
+            elif i<=14:typ(p,9.6,1.04,4,6)
+            elif i<27:typ(p,11.25,1.2,0,8)
+            elif i<49:typ(p,11.05,1.17,0,7)
             else:typ(p,10.9,1.13,0,6)
     elem(d.settings.element,'autoHyphenation',val='true')
     elem(d.settings.element,'consecutiveHyphenLimit',val='2')
@@ -262,14 +270,13 @@ def build(stem,supp):
         section_end(before('1 Introduction',2),first=True)
         section_end(before('Table 1.'),2,True)
         end_balance(at('Table 1.'))
-        section_end(before('2 Materials and methods'))
+        section_end(before('2 Materials and methods'),1,True)
         section_end(before('Fig. 1.',2),2)
         end_balance(before('Fig. 1.'))
         section_end(at('Fig. 1.'),large=True)
         section_end(at('Fig. 2.'),large=True)
         section_end(before('Fig. 3.',2),2)
         section_end(at('Fig. 3.'),1,True)
-        third=at('Table 3.')
         def below(tbl):
             p=tbl._tbl.getnext()
             from docx.text.paragraph import Paragraph
@@ -277,9 +284,9 @@ def build(stem,supp):
             typ(blank,1.0,1.,0,0)
             blank.paragraph_format.line_spacing=Pt(1)
             return blank
-        section_end(below(d.tables[2]))
-        section_end(before('Table 4.'),2,True)
-        section_end(below(d.tables[3]),1,True)
+        section_end(below(d.tables[1]))
+        section_end(before('Table 3.'),2,True)
+        section_end(below(d.tables[2]),1,True)
         section_end(at('Fig. 4.'),large=True)
         section_end(before('Fig. 5.',2),2)
         section_end(at('Fig. 5.'),1,True)

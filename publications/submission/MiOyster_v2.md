@@ -20,40 +20,22 @@ Existing assays serve different purposes. Gense et al. (2021) targeted oysters i
 
 The location of sequence variation matters. Differences near a primer’s 3′ end may affect which templates are recovered. Differences between the two binding sites can help distinguish species. Short mitochondrial barcodes are attractive for fragmented DNA (Meusnier et al. 2008), but shortening the region may remove informative sites. Comparing regions on the same reference sequences helps separate the effect of barcode choice from that of sampling.
 
-We developed MiOyster for *Crassostrea* sensu lato (Tables 1 and 2). We compared the four pairs on complete mitogenomes, tested how matching rules affected coverage and examined barcode sharing. We then compared MiOyster with published assays on the same reference records to separate differences in primer matching from differences in database coverage.
+We developed MiOyster for *Crassostrea* sensu lato (Table 1). We compared the four pairs on complete mitogenomes, tested how matching rules affected coverage and examined barcode sharing. We then compared MiOyster with published assays on the same reference records to separate differences in primer matching from differences in database coverage.
 
-**Table 1.** MiOyster primer pairs and reference product lengths. The first four rows give the selected pairs. The remaining rows document the screening pairs, alternatives and original v1 designs used for comparison. The reference sequences are NC_001276.1 for 16S and the COI coding sequence of KJ855241.1.
+**Table 1.** The four MiOyster primer pairs. Positions follow each primer from 5′ to 3′ on NC_001276.1 for 16S and on the COI coding sequence of KJ855241.1 for COI.
 
-| Gene | Set | Pair | Forward (5′–3′) | Reverse (5′–3′) | bp |
-| --- | --- | --- | --- | --- | --- |
-| 16S | Main | S | AAAGACCCCGTGCAACTTTG | GGCGTAACTTCTCCTATGATCGA | 148 |
-| 16S | Main | SD | GACCCCGTGCAACTTTG | CGTARCTTCTCCTWKGATCGA | 143 |
-| COI | Main | SD | AAYGCATTTAGATTTTGRRT | GCAAGGTCYATRCARAC | 143 |
-| COI | Main | LD | AGRTCTCTTATTCGYTGRAG | ATTGTYCATCCTGCBCC | 284 |
-| COI | Screen | SD | TGCTTCWAGTWGCAGAYAT | CCATGATARGAGTAAGTBGA | 160 |
-| COI | Screen | LD | AGRTCTCTTATTCGYTGRAG | GAGGGTARATTGTYCAYCC | 292 |
-| COI | Alt | SD | AYGCATTTAGATTYTGRGT | GCAAGGTCYATRCARAC | 142 |
-| COI | Alt | LD | ATGCTTSAAGTRGCRGA | CCYCCAACWGATCGYAT | 269 |
-| 16S | v1 | SD | ARAAGACCCCGTGCAACTTTG | GCCTGTTATCCCCGGCGTA | 162 |
-| COI | v1 | SD | ATGCTTCWAGTWGCAGAYATRC | CYCCATGATARGAGTAAGTBGA | 163 |
-| COI | v1 | LD | TYAGGTCTCTTATTCGYTGRAG | GGAGGGTARATTGTYCAYCC | 295 |
+| Primer | Sequence (5′–3′) | Position | Degeneracy | Product (bp) | Insert (bp) |
+| --- | --- | --- | ---: | ---: | ---: |
+| 16S-S_F | AAAGACCCCGTGCAACTTTG | 17,547–17,566 | 1 | 148 | 105 |
+| 16S-S_R | GGCGTAACTTCTCCTATGATCGA | 17,694–17,672 | 1 | 148 | 105 |
+| 16S-SD_F | GACCCCGTGCAACTTTG | 17,550–17,566 | 1 | 143 | 105 |
+| 16S-SD_R | CGTARCTTCTCCTWKGATCGA | 17,692–17,672 | 8 | 143 | 105 |
+| COI-SD_F | AAYGCATTTAGATTTTGRRT | 370–389 | 8 | 143 | 106 |
+| COI-SD_R | GCAAGGTCYATRCARAC | 512–496 | 8 | 143 | 106 |
+| COI-LD_F | AGRTCTCTTATTCGYTGRAG | 178–197 | 8 | 284 | 247 |
+| COI-LD_R | ATTGTYCATCCTGCBCC | 461–445 | 6 | 284 | 247 |
 
-S and L indicate short and long products. D indicates degeneracy in at least one primer. Both 16S pairs flank a 105-bp reference insert. The COI inserts span 106 and 247 bp. Screen denotes the intermediate COI pairs. Alt indicates the alternative COI pairs. The v1 short COI pair, included as a historical comparator, exceeds the current limit of eight variants per primer.
-
-**Table 2.** Oligonucleotides in the four MiOyster pairs. The final column gives the reference coordinates in primer orientation and the number of sequence variants represented by the IUPAC codes.
-
-| Pair | Primer | Sequence (5′–3′) | Position and degeneracy |
-| --- | --- | --- | --- |
-| 16S-S | 16S-S_F | AAAGACCCCGTGCAACTTTG | 17,547–17,566 (1) |
-| 16S-S | 16S-S_R | GGCGTAACTTCTCCTATGATCGA | 17,694–17,672 (1) |
-| 16S-SD | 16S-SD_F | GACCCCGTGCAACTTTG | 17,550–17,566 (1) |
-| 16S-SD | 16S-SD_R | CGTARCTTCTCCTWKGATCGA | 17,692–17,672 (8) |
-| COI-SD | COI-SD_F | AAYGCATTTAGATTTTGRRT | 370–389 (8) |
-| COI-SD | COI-SD_R | GCAAGGTCYATRCARAC | 512–496 (8) |
-| COI-LD | COI-LD_F | AGRTCTCTTATTCGYTGRAG | 178–197 (8) |
-| COI-LD | COI-LD_R | ATTGTYCATCCTGCBCC | 461–445 (6) |
-
-The suffixes _F and _R indicate forward and reverse primers. The project prefix is optional (COI-SD_F or MiOyster-COI-SD_F). The catalogue in Data S1 links the four selected pairs to their original search codes 16S-A5, 16S-A6, S303 and L207, respectively. The suffixes S, SD and LD also occur in the archived v1 catalogue, where they refer to different sequences.
+S and L denote short and long products, D denotes degeneracy, and _F and _R indicate primer direction. Degeneracy counts variants per primer. Product length includes the primers and insert length excludes them.
 
 ## 2 Materials and methods
 
@@ -99,7 +81,7 @@ We grouped identical inserts by label after removing primers (Ficetola et al. 20
 
 Of 43 complete mitogenomes, 16S-S matched 37 exactly and 16S-SD matched all 43. COI-SD matched 21 exactly and COI-LD matched 14. With up to one mismatch per primer, the counts rose to 43 for both 16S pairs, 40 for COI-SD and 36 for COI-LD. All four pairs matched all 43 under the primary rule (Data S1, S21).
 
-In MIDORI2, 16S-S matched 193 of 274 evaluable targets exactly and 16S-SD matched 270. All 77 additional exact matches required at most one mismatch per primer with 16S-S. Both pairs then recovered the same 273 records, missing one *M. gigas* record (Fig. S1, Data S1, S22). COI-SD and COI-LD matched 1,281 of 2,226 and 323 of 1,561 records exactly. Coverage exceeded 99% for each pair under the primary rule (Fig. 3, Table 3).
+In MIDORI2, 16S-S matched 193 of 274 evaluable targets exactly and 16S-SD matched 270. All 77 additional exact matches required at most one mismatch per primer with 16S-S. Both pairs then recovered the same 273 records, missing one *M. gigas* record (Fig. S1, Data S1, S22). COI-SD and COI-LD matched 1,281 of 2,226 and 323 of 1,561 records exactly. Coverage exceeded 99% for each pair under the primary rule (Fig. 3, Table 2).
 
 Of the 2,224 records matched by either COI pair, 1,538 matched both, 672 matched only COI-SD and 14 matched only COI-LD. Each pair recovered the three records that the other had lost relative to its screening control (Data S1, file S9).
 
@@ -107,11 +89,11 @@ Together the two COI pairs retained all 2,102 screening matches and added 122. O
 
 ![Target coverage and non-target matches](figures/Fig3.png)
 
-**Fig. 3.** (A) Percentage of evaluable target records matched by each pair. (B) Non-target records in the corresponding MIDORI2 library. Tick labels show counts on a log10(count + 1) scale. Lines connect the three mismatch limits. SD-alt and LD-alt are alternative COI pairs. Denominators are given in Table 3.
+**Fig. 3.** (A) Percentage of evaluable target records matched by each pair. (B) Non-target records in the corresponding MIDORI2 library. Tick labels show counts on a log10(count + 1) scale. Lines connect the three mismatch limits. SD-alt and LD-alt are alternative COI pairs. Table 2 gives denominators for the final pairs. Data S1 (S1_assays.tsv) includes all pairs.
 
 ### 3.2 Non-target matches and sensitivity to scoring
 
-**Table 3.** Targets and non-targets in MIDORI2. Each target cell gives the number of matches over the evaluable records for that pair. The last row counts each record once across the two selected COI pairs.
+**Table 2.** Targets and non-targets in MIDORI2. Each target cell gives the number of matches over the evaluable records for that pair. The last row counts each record once across the two selected COI pairs.
 
 | Pair | Exact | ≤1 mismatch | ≤2 mismatches | Non-targets (≤2) |
 | --- | ---: | ---: | ---: | ---: |
@@ -119,8 +101,6 @@ Together the two COI pairs retained all 2,102 screening matches and added 122. O
 | 16S-SD | 270/274 | 273/274 | 273/274 | 3 |
 | COI-SD | 1,281/2,226 | 1,837/2,226 | 2,210/2,226 | 5 |
 | COI-LD | 323/1,561 | 1,165/1,561 | 1,552/1,561 | 4 |
-| COI-SD-alt | 1,477/2,226 | 1,889/2,226 | 2,209/2,226 | 5 |
-| COI-LD-alt | 1,120/2,218 | 1,725/2,218 | 2,191/2,218 | 5 |
 | COI-SD or LD | 1,601/2,229 | 1,866/2,229 | 2,224/2,229 | 5 |
 
 Both 16S pairs matched the same three non-target records, down from 70 for the original pair. The two COI pairs together matched five, compared with 51 for the screening pairs. This was the lowest count among combinations retaining all previous target matches. Of the 46 records that matched LD-screen but no longer matched COI-LD, 44 were *Talonostrea*. All 46 spanned the revised window.
@@ -131,11 +111,11 @@ Allowing G–T pairing raised non-target counts to 41 for 16S-S and 49 for 16S-S
 
 The two 16S pairs yielded identical inserts for every matched target in both datasets. On the 43 mitogenomes, each yielded 14 distinct inserts, compared with 17 for COI-SD and 20 for COI-LD. Each insert carried a single label.
 
-All three regions showed barcode sharing in MIDORI2 (Table 4). On the 1,538 records matched by both COI pairs, the long region yielded 358 distinct sequences and the short region 171. Three short inserts and two long inserts carried both *M. gigas* and *M. angulata* labels. Figure 4 shows within-genus identities for all three regions.
+All three regions showed barcode sharing in MIDORI2 (Table 3). On the 1,538 records matched by both COI pairs, the long region yielded 358 distinct sequences and the short region 171. Three short inserts and two long inserts carried both *M. gigas* and *M. angulata* labels. Figure 4 shows within-genus identities for all three regions.
 
 All three 16S non-target records shared an insert with *M. gigas*. Four COI non-target records shared a continuous 414-bp sequence with target records across positions 178–591, encompassing both COI products.
 
-**Table 4.** Barcode sharing in complete mitogenomes and MIDORI2. The first four rows use the same 43 genomes. The last two rows use the same 1,538 COI records. Each distinct insert counts once. The last column counts inserts shared by *M. gigas* and *M. angulata*.
+**Table 3.** Barcode sharing in complete mitogenomes and MIDORI2. The first four rows use the same 43 genomes. The last two rows use the same 1,538 COI records. Each distinct insert counts once. The last column counts inserts shared by *M. gigas* and *M. angulata*.
 
 | Panel | Pair | Records | Distinct inserts | Multiple labels | Both names |
 | --- | --- | ---: | ---: | ---: | ---: |
@@ -176,7 +156,7 @@ The terminal bases influenced apparent selectivity. Removing the terminal constr
 
 ### 4.2 Barcode length and reference sampling
 
-The long COI region added only 14 matches to the short region but more than doubled the number of distinct sequences on the common panel. Its 247-bp insert shares just 55 reference positions with the 106-bp short insert (Table 2). The comparison therefore reflects both the length and the location of the barcode.
+The long COI region added only 14 matches to the short region but more than doubled the number of distinct sequences on the common panel. Its 247-bp insert shares just 55 reference positions with the 106-bp short insert (Table 1). The comparison therefore reflects both the length and the location of the barcode.
 
 No insert sequence carried more than one label among the 43 mitogenomes. Once additional accessions were included, even the long COI region contained inserts labelled as both *M. gigas* and *M. angulata*. Genome-wide differentiation between these oysters has been studied independently (Gagnaire et al. 2018). A mitochondrial read matching both names equally well should retain that ambiguity.
 
