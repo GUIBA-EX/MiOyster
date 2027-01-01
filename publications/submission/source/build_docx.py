@@ -194,9 +194,9 @@ def build(stem,supp):
                 p.text=a+'  |  '+b
                 if not supp:typ(p,13 if st=='Heading 2' else 11.25,1.02,6,4,True)
             elif i==0 and not supp:
-                p.text=t.replace(" environmental DNA", "\nenvironmental DNA").replace(" matches to over", "\nmatches to over")
+                p.text=t.replace(" environmental DNA", "\nenvironmental DNA")
                 elem(p._p.get_or_add_pPr(),'suppressAutoHyphens',val='1')
-                typ(p,17,1.0,0,6,True)
+                typ(p,18.5,1.02,0,8,True)
             continue
         if p._p.xpath('.//w:drawing'):continue
         if not supp and i in (1,2,3):

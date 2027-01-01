@@ -1,4 +1,4 @@
-# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters: in silico matches to over 99% of evaluable target records
+# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters
 
 **Fei Xia**, The University of Tokyo, Japan
 
@@ -15,7 +15,7 @@
 
 [Short IDs](../../Data_S1/sequences/all_testing_primers.fasta) · [Project-prefixed IDs](../../Data_S1/sequences/MiOyster_S-L.fasta) · [Oligonucleotides](../../Data_S1/sequences/oligos.csv) · [Version crosswalk](../../Data_S1/sequences/name_crosswalk.tsv)
 
-Both FASTA downloads contain the same eight oligonucleotides. Cite the version because v1 used some IDs for different sequences. All four pairs are computational candidates. The COI union combines separate searches by database record. Table S5 gives the sensitivity to the pairing rule.
+Both FASTA downloads contain the same eight oligonucleotides. Cite the version because v1 used some IDs for different sequences. The COI union combines separate searches by database record. Table S5 gives the sensitivity to the pairing rule.
 
 ## Figures
 

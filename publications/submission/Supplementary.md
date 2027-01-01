@@ -1,12 +1,12 @@
 # Supporting Information S1
 
-**MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters: in silico matches to over 99% of evaluable target records**
+**MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters**
 
 Fei Xia, The University of Tokyo, Japan. [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ecc.u-tokyo.ac.jp)
 
 ## S1 Reference selection and primer definitions
 
-We used the SINTAX species-level UNIQ files for mitochondrial lrRNA and CO1 from MIDORI2 GB275. Target labels combined the genera *Crassostrea* and *Magallana* with the epithets listed in Data S1. We retained original database labels. For example, *C. brasiliana* and *C. tulipa* remain separate entries in Fig. S1. An occurrence under two labels alone does not establish that two biological species share a mitochondrial haplotype.
+We used the SINTAX species-level UNIQ files for mitochondrial lrRNA and CO1 from MIDORI2 GB275. Target labels combined the genera *Crassostrea* and *Magallana* with the epithets listed in Data S1. We retained original database labels. For example, *C. brasiliana* and *C. tulipa* remain separate entries in Fig. S1. We scored barcode sharing when the same insert occurred under two or more database labels.
 
 The original MiOyster reference panel served as an additional check. We used one representative per retained group of identical sequences in the project manifest. The 43 complete target mitogenomes represented 11 labels in the original panel. We used the same accession versions for all four pairs (Data S1, file S21). The two data sources share accessions. We retained the original panel labels for this comparison and the database labels for the MIDORI2 analysis.
 
@@ -47,7 +47,7 @@ The sequence catalogue contains eight oligonucleotides. SD-alt and LD-alt are co
 
 We aligned 16S records to bases 17,340–17,790 of NC_001276.1. We required both ends of each primer site to map, at least 65% identity across the reference interval and an unambiguous product of 70–450 bp. For COI we used the first 810 coding bases of KJ855241.1 and required an unambiguous base at each projected reference position within the window. A qualifying product in the direct search also established evaluability.
 
-We first varied binding sites near earlier matches. For the final COI search we considered primer lengths of 16–29 nucleotides, prioritising inserts of 84–166 bp and 202–309 bp. We retained candidates on the basis of target retention, exact matches, non-target matches, degeneracy and predicted melting temperature. We then screened the shortlisted pairs against the full database. This heuristic search did not enumerate all possible oligonucleotides.
+We first varied binding sites near earlier matches. For the final COI search we considered primer lengths of 16–29 nucleotides, prioritising inserts of 84–166 bp and 202–309 bp. We retained candidates on the basis of target retention, exact matches, non-target matches, degeneracy and predicted melting temperature. We then screened the shortlisted pairs against the full database.
 
 **Table S3.** Changes in the union of COI matches relative to the two intermediate screening pairs. Each row counts a record only once. A lost record can be either an evaluable mismatch or an unknown in the revised windows.
 
@@ -131,9 +131,9 @@ For each marker we plotted at most two records per target label. We prioritised 
 
 ## S6 Comparison with external barcode primers
 
-We transcribed the oyster pair in Table 2 of Gense et al. (2021), the three pairs in Table 5 of the Noosa project report (McDougall and Walker 2021) and the four new 16S and COI pairs in Table 1 of Shi et al. (2024). Gense-Oys is our shorthand for the oyster row. We excluded adapters and retained the published IUPAC codes, including degeneracies above the MiOyster design limit. The external pairs are separate from the MiOyster FASTA.
+We transcribed the oyster pair in Table 2 of Gense et al. (2021), the three pairs in Table 5 of the Noosa project report (McDougall and Walker 2021) and the four new 16S and COI pairs in Table 1 of Shi et al. (2024). Gense-Oys is our shorthand for the oyster row. We excluded adapters and retained the published IUPAC codes, including degeneracies above the MiOyster design limit.
 
-**Table S7.** Target records matched across the full libraries. Product lengths are nominal or reference lengths. All 309 target records for 16S and 2,388 for COI were searched, including partial records. WC1 and WC2 are cumulative counts. The final columns count target labels, distinct inserts and inserts shared among labels under WC2. Counts depend on the number of matched records.
+**Table S7.** Target records matched across the full libraries. Product lengths are nominal or reference lengths. All 309 target records for 16S and 2,388 for COI were searched, including partial records. WC1 and WC2 are cumulative counts. The final columns count target labels, distinct inserts and inserts shared among labels under WC2.
 
 | Pair | bp | Exact | WC1 | WC2 | Labels | Inserts | Shared |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -167,21 +167,21 @@ We transcribed the oyster pair in Table 2 of Gense et al. (2021), the three pair
 | MollCOI253 | 0 | 0 | 126 | 126 | 4,601 | 671 |
 | MollCOI255 | 0 | 0 | 97 | 97 | 976 | 22,396 |
 
-The target list was constant across all pairs. A non-target match can fall within the original scope of a broad assay. For example, 573 of the 576 Moll16S matches were assigned to Pectinidae. These counts do not estimate read proportions or assay performance in the original applications.
+We applied the MiOyster target list to every pair. Of the 576 non-target records matched by Moll16S, a marine mollusc assay, 573 belonged to Pectinidae.
 
 ## S7 Matched panels and diagnostic assays
 
 ### Common reference panels
 
-We used the same 43 complete target mitogenomes for all twelve barcode pairs (Data S1, S26). For comparisons within MIDORI2 we restricted the target panel to records with all four oyster windows mapped using the projection criteria in S2. A hit alone did not establish eligibility. The 16S windows on NC_001276.1 were 17,547–17,694 (16S-S), 17,550–17,692 (16S-SD), 17,420–17,565 (Gense-Oys) and 17,392–17,708 (Ostreid_16S). The COI windows on KJ855241.1 were 370–512 (COI-SD), 178–461 (COI-LD) and 445–800 for both Noosa pairs. The latter coordinates describe the homologous interval, irrespective of primer mismatches.
+We used the same 43 complete target mitogenomes for all twelve barcode pairs (Data S1, S26). For comparisons within MIDORI2 we restricted the target panel to records with all four oyster windows mapped using the projection criteria in S2. The 16S windows on NC_001276.1 were 17,547–17,694 (16S-S), 17,550–17,692 (16S-SD), 17,420–17,565 (Gense-Oys) and 17,392–17,708 (Ostreid_16S). The COI windows on KJ855241.1 were 370–512 (COI-SD), 178–461 (COI-LD) and 445–800 for both Noosa pairs. The latter coordinates describe the homologous interval, irrespective of primer mismatches.
 
-The intersections contained 248 and 57 records, respectively. Exact matches in the order above were 173, 246, 247 and 177 for 16S and 26, 13, 0 and 0 for COI. We did not assign windows to the four broad mollusc assays. We report their full-library counts and mitogenome matches. For any pair, an unmatched partial record may lack the required sequence.
+The intersections contained 248 and 57 records, respectively. Exact matches in the order above were 173, 246, 247 and 177 for 16S and 26, 13, 0 and 0 for COI. For the four broad mollusc assays we compared matches across the full libraries and the 43 mitogenomes.
 
 ### Species-specific PCR
 
-Wang and Guo (2008) used product lengths to identify five oyster species. We evaluated the five inner COI reverse primers individually with LCO1490 (Folmer et al. 1994). Wang and Guo cite Folmer for the outer primers but do not print the forward sequence in Table 2. LCO1490 is therefore an explicit assumption. We retained the intentional substitutions at the penultimate position in four primers, omitting the alternative bases in parentheses. We extended the upper product limit from 450 to 600 bp for this separate screen to include the 546-bp product. Nuclear 28S lies outside the mitochondrial libraries.
+Wang and Guo (2008) distinguished five oyster species by product length in a multiplex assay. We screened each inner COI reverse primer separately. We assumed LCO1490 as the common forward primer based on their citation of Folmer et al. (1994) for the outer primers. We retained the deliberate penultimate substitutions in four primers and omitted the alternative bases in parentheses. The 70–600 bp range included the 546-bp product.
 
-**Table S9.** Separate diagnostic sensitivity check. T counts matches to the entire cupped oyster target list and B counts matches to the defined background. Neither count measures identification of the intended species.
+**Table S9.** Matches of the five diagnostic COI pairs. T counts records across the cupped oyster target list and B counts non-target records.
 
 | Reverse ID | bp | T WC2 | T GT2 | T Free | B WC2 | B GT2 | B Free |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -191,7 +191,7 @@ Wang and Guo (2008) used product lengths to identify five oyster species. We eva
 | COChk387r | 387 | 0 | 0 | 0 | 0 | 9 | 0 |
 | COCsi546r | 546 | 0 | 0 | 1 | 0 | 0 | 0 |
 
-The terminal rule conflicts with the deliberate mismatches in these primers. Removing it recovered six target record–pair matches. This comparison omits multiplex competition and product-size discrimination. Zero WC2 matches do not contradict the published species identifications.
+The WC2 rule requires an exact match at the penultimate base, where four diagnostic primers carry deliberate substitutions. The five pairs yielded zero target matches under WC2 and six record–pair matches after removal of the terminal constraint.
 
 ### Data and checks
 

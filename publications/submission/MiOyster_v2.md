@@ -1,4 +1,4 @@
-# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters: in silico matches to over 99% of evaluable target records
+# MiOyster, a set of PCR primers for metabarcoding environmental DNA from cupped oysters
 
 **Fei Xia**
 
@@ -8,7 +8,7 @@ Department of Integrated Bioscience, Graduate School of Frontier Sciences, The U
 
 ## Abstract
 
-We developed MiOyster, a set of four PCR primer pairs for metabarcoding environmental DNA from cupped oysters. Two pairs target a 105-bp region of the mitochondrial 16S rRNA gene and two target 106-bp and 247-bp regions of the cytochrome c oxidase subunit I (COI) gene. We compared MiOyster with eight published or publicly reported primer pairs using 43 complete oyster mitogenomes and the MIDORI2 reference database. In silico, all four pairs matched all 43 mitogenomes when we allowed up to two mismatches per primer and required an exact match at the last three bases of each 3′ end. Each 16S pair matched 273 of 274 evaluable target records in MIDORI2. The short and long COI pairs matched 2,210 of 2,226 and 1,552 of 1,561 evaluable records, respectively. Each pair matched only three to five non-target records across its marker library. Among 1,538 records matched by both COI pairs, the longer region yielded 358 distinct sequences compared with 171 for the shorter region. Both regions contained sequences shared by *Magallana gigas* and *M. angulata*. These results support field testing of MiOyster for cupped oyster surveys, although shared barcodes limit species identification.
+We developed MiOyster, a set of four PCR primer pairs for metabarcoding environmental DNA from cupped oysters. Two pairs target the same 105-bp region of the mitochondrial 16S rRNA gene. The other two target 106-bp and 247-bp regions of the cytochrome c oxidase subunit I (COI) gene. We compared MiOyster with eight published or publicly reported primer pairs in silico using 43 complete oyster mitogenomes and the MIDORI2 database. We allowed up to two mismatches per primer and required the last three bases at each 3′ end to match. All four MiOyster pairs matched all 43 mitogenomes. In MIDORI2, each 16S pair matched 273 of 274 evaluable target records. The short and long COI pairs matched 2,210 of 2,226 and 1,552 of 1,561 evaluable target records, respectively. Each pair matched three to five non-target records across its marker library. Among the 1,538 records matched by both COI pairs, the long region yielded 358 distinct sequences and the short region 171. Three short and two long sequences occurred under both *Magallana gigas* and *M. angulata*.
 
 **Keywords** Environmental DNA · Ostreidae · *Crassostrea* · *Magallana* · primer specificity · barcode sharing
 
@@ -18,9 +18,9 @@ Oyster reefs can harbour several species that are difficult to distinguish by sh
 
 Existing assays serve different purposes. Gense et al. (2021) targeted oysters in seafood, McDougall and Walker (2021) surveyed oyster diversity in estuarine water and Shi et al. (2024) designed primers for marine molluscs. For surveys of cupped oysters, matches to other oyster genera on the same reef can compete with the focal signal.
 
-The location of sequence variation matters. Differences near a primer’s 3′ end may affect which templates are recovered. Differences between the two binding sites can help distinguish species. Short mitochondrial barcodes are attractive for fragmented DNA (Meusnier et al. 2008), but shortening the region may remove informative sites. Comparing regions on the same reference sequences helps separate the effect of barcode choice from that of sampling.
+Variation at primer binding sites influences which templates amplify, whereas variation between the sites helps distinguish species. Short mitochondrial barcodes suit fragmented DNA (Meusnier et al. 2008). Their value for species identification depends on which variable sites fall within the amplified region.
 
-We developed MiOyster for *Crassostrea* sensu lato (Table 1). We compared the four pairs on complete mitogenomes, tested how matching rules affected coverage and examined barcode sharing. We then compared MiOyster with published assays on the same reference records to separate differences in primer matching from differences in database coverage.
+We developed MiOyster for *Crassostrea* sensu lato (Table 1). We compared target coverage, non-target matches and barcode sharing across the four primer pairs. We then compared MiOyster with eight other pairs on the same reference sequences.
 
 **Table 1.** The four MiOyster primer pairs. Positions follow each primer from 5′ to 3′ on NC_001276.1 for 16S and on the COI coding sequence of KJ855241.1 for COI.
 
@@ -43,7 +43,7 @@ S and L denote short and long products, D denotes degeneracy, and _F and _R indi
 
 MiOyster comprises two 16S pairs (16S-S and 16S-SD) and two COI pairs (COI-SD and COI-LD). The catalogue marks earlier designs with a v1 prefix. We limited each oligonucleotide to eight sequence variants, calculated as the product of the numbers of allowed bases across its positions.
 
-We compared all four pairs on the same 43 complete target mitogenomes representing 11 labels in the original MiOyster panel. We then screened the species-labelled UNIQ release of MIDORI2 GB275 (Leray et al. 2022). The 16S and COI libraries contained 475,603 and 3,240,715 records, respectively. The two sources share accessions.
+We used 43 complete target mitogenomes representing 11 labels from the original MiOyster panel. We also used the species-labelled UNIQ libraries of MIDORI2 GB275 (Leray et al. 2022) for primer selection and comparison. These libraries contained 475,603 records for 16S and 3,240,715 for COI. Some accessions occur in both MIDORI2 and the mitogenome panel.
 
 We retained the names supplied with each panel and included *Magallana* within *Crassostrea* sensu lato. The target list yielded 309 MIDORI2 records with 18 labels for 16S and 2,388 with 17 labels for COI. We counted *Talonostrea*, other oysters outside the focal genera and records from other named families as non-targets. We reported other or unresolved labels in the focal genera and unresolved families separately.
 
@@ -150,27 +150,27 @@ The four mollusc pairs from Shi et al. (2024) matched no focal records under the
 
 ### 4.1 Primer coverage depends on the matching rule
 
-The two 16S pairs recovered the same barcode from the same records with one mismatch allowed per primer. Requiring exact matches favoured 16S-SD by 77 records. The primers differ in length as well as degeneracy, so the comparison cannot isolate the effect of degeneracy. Most additional COI matches came from *C. virginica*, which neither COI pair matched under the one-mismatch rule.
+The two 16S pairs differ in length and degeneracy but flank the same barcode. The advantage of 16S-SD was concentrated in exact matches. It matched 77 more records exactly than 16S-S. Allowing one mismatch per primer brought both pairs to the same 273 records. In contrast, COI coverage of *C. virginica* depended on the second mismatch. COI-SD went from zero to 192 matches among 194 records when the allowance rose from one to two mismatches per primer.
 
-The terminal bases influenced apparent selectivity. Removing the terminal constraint raised non-target counts from three to 396 for 16S-S and 1,156 for 16S-SD. G–T pairing reversed the ranking of the two COI combinations. These calculations cannot establish which rule best predicts amplification. Primer bias can also affect relationships between read counts and biomass (Elbrecht and Leese 2015).
+The last three bases at each 3′ end accounted for much of the selectivity of the 16S pairs. Removing the terminal constraint increased non-target matches from three per pair to 396 for 16S-S and 1,156 for 16S-SD. For COI, allowing G–T pairing reversed the ranking of the screening and final pairs by non-target count. Primer bias also affects the relationship between read counts and biomass in mixed samples (Elbrecht and Leese 2015).
 
 ### 4.2 Barcode length and reference sampling
 
-The long COI region added only 14 matches to the short region but more than doubled the number of distinct sequences on the common panel. Its 247-bp insert shares just 55 reference positions with the 106-bp short insert (Table 1). The comparison therefore reflects both the length and the location of the barcode.
+COI-LD contributed 14 target records beyond those matched by COI-SD. Its larger contribution was sequence diversity. On the same 1,538 records, COI-LD yielded more than twice as many distinct sequences as COI-SD. The two inserts overlap by 55 bp (Table 1), so they sample different stretches of COI as well as different lengths.
 
-No insert sequence carried more than one label among the 43 mitogenomes. Once additional accessions were included, even the long COI region contained inserts labelled as both *M. gigas* and *M. angulata*. Genome-wide differentiation between these oysters has been studied independently (Gagnaire et al. 2018). A mitochondrial read matching both names equally well should retain that ambiguity.
+The 43 mitogenomes yielded a distinct set of inserts for each species label. The larger MIDORI2 collection revealed sequences shared between labels in all three regions. For *M. gigas* and *M. angulata*, the two shared long COI sequences contrast with the genome-wide differentiation reported by Gagnaire et al. (2018). Reads with either sequence match both species equally well.
 
-The identical COI windows in four non-target records illustrate a related problem. A change of primer position within the shared interval cannot separate those sequences from the matching target records. Voucher-linked sequences would help distinguish uncertain identifications from limited variation in the marker. A shared insert therefore need not identify its source, even when few non-target records match the primers.
+Barcode sharing also extended beyond the target genera. Four non-target records matched target sequences throughout a 414-bp stretch of COI spanning both MiOyster products. This shared interval includes the primer binding sites and the intervening barcodes.
 
-### 4.3 Regional evaluation of MiOyster
+### 4.3 Reference coverage across species
 
-A regional comparison of 16S-S and 16S-SD could test whether exact matching predicts detection of the same barcode. For COI, it could test whether the predicted gain for *C. virginica* translates into detection in local samples and whether the decline in matches to *Talonostrea* persists on reefs where both genera occur. The alternative COI combination merits comparison in this setting. Of its five lost target records, two were evaluable *M. gigas* mismatches and three lacked evaluable windows.
+Reference coverage differed markedly among species. COI-SD was evaluable for 256 of 411 *M. gigas* records and all 716 *M. sikamea* records. Among the 109 target records matched by COI_oys, 89 were *M. gigas* sequences that lacked both MiOyster windows. The distribution of available COI fragments thus explains much of the difference between the sets of records matched by these primers.
 
-Reference availability varied sharply. Only 256 of 411 *M. gigas* records were evaluable for COI-SD, compared with all 716 *M. sikamea* records. The 57 records spanning all four oyster COI windows represent a small subset of the library. GB275 informed primer selection and overlaps the mitogenome panel. Independent tests will require samples of known composition. McDougall and Walker (2021) recovered many non-bivalve reads with their COI assays. Our reference counts describe potential matches and cannot predict read proportions. The absence of focal hits for the Shi pairs under our rule likewise cannot establish failure in a mixed sample.
+Restricting the comparison to records spanning all four oyster primer windows yielded 57 records for COI and 248 for 16S. On the shared 16S panel, the two MiOyster pairs and Gense-Oys differed by a single target match. Their taxonomic breadth differed more sharply. Other oyster genera accounted for 1,155 of the 1,228 non-target records matched by Gense-Oys, a pair developed for oyster identification in seafood (Gense et al. 2021).
 
 ## 5 Conclusions
 
-MiOyster matched most evaluable cupped oyster records and few non-targets under the primary rule. The Gense pair recovered nearly as many targets on the shared 16S panel and many more oysters outside the focal genera, consistent with its broader scope. The two MiOyster COI regions differed in sequence diversity, yet neither resolved all shared barcodes.
+Each MiOyster pair matched more than 99% of evaluable target records in MIDORI2 under the primary rule, with three to five non-target matches per pair. The two 16S pairs recovered the same barcode from the same records. The long COI region yielded the greatest sequence diversity, including two sequences shared by *M. gigas* and *M. angulata*.
 
 ## Data availability
 
