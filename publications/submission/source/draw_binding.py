@@ -26,18 +26,19 @@ def title(y,t):writeat(2,y,t,13,'b')
 def short(s):
  g,e=s.split(' ',1);return g[0]+'. '+e
 pairs=list(csv.DictReader(open(seq/'primer_pairs.csv')))
-P=[p['assay'] for p in pairs];labs=['16S-SD','COI-SD','COI-LD']
+P=[p['assay'] for p in pairs];labs=P
 code=dict(A='A',C='C',G='G',T='T',R='AG',Y='CT',W='AT',K='GT',B='CGT')
 for j,p in enumerate(pairs):
  rows=[r for r in read(out/'S13_binding_sites.tsv') if r['assay']==P[j]]
  start(P[j],110+len(rows)*17)
  def bases(y,r=None):
   for d,x in [('F',155),('R',348)]:
+   step=8.25 if len(p[d+'_5to3'])>21 else 9
    q=p[d+'_5to3'];s=r[d+'_template'] if r else q
    for i,(b,t) in enumerate(zip(q,s)):
     mismatch=r is not None and t not in code[b]
-    if r:box(x+9*i-4.4,y-10,8.8,14,'#F9DBB9' if mismatch else '#D1E8E6' if i>=len(q)-3 else pale)
-    writeat(x+9*i,y,t if mismatch or not r else '·',10,'m',ochre if mismatch else dark,'c')
+    if r:box(x+step*i-step/2+.1,y-10,step-.2,14,'#F9DBB9' if mismatch else '#D1E8E6' if i>=len(q)-3 else pale)
+    writeat(x+step*i,y,t if mismatch or not r else '·',10,'m',ochre if mismatch else dark,'c')
  writeat(2,15,labs[j]+'   /   Binding sites',13,'b')
  writeat(151,37,P[j]+'_F   5′ to 3′',10,'b',sea);writeat(344,37,P[j]+'_R   5′ to 3′',10,'b',sea)
  writeat(2,55,'Primer',10,'b');bases(55);rule(63)

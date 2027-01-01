@@ -5,7 +5,7 @@ from pypdf import PdfReader
 seqs=list(csv.DictReader(open(seq/'oligos.csv')))
 primers=list(csv.DictReader(open(seq/'primer_pairs.csv')))
 aliases_rows=list(read(seq/'name_crosswalk.tsv'))
-assert len(aliases_rows)==10
+assert len(aliases_rows)==11
 for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8],10),('Supplementary',6,[5],5)]:
  d=Document(base/(stem+'.docx'));assert len(d.tables)==nt and len(d.inline_shapes)==len(figs)
  text=(base/(stem+'.md')).read_text()
@@ -20,7 +20,7 @@ for stem,nt,figs,npg in [('MiOyster_v2',4,[4,5,6,8],10),('Supplementary',6,[5],5
   assert not re.search('MiCucumber|Holothuroidea|sea cucumber|Working preprint|TODO',t,re.I)
  assert all(len(y.strip())>80 for y in pages)
  if nt==4:
-  for r,z in zip(d.tables[0].rows[1:4],primers,strict=True):
+  for r,z in zip(d.tables[0].rows[1:5],primers,strict=True):
    assert [v.text for v in r.cells[3:]]==[z['F_5to3'],z['R_5to3'],z['product_bp']]
   for t in d.tables[:2]:
    for r in t.rows[1:]:
@@ -45,7 +45,7 @@ assert 'Fig. S2' not in (base/'MiOyster_v2.md').read_text()+(base/'Supplementary
 data=list(read(out/'S21_mitogenomes.tsv'))
 assert len(set(r['accession'] for r in data))==len(data)==43
 assert len(set(r['label'] for r in data))==11
-for k,x,y,n in [('16S-SD',43,43,14),('COI-SD',21,40,17),('COI-LD',14,36,20)]:
+for k,x,y,n in [('16S-S',37,43,14),('16S-SD',43,43,14),('COI-SD',21,40,17),('COI-LD',14,36,20)]:
  c=Counter(r[k+'_state'] for r in data)
  assert set(c)<={'exact','WC1','WC2'} and c['exact']==x and c['exact']+c['WC1']==y
  seen=defaultdict(set)
@@ -80,4 +80,12 @@ assert [(r.cells[1].text,r.cells[2].text) for r in table.rows[1:]] == list(expec
 for k in main.values():
     labels = subprocess.check_output(['pdftotext',str(base/'figures'/(k+'.pdf')),'-'],text=True)
     assert all(k+'_'+d in labels for d in 'FR')
-print('Primer IDs agree across Table 2, the six CSV/FASTA exports and all three binding plates.')
+print('Primer IDs agree across Table 2, the catalogue exports and all four binding plates.')
+
+assert all(r['16S-S_insert']==r['16S-SD_insert'] for r in data)
+pairs16=list(read(out/'S22_16S_comparison.tsv'))
+assert len(pairs16)==309 and sum(r['shared_insert']!='NA' for r in pairs16)==273
+for d in ['16S-S','16S-SD','COI-SD','COI-LD']:
+    assert any(r['assay']==d and r['group']=='target' for r in read(out/'S13_binding_sites.tsv'))
+assert sum(r['16S-S_state']=='WC1' and r['16S-SD_state']=='exact' for r in pairs16)==77
+print('Paired 16S states and insert checks passed.')

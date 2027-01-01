@@ -89,7 +89,7 @@ def draw(gene,name,first,last,coordinate_rows):
     ax.spines['bottom'].set_linewidth(.6)
     top.set_xlim(ax.get_xlim())
     top.set_ylim(-.55,3.7)
-    for y,record in zip([2.65,.55],coordinate_rows):
+    for y,record in zip(np.linspace(2.85,.40,len(coordinate_rows)),coordinate_rows):
         label,a,b,c,d=record
         top.plot([coords[a-1]-left,coords[d-1]-left],[y,y],color='#c9d9b8',lw=1.4,zorder=1)
         for u,v,col,direction in [(a,b,'#165b3a','F'),(d,c,'#81b54c','R')]:
@@ -101,7 +101,7 @@ def draw(gene,name,first,last,coordinate_rows):
                      ha='center',fontsize=9,fontweight='bold',color=col)
         top.text((coords[b-1]+coords[c-1])/2-left,y+.15,f'{d-a+1} bp',
                  ha='center',fontsize=9,color='#56616a')
-    top.set_yticks([2.65,.55],[r[0] for r in coordinate_rows],fontsize=11,fontweight='bold')
+    top.set_yticks(np.linspace(2.85,.40,len(coordinate_rows)),[r[0] for r in coordinate_rows],fontsize=11,fontweight='bold')
     top.set_xticks([])
     top.spines[:].set_visible(False)
     top.tick_params(length=0,pad=7)
@@ -118,5 +118,5 @@ def draw(gene,name,first,last,coordinate_rows):
     fig.savefig(out/(name+'.png'),dpi=400)
     plt.close(fig)
 
-draw('16S','Fig1',17520,17720,[('SD v1',17546,17566,17689,17707),('SD',17550,17566,17672,17692)])
+draw('16S','Fig1',17520,17720,[('SD v1',17546,17566,17689,17707),('S',17547,17566,17672,17694),('SD',17550,17566,17672,17692)])
 draw('COI','Fig2',150,540,[('SD',370,389,496,512),('LD',178,197,445,461)])

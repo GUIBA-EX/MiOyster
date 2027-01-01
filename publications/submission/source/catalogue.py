@@ -30,7 +30,7 @@ for pair in pairs:
 write(seq / 'MiOyster_pairs_with_spans.csv', spans)
 codes = {r['assay']:r['archive'] for r in read(seq / 'name_crosswalk.tsv')}
 write(seq / 'identifier_history.tsv', [dict(id=r['id'], project_id='MiOyster-'+r['id'],
-      previous_draft_id='MiOyster-v2-'+r['id'], search_pair=codes[r['id'].split('_')[0]])
+      previous_draft_id=('MiOyster-16S-A5_'+r['direction'] if r['assay']=='S' else 'MiOyster-v2-'+r['id']), search_pair=codes[r['id'].split('_')[0]])
       for r in oligos])
 if seq != out / 'sequences':
     shutil.copytree(seq, out / 'sequences', dirs_exist_ok=True)

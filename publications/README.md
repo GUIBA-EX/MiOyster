@@ -2,6 +2,8 @@
 
 **Current preprint** · [Article and supporting information](submission/README.md) · [Data S1](../Data_S1/)
 
+The current release (v2.1) adds 16S-S. [Version 2](https://github.com/GUIBA-EX/MiOyster/tree/v2) preserves the three-pair catalogue, preprint and supporting files.
+
 ## Archived v1 preprint
 
 **MiOyster: in silico evaluation of 16S and COI primers for cupped oyster eDNA metabarcoding**

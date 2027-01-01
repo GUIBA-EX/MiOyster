@@ -33,7 +33,7 @@ def save(fig, out, name):
 
 
 def assay_panels(src):
-    for a,label in [('16S-A6','16S-SD'),('S303','COI-SD'),('L207','COI-LD')]:
+    for a,label in [('16S-A6','16S-S / 16S-SD'),('S303','COI-SD'),('L207','COI-LD')]:
         for g in ['Crassostrea','Magallana']:
             subset=[r for r in read(data/'S20_identity_panel.tsv') if r['assay']==name(a) and r['label'].split()[0]==g]
             arr=np.array([list(r['aligned']) for r in subset])
@@ -100,7 +100,7 @@ def genus_pages(src, path):
 def coverage_figure():
     records={(r['design'],r['label']):r for r in read(data/'S2_labels.tsv') if r['group']=='target'}
     labels=sorted({k[1] for k in records})
-    assays=[name(k) for k in ['16S-A6','S303','L207']]
+    assays=[name(k) for k in ['16S-A5','16S-A6','S303','L207']]
     for a in assays:
         records[a,'ALL']={q:sum(int(records[a,o][q]) for o in labels if (a,o) in records) for q in ['evaluable','exact','WC1','WC2']}
     width,height=174,217
@@ -112,25 +112,25 @@ def coverage_figure():
     bar.ax.xaxis.set_major_formatter('{x:.0f}%')
     bar.ax.tick_params(length=0,labelsize=9.5,colors=SECONDARY,pad=2)
     bar.outline.set_visible(False)
-    centres=[1.5,46,62,81,97,116,132,151,165]
+    centres=[1.5,40,56,74,90,108,124,142,158]
     for k,title in enumerate(['Exact matches','≤1 mismatch per primer','≤2 mismatches per primer']):
         ax=fig.add_axes([0,1-(12.25+68*k+67.5)/height,1,67.5/height])
         ax.set(xlim=(0,width),ylim=(67.5,0))
         ax.set_axis_off()
         ax.text(1.5,3,'ABC'[k]+'   '+title,va='center',weight='bold',color=INK,fontsize=11)
-        for j,(x,v) in enumerate(zip(centres,['Label','n','16S-SD','n','COI-SD','n','COI-LD'])):
-            ax.text(x if not j else x+4*(j//2),8.7,v,ha='center' if j else 'left',va='center',fontsize=8,color=INK,weight='bold')
+        for j,(x,v) in enumerate(zip(centres,['Label','n','16S-S','n','16S-SD','n','COI-SD','n','COI-LD'])):
+            ax.text(x,8.7,v,ha='center' if j else 'left',va='center',fontsize=8,color=INK,weight='bold')
         for i,lab in enumerate(labels+['ALL']):
             y=12.75+i*2.94;allrow=lab=='ALL';wt='bold' if allrow else 'normal'
             ax.text(1.5,y,'All records' if allrow else lab[0]+'. '+lab.split()[1],va='center',color=INK,fontsize=7.7,fontstyle='normal' if allrow else 'italic',weight=wt)
             for j,a in enumerate(assays):
-                pos=centres[2*j+1]+4*j;x=centres[2*j+2]+4*(j+1)
+                pos=centres[2*j+1];x=centres[2*j+2]
                 if (a,lab) not in records:
                     for u in [pos,x]:ax.text(u,y,'–',ha='center',va='center',color=SECONDARY,fontsize=7)
                     continue
                 r=records[a,lab];n=int(r['evaluable']);value=100*int(r[['exact','WC1','WC2'][k]])/n
                 ax.text(pos,y,str(n),ha='center',va='center',color=SECONDARY,weight=wt,fontsize=7.5)
-                ax.add_patch(Rectangle((x-11,y-1.36),22,2.72,linewidth=0,facecolor=scale(value/100)))
+                ax.add_patch(Rectangle((x-9.25,y-1.36),18.5,2.72,linewidth=0,facecolor=scale(value/100)))
                 ax.text(x,y,f'{value:.1f}'.removesuffix('.0'),ha='center',va='center',weight=wt,fontsize=7.4,color='white' if value>=72 else '#0b2133')
     return fig
 save(identity_figure(data),out,'Fig4')

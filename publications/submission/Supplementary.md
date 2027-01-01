@@ -8,12 +8,14 @@ Fei Xia, The University of Tokyo, Japan. [xf@g.ecc.u-tokyo.ac.jp](mailto:xf@g.ec
 
 We used the SINTAX species-level UNIQ files for mitochondrial lrRNA and CO1 from MIDORI2 GB275. Target labels combined the genera *Crassostrea* and *Magallana* with the epithets listed in Data S1. We retained original database labels. For example, *C. brasiliana* and *C. tulipa* remain separate entries in Fig. S1. An occurrence under two labels alone does not establish that two biological species share a mitochondrial haplotype.
 
-The original MiOyster reference panel served as an additional check. We used one representative per retained group of identical sequences in the project manifest. The 43 complete target mitogenomes represented 11 labels in the original panel. We used the same accession versions for all three pairs (Data S1, file S21). The two data sources share accessions. We retained the original panel labels for this comparison and the database labels for the MIDORI2 analysis.
+The original MiOyster reference panel served as an additional check. We used one representative per retained group of identical sequences in the project manifest. The 43 complete target mitogenomes represented 11 labels in the original panel. We used the same accession versions for all four pairs (Data S1, file S21). The two data sources share accessions. We retained the original panel labels for this comparison and the database labels for the MIDORI2 analysis.
 
-**Table S1.** The three selected MiOyster pairs and the two alternative COI pairs. F and R denote primer suffixes _F and _R (e.g. COI-SD_F and COI-SD_R). The last columns give the number of variants, melting temperature range in °C and reference product length.
+**Table S1.** The four selected MiOyster pairs and the two alternative COI pairs. F and R denote primer suffixes _F and _R (e.g. COI-SD_F and COI-SD_R). The last columns give the number of variants, melting temperature range in °C and reference product length.
 
 | Pair | Primer | Sequence (5′–3′) | Variants | Tm (°C) | bp |
 | --- | --- | --- | ---: | ---: | ---: |
+| 16S-S | F | AAAGACCCCGTGCAACTTTG | 1 | 63.7 | 148 |
+| 16S-S | R | GGCGTAACTTCTCCTATGATCGA | 1 | 63.8 | 148 |
 | 16S-SD | F | GACCCCGTGCAACTTTG | 1 | 61.0 | 143 |
 | 16S-SD | R | CGTARCTTCTCCTWKGATCGA | 8 | 55.9–60.8 | 143 |
 | COI-SD | F | AAYGCATTTAGATTTTGRRT | 8 | 48.3–55.2 | 143 |
@@ -25,9 +27,9 @@ The original MiOyster reference panel served as an additional check. We used one
 | LD-alt | F | ATGCTTSAAGTRGCRGA | 8 | 51.2–57.8 | 269 |
 | LD-alt | R | CCYCCAACWGATCGYAT | 8 | 51.1–58.0 | 269 |
 
-We used Primer3-py 2.4.0 with a nominal concentration of 500 nM per direction divided equally among the variants. Calculations assumed 50 mM monovalent cations, 2.5 mM divalent cations and 0.8 mM dNTPs. The largest predicted difference between forward and reverse variants was 5.08 °C for 16S-SD, 8.61 °C for COI-SD and 7.78 °C for COI-LD.
+We used Primer3-py 2.4.0 with a nominal concentration of 500 nM per direction divided equally among the variants. Calculations assumed 50 mM monovalent cations, 2.5 mM divalent cations and 0.8 mM dNTPs. The largest predicted difference between forward and reverse variants was 0.09 °C for 16S-S, 5.08 °C for 16S-SD, 8.61 °C for COI-SD and 7.78 °C for COI-LD.
 
-The sequence catalogue contains six oligonucleotides. SD-alt and LD-alt are comparison pairs and are excluded from the primary FASTA file. SD-alt shares its reverse primer with COI-SD.
+The sequence catalogue contains eight oligonucleotides. SD-alt and LD-alt are comparison pairs and are excluded from the primary FASTA file. SD-alt shares its reverse primer with COI-SD.
 
 ## S2 Target coverage and primer selection
 
@@ -36,6 +38,7 @@ The sequence catalogue contains six oligonucleotides. SD-alt and LD-alt are comp
 | Pair | Forward site | Reverse site | Evaluable | Matched | Unknown |
 | --- | --- | --- | ---: | ---: | ---: |
 | 16S-SD v1 | 17546–17566 | 17707–17689 | 272 | 270 | 37 |
+| 16S-S | 17547–17566 | 17694–17672 | 274 | 273 | 35 |
 | 16S-SD | 17550–17566 | 17692–17672 | 274 | 273 | 35 |
 | SD-screen | 335–353 | 494–475 | 2,224 | 1,912 | 164 |
 | LD-screen | 178–197 | 469–451 | 1,561 | 1,555 | 827 |
@@ -63,6 +66,7 @@ The original v1 COI pairs matched 2,050 records together. The selected pairs ret
 | Pair | *Talonostrea* | Other Ostreidae | Other families | Other focal records |
 | --- | ---: | ---: | ---: | ---: |
 | 16S-SD v1 | 58 | 2 | 10 | 48 |
+| 16S-S | 0 | 2 | 1 | 14 |
 | 16S-SD | 0 | 2 | 1 | 14 |
 | SD-screen | 1 | 4 | 0 | 38 |
 | LD-screen | 45 | 5 | 0 | 37 |
@@ -71,13 +75,14 @@ The original v1 COI pairs matched 2,050 records together. The selected pairs ret
 | SD-alt | 1 | 4 | 0 | 38 |
 | LD-alt | 1 | 4 | 0 | 44 |
 
-All 46 records that matched LD-screen but failed to match COI-LD were evaluable for the revised window. Of these, 44 were labelled *Talonostrea*. For 16S, two non-target records belonged to Ostreidae and one to Ellobiidae. All three shared an insert with a target record labelled *M. gigas*.
+All 46 records that matched LD-screen but failed to match COI-LD were evaluable for the revised window. Of these, 44 were labelled *Talonostrea*. Both 16S pairs matched the same three non-target records. Two belonged to Ostreidae and one to Ellobiidae. All three shared an insert with a target record labelled *M. gigas*.
 
 **Table S5.** Full-library non-target counts under three rules. The last three rows are unions of the two indicated COI pairs.
 
 | Pair or combination | Standard | Allow G–T | No terminal constraint |
 | --- | ---: | ---: | ---: |
 | 16S-SD v1 | 70 | 1,220 | 1,205 |
+| 16S-S | 3 | 41 | 396 |
 | 16S-SD | 3 | 49 | 1,156 |
 | COI-SD | 5 | 20 | 6 |
 | COI-LD | 4 | 362 | 17 |
@@ -95,6 +100,7 @@ The standard rule permits up to two mismatches per primer and requires matching 
 
 | Panel | Pair | Records | Distinct | Shared | Both labels |
 | --- | --- | ---: | ---: | ---: | ---: |
+| All | 16S-S | 273 | 58 | 5 | 1 |
 | All | 16S-SD | 273 | 58 | 5 | 1 |
 | All | COI-SD | 2,210 | 220 | 10 | 3 |
 | All | COI-LD | 1,552 | 360 | 12 | 2 |
@@ -103,11 +109,11 @@ The standard rule permits up to two mismatches per primer and requires matching 
 
 ### Comparison on the same mitogenomes
 
-All three pairs matched each of the 43 complete target mitogenomes under the primary rule. With at most one mismatch per primer the counts were 43 for 16S-SD, 40 for COI-SD and 36 for COI-LD. The corresponding numbers of distinct inserts under the primary rule were 14, 17 and 20. Each insert carried a single label within this panel. Only the larger MIDORI2 panels revealed sharing between labels.
+All four pairs matched the same 43 complete target mitogenomes under the primary rule. Exact matches numbered 37 for 16S-S, 43 for 16S-SD, 21 for COI-SD and 14 for COI-LD. With up to one mismatch per primer the counts were 43, 43, 40 and 36. Both 16S pairs yielded the same 14 distinct inserts. COI-SD and COI-LD yielded 17 and 20. Every insert carried a single label in this panel.
 
 ### Representative inserts
 
-We selected the most frequent insert for each target label, using all 273 matching 16S records and the common COI panel. Ties were resolved by lexicographic sequence order and then by database identifier. For the six matrices in Fig. 4 we grouped the representatives by genus and sorted them by specific epithet. The three panels for each genus represent different regions and can select different records for the same label.
+We selected the most frequent insert for each target label, using all 273 matching 16S records and the common COI panel. Ties were resolved by lexicographic sequence order and then by database identifier. The two 16S pairs yielded identical inserts on all 273 matched records (Data S1, S22), so we used a single representative set for both. For the six matrices in Fig. 4 we grouped the representatives by genus and sorted them by specific epithet. The three panels for each genus represent different regions and can select different records for the same label.
 
 ### Identical target and non-target windows
 

@@ -144,7 +144,7 @@ def build(stem,supp):
             for j,c in enumerate(row.cells):
                 c.width=Mm(widths[k][j])
                 c.vertical_alignment=WD_CELL_VERTICAL_ALIGNMENT.CENTER
-                if not supp and ((k==0 and ii in (4,6,8)) or (k==1 and ii in (3,5)) or (k==3 and ii==4)):
+                if not supp and ((k==0 and ii in (5,7,9)) or (k==1 and ii in (3,5,7)) or (k==3 and ii==5)):
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'top',val='single',sz=4,color='999999')
                 if ii==0:
                     elem(elem(c._tc.get_or_add_tcPr(),'tcBorders'),'bottom',val='single',sz=4,color='444444')

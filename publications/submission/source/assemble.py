@@ -11,8 +11,8 @@ def write(p,rows):
  rows=list(rows)
  with open(p,'w',newline='') as f:
   z=csv.DictWriter(f,fieldnames=list(rows[0]),delimiter=',' if p.suffix=='.csv' else '\t',lineterminator='\n');z.writeheader();z.writerows(rows)
-main={'16S-A6':'16S-SD','S303':'COI-SD','L207':'COI-LD'}
-aliases={**main,'S111':'COI-SD-alt','L111':'COI-LD-alt','S11':'COI-SD-screen','L22':'COI-LD-screen',**{'v1-'+x:'MiOyster-v1-'+x for x in main.values()}}
+main={'16S-A5':'16S-S','16S-A6':'16S-SD','S303':'COI-SD','L207':'COI-LD'}
+aliases={**main,'S111':'COI-SD-alt','L111':'COI-LD-alt','S11':'COI-SD-screen','L22':'COI-LD-screen',**{'v1-'+x:'MiOyster-v1-'+x for x in ('16S-SD','COI-SD','COI-LD')}}
 def name(a):return aliases.get(a,a)
 def tagged(r):
  return {k:name(v) if k in ['design','assay','short','long','candidate','baseline','other_pair'] else v for k,v in r.items()}

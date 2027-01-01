@@ -1,7 +1,7 @@
 from assemble import *
 ps={r['assay']:r for r in csv.DictReader(open(seq/'primer_pairs.csv'))}
 fasta=(seq/'primers.fasta').read_text().splitlines()
-assert len(fasta)==12 and len(ps)==3
+assert len(fasta)==16 and len(ps)==4
 assert dict(zip([x[1:] for x in fasta[::2]],fasta[1::2]))=={p[q+'_id']:p[q+'_5to3'] for p in ps.values() for q in 'FR'}=={r['id']:r['sequence_5to3'] for r in csv.DictReader(open(seq/'oligos.csv'))}
 states=defaultdict(dict);bg=defaultdict(set);info={};tbl={r['design']:r for r in read(out/'S1_assays.tsv')}
 for r in read(out/'S3_target_records.tsv'):
@@ -23,6 +23,11 @@ for r in read(out/'S12_products.tsv'):
   assert i not in prods[a]
   prods[a][i]=r['insert']
 for a in ps:assert set(prods[a])==hits(a)
+a,b=name('16S-A5'),name('16S-A6')
+assert prods[a]==prods[b] and len(prods[a])==273
+assert bg[a]==bg[b] and len(bg[a])==3
+assert Counter((states[a][i],states[b][i]) for i in states[a])=={('exact','exact'):193,('WC1','exact'):77,('WC1','WC1'):3,('miss','miss'):1,('unknown','unknown'):35}
+print('Both 16S pairs recover identical inserts on 273 target records and match the same three non-targets.')
 s,l=name('S303'),name('L207');common=hits(s)&hits(l)
 for a in (s,l):
  buckets=defaultdict(set)
@@ -34,3 +39,10 @@ for r in read(out/'S6_combinations.tsv'):
 for a,b in [(name('v1-COI-SD'),name('v1-COI-LD')),(name('S11'),name('L22'))]:
  H=hits(a)|hits(b);v=hits(s)|hits(l);print(a,len(H),len(H-v),len(v-H),len(bg[a]|bg[b]))
 print('Checks passed')
+# Paired results for all 309 target records, including the 35 unknowns.
+a,b=name('16S-A5'),name('16S-A6')
+labels={r['midori_id']:r['label'] for r in read(out/'S3_target_records.tsv') if r['design']==a}
+assert states[a].keys()==states[b].keys()==labels.keys()
+write(out/'S22_16S_comparison.tsv',(
+ {'midori_id':i,'label':labels[i],a+'_state':states[a][i],b+'_state':states[b][i],
+  'shared_insert':prods[a].get(i,'NA')} for i in sorted(labels,key=lambda i:(labels[i],i))))

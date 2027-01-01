@@ -32,6 +32,7 @@ write(out/'S19_windows.tsv',rows)
 panel={r['midori_id'] for r in read(out/'S18_shared_panel.tsv')}
 ident=[]
 for a in main:
+ if a=='16S-A5':continue  # Both pairs yield identical 16S inserts, checked by audit.py.
  samples=defaultdict(list)
  for r in read(out/'S12_products.tsv'):
   if r['group']=='target' and r['assay']==name(a) and (a=='16S-A6' or r['midori_id'] in panel):samples[r['label']].append((r['insert'],r['midori_id']))
